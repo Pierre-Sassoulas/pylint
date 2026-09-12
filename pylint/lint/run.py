@@ -169,7 +169,9 @@ group are mutually exclusive.",
             print(ex, file=sys.stderr)
             sys.exit(32)
 
-        # Determine configuration file
+        # Determine configuration file. Whether it was named or found matters:
+        # naming one is an explicit act, finding one is not.
+        rcfile_is_explicit = self._rcfile is not None
         if self._rcfile is None:
             default_file = next(config.find_default_config_files(), None)
             if default_file:
@@ -199,6 +201,7 @@ group are mutually exclusive.",
             verbose_mode=self.verbose,
             positional_args=positional_args,
             trust_config=self._trust_config,
+            config_file_is_explicit=rcfile_is_explicit,
         )
         # Without --output-format the default reporter never went through
         # _load_reporters, which handles NO_COLOR / FORCE_COLOR otherwise
