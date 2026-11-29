@@ -1,4 +1,241 @@
 {
- "astroid": {},
- "pylint": {}
+ "astroid": {
+  "3483": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ]
+  },
+  "3485": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠",
+    "dataclasses"
+   ]
+  },
+  "3487": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ]
+  },
+  "3488": {
+   "kind": "issue",
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ]
+  },
+  "3490": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ]
+  },
+  "3492": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "inference",
+    "Duplicate 🐫"
+   ]
+  },
+  "3493": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "ast"
+   ]
+  }
+ },
+ "pylint": {
+  "11856": {
+   "kind": "pr",
+   "labels": [
+    "Documentation :green_book:",
+    "Skip news :mute:"
+   ]
+  },
+  "11858": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:",
+    "Import system"
+   ]
+  },
+  "11859": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:",
+    "C: Pragma's"
+   ]
+  },
+  "11860": {
+   "kind": "issue",
+   "labels": [
+    "Bug :beetle:",
+    "Astroid"
+   ]
+  },
+  "11861": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟",
+    "C: invalid-name"
+   ]
+  },
+  "11862": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋"
+   ]
+  },
+  "11863": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:",
+    "Command line"
+   ]
+  },
+  "11864": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨",
+    "Control flow"
+   ]
+  },
+  "11865": {
+   "kind": "pr",
+   "labels": [
+    "Documentation :green_book:",
+    "Skip news :mute:"
+   ]
+  },
+  "11866": {
+   "kind": "pr",
+   "labels": [
+    "Maintenance"
+   ]
+  },
+  "11867": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "11869": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨",
+    "dataclasses"
+   ]
+  },
+  "11871": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:",
+    "Optional Checkers"
+   ]
+  },
+  "11872": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:",
+    "Command line",
+    "Duplicate 🐫"
+   ]
+  },
+  "11873": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋",
+    "Duplicate 🐫"
+   ]
+  },
+  "11874": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟",
+    "Optional Checkers",
+    "Duplicate 🐫"
+   ]
+  },
+  "11875": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "11876": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟",
+    "Control flow",
+    "C: used-before-assignment"
+   ]
+  },
+  "11878": {
+   "kind": "issue",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "11879": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "11880": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:",
+    "duplicate-code"
+   ]
+  },
+  "11881": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨",
+    "pyreverse"
+   ]
+  },
+  "11882": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋",
+    "C: invalid-name"
+   ]
+  },
+  "11883": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:",
+    "Configuration"
+   ]
+  },
+  "11884": {
+   "kind": "issue",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "11886": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "11888": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨",
+    "Configuration"
+   ]
+  }
+ }
 }

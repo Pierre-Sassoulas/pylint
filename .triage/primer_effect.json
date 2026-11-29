@@ -3472,15 +3472,6 @@
   ],
   "commit": "ad05a0169"
  },
- "11177": {
-  "date": "2026-07-31",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "f9f4964ee"
- },
  "11194": {
   "date": "2026-07-27",
   "added": 4,
@@ -4020,13 +4011,107 @@
   "commit": "27cb47184"
  },
  "11205": {
-  "date": "2026-10-10",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "455e24acd"
+  "date": "2026-11-27",
+  "added": 4,
+  "removed": 6,
+  "changed": 2,
+  "projects": {
+   "astropy": {
+    "added": 2,
+    "removed": 0,
+    "changed": 2
+   },
+   "django": {
+    "added": 0,
+    "removed": 5,
+    "changed": 0
+   },
+   "home-assistant": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   },
+   "music21": {
+    "added": 1,
+    "removed": 1,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "astropy",
+    "changed",
+    "too-many-ancestors",
+    "message: `Too many ancestors (23/7)` → `Too many ancestors (25/7)`"
+   ],
+   [
+    "astropy",
+    "changed",
+    "too-many-ancestors",
+    "message: `Too many ancestors (28/7)` → `Too many ancestors (30/7)`"
+   ],
+   [
+    "astropy",
+    "added",
+    "attribute-defined-outside-init",
+    "*Attribute 'lineno' defined outside __init__*"
+   ],
+   [
+    "astropy",
+    "added",
+    "attribute-defined-outside-init",
+    "*Attribute 'lexpos' defined outside __init__*"
+   ],
+   [
+    "django",
+    "removed",
+    "invalid-name",
+    "*Attribute name \"MIGRATION_MODULES\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "django",
+    "removed",
+    "invalid-name",
+    "*Attribute name \"ALLOWED_HOSTS\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "django",
+    "removed",
+    "invalid-name",
+    "*Attribute name \"DEBUG\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "django",
+    "removed",
+    "invalid-name",
+    "*Attribute name \"MAILERS\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "django",
+    "removed",
+    "invalid-name",
+    "*Attribute name \"EMAIL_BACKEND\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "no-member",
+    "*Instance of 'IntentError' has no 'response' member*"
+   ],
+   [
+    "music21",
+    "added",
+    "invalid-name",
+    "*Attribute name \"id\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
+   ],
+   [
+    "music21",
+    "removed",
+    "invalid-name",
+    "*Attribute name \"id\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
+   ]
+  ],
+  "commit": "b40580b5c"
  },
  "11220": {
   "date": "2026-08-02",
@@ -9553,7 +9638,7 @@
   "commit": "93e6cef55"
  },
  "11576": {
-  "date": "2026-10-24",
+  "date": "2026-11-22",
   "added": 0,
   "removed": 253,
   "changed": 9,
@@ -9585,588 +9670,6 @@
     "home-assistant",
     "removed",
     "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
     "*Too few public methods (0/2)*"
    ],
    [
@@ -10174,72 +9677,6 @@
     "removed",
     "too-few-public-methods",
     "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
    ],
    [
     "home-assistant",
@@ -10347,6 +9784,138 @@
     "home-assistant",
     "removed",
     "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
     "*Too few public methods (0/2)*"
    ],
    [
@@ -10401,7 +9970,73 @@
     "home-assistant",
     "removed",
     "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
     "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
    ],
    [
     "home-assistant",
@@ -10414,6 +10049,162 @@
     "removed",
     "too-few-public-methods",
     "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
    ],
    [
     "home-assistant",
@@ -10605,66 +10396,6 @@
     "home-assistant",
     "removed",
     "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
     "*Too few public methods (1/2)*"
    ],
    [
@@ -10713,37 +10444,31 @@
     "home-assistant",
     "removed",
     "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
     "*Too few public methods (1/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (0/2)*"
    ],
    [
     "home-assistant",
@@ -10809,6 +10534,36 @@
     "home-assistant",
     "removed",
     "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
     "*Too few public methods (1/2)*"
    ],
    [
@@ -10827,6 +10582,90 @@
     "home-assistant",
     "removed",
     "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
     "*Too few public methods (1/2)*"
    ],
    [
@@ -10858,6 +10697,252 @@
     "removed",
     "too-few-public-methods",
     "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (0/2)*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
    ],
    [
     "home-assistant",
@@ -10965,150 +11050,6 @@
     "sentry",
     "removed",
     "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
-    "*Too few public methods (1/2)*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "too-few-public-methods",
     "*Too few public methods (0/2)*"
    ],
    [
@@ -11146,9 +11087,153 @@
     "removed",
     "too-few-public-methods",
     "*Too few public methods (0/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-few-public-methods",
+    "*Too few public methods (1/2)*"
    ]
   ],
-  "commit": "3fa9d3ced"
+  "commit": "5a283699a"
  },
  "11579": {
   "date": "2026-10-11",
@@ -14021,15 +14106,6 @@
    ]
   ],
   "commit": "8851e23b0"
- },
- "11672": {
-  "date": "2026-11-20",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "3171c950e"
  },
  "11673": {
   "date": "2026-11-08",
@@ -18517,15 +18593,6 @@
   ],
   "commit": "cfb3b48e7"
  },
- "11849": {
-  "date": "2026-11-18",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "20ae7b8a9"
- },
  "11852": {
   "date": "2026-11-20",
   "added": 0,
@@ -19741,5 +19808,2404 @@
    ]
   ],
   "commit": "b2a8d21c8"
+ },
+ "11866": {
+  "date": "2026-11-24",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "0f5b123c8"
+ },
+ "11867": {
+  "date": "2026-11-23",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "1bbdd0b2e"
+ },
+ "11870": {
+  "date": "2026-11-24",
+  "added": 318,
+  "removed": 0,
+  "changed": 0,
+  "projects": {
+   "ansible": {
+    "added": 10,
+    "removed": 0,
+    "changed": 0
+   },
+   "astroid": {
+    "added": 3,
+    "removed": 0,
+    "changed": 0
+   },
+   "astropy": {
+    "added": 18,
+    "removed": 0,
+    "changed": 0
+   },
+   "black": {
+    "added": 16,
+    "removed": 0,
+    "changed": 0
+   },
+   "django": {
+    "added": 6,
+    "removed": 0,
+    "changed": 0
+   },
+   "flask": {
+    "added": 3,
+    "removed": 0,
+    "changed": 0
+   },
+   "home-assistant": {
+    "added": 262,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "ansible",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "ansible",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "ansible",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "ansible",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "ansible",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "ansible",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "ansible",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "ansible",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "ansible",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "ansible",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astroid",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astroid",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astroid",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "astropy",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "black",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "django",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "django",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "django",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "django",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "django",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "django",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "flask",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "flask",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "flask",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "use-set-for-membership",
+    "*Consider using set for membership test*"
+   ]
+  ],
+  "commit": "0074368dc"
+ },
+ "11871": {
+  "date": "2026-11-25",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "0d07f6b2d"
+ },
+ "11875": {
+  "date": "2026-11-25",
+  "added": 0,
+  "removed": 63,
+  "changed": 0,
+  "projects": {
+   "home-assistant": {
+    "added": 0,
+    "removed": 4,
+    "changed": 0
+   },
+   "poetry-core": {
+    "added": 0,
+    "removed": 8,
+    "changed": 0
+   },
+   "psycopg": {
+    "added": 0,
+    "removed": 1,
+    "changed": 0
+   },
+   "sentry": {
+    "added": 0,
+    "removed": 50,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "home-assistant",
+    "removed",
+    "no-self-use",
+    "*Method could be a function*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "no-self-use",
+    "*Method could be a function*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "no-self-use",
+    "*Method could be a function*"
+   ],
+   [
+    "poetry-core",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "poetry-core",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "poetry-core",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "poetry-core",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "poetry-core",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "poetry-core",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "poetry-core",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "poetry-core",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "psycopg",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "no-self-use",
+    "*Method could be a function*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "no-self-use",
+    "*Method could be a function*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "no-self-use",
+    "*Method could be a function*"
+   ]
+  ],
+  "commit": "45f78a3a4"
+ },
+ "11885": {
+  "date": "2026-11-29",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "8ba9e87eb"
  }
 }

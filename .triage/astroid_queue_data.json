@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-11-20",
+ "snapshot": "2026-11-29",
  "prs": [
   {
    "n": 2965,
@@ -1061,8 +1061,8 @@
    "milestone": "",
    "size": 182,
    "created": "2026-10-09",
-   "updated": "2026-10-23",
-   "ci": "green",
+   "updated": "2026-11-29",
+   "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
     {
@@ -1141,11 +1141,11 @@
     "Bug 🪳",
     "inference"
    ],
-   "rd": "CHANGES_REQUESTED",
+   "rd": "APPROVED",
    "milestone": "4.4.0",
-   "size": 156,
+   "size": 152,
    "created": "2026-10-12",
-   "updated": "2026-11-16",
+   "updated": "2026-11-20",
    "ci": "green",
    "cifail": 0,
    "links": [
@@ -1297,7 +1297,7 @@
    "milestone": "",
    "size": 148,
    "created": "2026-10-14",
-   "updated": "2026-10-22",
+   "updated": "2026-11-28",
    "ci": "green",
    "cifail": 0,
    "links": []
@@ -1527,7 +1527,7 @@
    "size": 53,
    "created": "2026-10-22",
    "updated": "2026-10-23",
-   "ci": "awaiting-approval",
+   "ci": "green",
    "cifail": 0,
    "links": [
     {
@@ -1610,7 +1610,7 @@
    "size": 222,
    "created": "2026-10-22",
    "updated": "2026-10-23",
-   "ci": "awaiting-approval",
+   "ci": "green",
    "cifail": 0,
    "links": []
   },
@@ -1691,7 +1691,7 @@
    "size": 307,
    "created": "2026-10-23",
    "updated": "2026-10-24",
-   "ci": "awaiting-approval",
+   "ci": "green",
    "cifail": 0,
    "links": [
     {
@@ -1749,11 +1749,11 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 59,
+   "size": 64,
    "created": "2026-10-24",
-   "updated": "2026-11-20",
-   "ci": "failing",
-   "cifail": 1,
+   "updated": "2026-11-24",
+   "ci": "awaiting-approval",
+   "cifail": 0,
    "links": []
   },
   {
@@ -1769,7 +1769,7 @@
    "size": 95,
    "created": "2026-10-26",
    "updated": "2026-10-27",
-   "ci": "awaiting-approval",
+   "ci": "green",
    "cifail": 0,
    "links": [
     {
@@ -1799,7 +1799,7 @@
    "milestone": "",
    "size": 90,
    "created": "2026-10-27",
-   "updated": "2026-11-19",
+   "updated": "2026-11-24",
    "ci": "green",
    "cifail": 0,
    "links": [
@@ -1924,7 +1924,7 @@
    "size": 201,
    "created": "2026-10-29",
    "updated": "2026-11-05",
-   "ci": "awaiting-approval",
+   "ci": "green",
    "cifail": 0,
    "links": [
     {
@@ -1954,7 +1954,7 @@
    "size": 108,
    "created": "2026-10-29",
    "updated": "2026-10-29",
-   "ci": "awaiting-approval",
+   "ci": "green",
    "cifail": 0,
    "links": [
     {
@@ -1984,7 +1984,7 @@
    "size": 44,
    "created": "2026-10-29",
    "updated": "2026-10-29",
-   "ci": "awaiting-approval",
+   "ci": "green",
    "cifail": 0,
    "links": [
     {
@@ -2045,7 +2045,7 @@
    "milestone": "",
    "size": 86,
    "created": "2026-11-03",
-   "updated": "2026-11-08",
+   "updated": "2026-11-28",
    "ci": "failing",
    "cifail": 1,
    "links": [
@@ -2106,8 +2106,8 @@
    "milestone": "4.4.0",
    "size": 69,
    "created": "2026-11-09",
-   "updated": "2026-11-15",
-   "ci": "green",
+   "updated": "2026-11-20",
+   "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
     {
@@ -2136,36 +2136,6 @@
    ]
   },
   {
-   "n": 3471,
-   "a": "hakarrr",
-   "t": "Do not bind functools.partial class attributes before Python 3.14",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "Brain 🧠"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "4.4.0",
-   "size": 171,
-   "created": "2026-11-11",
-   "updated": "2026-11-20",
-   "ci": "green",
-   "cifail": 0,
-   "links": [
-    {
-     "ref": "pylint-dev/pylint#2271",
-     "title": "False positive for ``redundant-keyword-arg`` in class with ``partial()`` class attribute function",
-     "state": "open",
-     "labels": [
-      "False Positive 🦟",
-      "Needs PR"
-     ],
-     "reactions": 4,
-     "pr": false
-    }
-   ]
-  },
-  {
    "n": 3474,
    "a": "ychampion",
    "t": "Return ClassDef from dataclass_transform when __init__ generation is skipped",
@@ -2185,37 +2155,6 @@
    "links": []
   },
   {
-   "n": 3476,
-   "a": "hatemadi15",
-   "t": "Infer typing.NamedTuple as a tuple subclass with the namedtuple API",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "Brain 🧠",
-    "T: NamedTuple"
-   ],
-   "rd": "APPROVED",
-   "milestone": "4.4.0",
-   "size": 97,
-   "created": "2026-11-15",
-   "updated": "2026-11-20",
-   "ci": "green",
-   "cifail": 0,
-   "links": [
-    {
-     "ref": "pylint-dev/pylint#7891",
-     "title": "False positive `no-member` when attempting to access `_asdict`, which is a valid `NamedTuple` method, in a subclass of `NamedTuple`",
-     "state": "open",
-     "labels": [
-      "False Positive 🦟",
-      "Needs PR"
-     ],
-     "reactions": 6,
-     "pr": false
-    }
-   ]
-  },
-  {
    "n": 3477,
    "a": "mohsinaliwork686-rgb",
    "t": "Infer Annotated[X, ...] as X instead of Annotated",
@@ -2228,7 +2167,7 @@
    "milestone": "",
    "size": 97,
    "created": "2026-11-16",
-   "updated": "2026-11-17",
+   "updated": "2026-11-23",
    "ci": "green",
    "cifail": 0,
    "links": [
@@ -2308,21 +2247,203 @@
    "links": []
   },
   {
-   "n": 3481,
-   "a": "grayjk",
-   "t": "fix misspellings found by codespell",
+   "n": 3483,
+   "a": "hector2394",
+   "t": "Avoid reentrant cleanup of attribute inference iterators",
    "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 70,
+   "created": "2026-11-22",
+   "updated": "2026-11-22",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#11860",
+     "title": "\"ValueError: generator already executing\" in astroid _infer_attribute printed at exit (pylint 4.1.x / astroid 4.3.x)",
+     "state": "open",
+     "labels": [],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3484,
+   "a": "Pierre-Sassoulas",
+   "t": "Add a framework for functional tests like in pylint",
+   "draft": true,
    "labels": [
     "Maintenance",
     "Skip news :mute:"
    ],
-   "rd": "CHANGES_REQUESTED",
+   "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 97,
-   "created": "2026-11-19",
-   "updated": "2026-11-20",
-   "ci": "failing",
-   "cifail": 2,
+   "size": 17254,
+   "created": "2026-11-23",
+   "updated": "2026-11-23",
+   "ci": "green",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3485,
+   "a": "hatemadi15",
+   "t": "Make dataclass fields after a KW_ONLY sentinel keyword-only",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 100,
+   "created": "2026-11-23",
+   "updated": "2026-11-23",
+   "ci": "green",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#7881",
+     "title": "False positive with keywords-only fields of dataclasses when using defaulted fields",
+     "state": "closed",
+     "labels": [
+      "False Positive 🦟",
+      "Needs astroid update",
+      "dataclasses"
+     ],
+     "reactions": 0,
+     "pr": false
+    },
+    {
+     "ref": "pylint-dev/pylint#9040",
+     "title": "False positive with dataclasses when inheriting and using defaulted fields",
+     "state": "open",
+     "labels": [
+      "False Positive 🦟",
+      "dataclasses"
+     ],
+     "reactions": 1,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3487,
+   "a": "APX403",
+   "t": "Declare the `numpy.finfo` constants that NumPy 2.4 sets in C",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 129,
+   "created": "2026-11-25",
+   "updated": "2026-11-25",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#10806",
+     "title": "False positive for numpy 2.4.0+",
+     "state": "open",
+     "labels": [
+      "False Positive 🦟",
+      "Lib specific 💅"
+     ],
+     "reactions": 3,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3490,
+   "a": "BlackYuriJDU",
+   "t": "Infer a union of a PEP 695 type parameter as a UnionType",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 85,
+   "created": "2026-11-25",
+   "updated": "2026-11-25",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/astroid#3488",
+     "title": "Ancestor inference fails when a generic base class is parameterized with a union",
+     "state": "open",
+     "labels": [],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3491,
+   "a": "hakarrr",
+   "t": "Do not bind functools.partial class attributes before Python 3.14",
+   "draft": false,
+   "labels": [
+    "Bug 🪳"
+   ],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "4.4.0",
+   "size": 171,
+   "created": "2026-11-25",
+   "updated": "2026-11-26",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#2271",
+     "title": "False positive for ``redundant-keyword-arg`` in class with ``partial()`` class attribute function",
+     "state": "open",
+     "labels": [
+      "False Positive 🦟",
+      "Needs PR"
+     ],
+     "reactions": 4,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3492,
+   "a": "Pushkar-Shahi",
+   "t": "Avoid yielding inside except blocks to prevent generator finalization ValueError",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 107,
+   "created": "2026-11-26",
+   "updated": "2026-11-26",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#11860",
+     "title": "\"ValueError: generator already executing\" in astroid _infer_attribute printed at exit (pylint 4.1.x / astroid 4.3.x)",
+     "state": "open",
+     "labels": [],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3493,
+   "a": "qianeric-backup",
+   "t": "Fix as_string() rendering an unterminated f-string when the body ends with the delimiter",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 46,
+   "created": "2026-11-28",
+   "updated": "2026-11-28",
+   "ci": "awaiting-approval",
+   "cifail": 0,
    "links": []
   }
  ]

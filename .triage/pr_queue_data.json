@@ -1,7 +1,7 @@
 {
- "snapshot": "2026-11-20",
+ "snapshot": "2026-11-29",
  "owner": "Pierre-Sassoulas",
- "open_total": 187,
+ "open_total": 211,
  "open_own": 23,
  "prs": [
   {
@@ -118,7 +118,7 @@
    ],
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 0,
    "cifail": 0,
@@ -204,7 +204,7 @@
    "size": 31,
    "files": 2,
    "created": "2024-07-16",
-   "updated": "2026-11-08",
+   "updated": "2026-11-29",
    "labels": [
     "Documentation :green_book:",
     "Skip news :mute:",
@@ -427,7 +427,7 @@
    "rd": "CHANGES_REQUESTED",
    "merge": "UNKNOWN",
    "ci": "not-run",
-   "citot": 4,
+   "citot": 2,
    "cifail": 0,
    "nrev": 7,
    "mrev": [
@@ -453,7 +453,7 @@
    "size": 891,
    "files": 17,
    "created": "2025-11-16",
-   "updated": "2026-11-14",
+   "updated": "2026-11-29",
    "labels": [
     "Enhancement ✨"
    ],
@@ -461,7 +461,7 @@
    "rd": "CHANGES_REQUESTED",
    "merge": "UNKNOWN",
    "ci": "green",
-   "citot": 44,
+   "citot": 42,
    "cifail": 0,
    "nrev": 5,
    "mrev": [
@@ -496,9 +496,9 @@
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
    "merge": "UNKNOWN",
-   "ci": "failing",
-   "citot": 46,
-   "cifail": 1,
+   "ci": "not-run",
+   "citot": 4,
+   "cifail": 0,
    "nrev": 16,
    "mrev": [
     "Pierre-Sassoulas",
@@ -533,9 +533,9 @@
    "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "failing",
-   "citot": 40,
-   "cifail": 8,
+   "ci": "not-run",
+   "citot": 2,
+   "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [
@@ -567,7 +567,7 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
    "ci": "not-run",
-   "citot": 4,
+   "citot": 2,
    "cifail": 0,
    "nrev": 1,
    "mrev": [
@@ -601,7 +601,7 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
    "ci": "not-run",
-   "citot": 3,
+   "citot": 1,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -660,7 +660,7 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
    "ci": "failing",
-   "citot": 40,
+   "citot": 38,
    "cifail": 11,
    "nrev": 1,
    "mrev": [
@@ -715,41 +715,6 @@
    ]
   },
   {
-   "n": 11177,
-   "a": "xu430",
-   "t": "tests: add optional pytest-random-order for isolation hunting",
-   "draft": false,
-   "size": 67,
-   "files": 6,
-   "created": "2026-07-17",
-   "updated": "2026-10-08",
-   "labels": [
-    "Maintenance",
-    "tests"
-   ],
-   "milestone": "",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
-   "ci": "failing",
-   "citot": 53,
-   "cifail": 1,
-   "nrev": 2,
-   "mrev": [
-    "DanielNoord"
-   ],
-   "links": [
-    [
-     9063,
-     "",
-     ""
-    ]
-   ],
-   "lastcom": [
-    "github-actions",
-    "2026-07-31"
-   ]
-  },
-  {
    "n": 11190,
    "a": "skdas20",
    "t": "Fix superfluous-parens false negative for and/or conditions",
@@ -765,7 +730,7 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
    "ci": "not-run",
-   "citot": 4,
+   "citot": 2,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -797,7 +762,7 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
    "ci": "failing",
-   "citot": 46,
+   "citot": 44,
    "cifail": 3,
    "nrev": 0,
    "mrev": [],
@@ -821,16 +786,16 @@
    "size": 1123,
    "files": 54,
    "created": "2026-07-28",
-   "updated": "2026-11-14",
+   "updated": "2026-11-27",
    "labels": [
     "Enhancement ✨",
     "pyreverse"
    ],
    "milestone": "4.3.0",
    "rd": "CHANGES_REQUESTED",
-   "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
-   "citot": 2,
+   "merge": "MERGEABLE",
+   "ci": "green",
+   "citot": 44,
    "cifail": 0,
    "nrev": 9,
    "mrev": [
@@ -845,8 +810,8 @@
     ]
    ],
    "lastcom": [
-    "Rayyan2235",
-    "2026-10-27"
+    "github-actions",
+    "2026-11-27"
    ]
   },
   {
@@ -866,7 +831,7 @@
    "rd": "CHANGES_REQUESTED",
    "merge": "UNKNOWN",
    "ci": "green",
-   "citot": 50,
+   "citot": 48,
    "cifail": 0,
    "nrev": 3,
    "mrev": [
@@ -901,7 +866,7 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
    "ci": "not-run",
-   "citot": 5,
+   "citot": 3,
    "cifail": 0,
    "nrev": 1,
    "mrev": [
@@ -924,17 +889,17 @@
    "a": "ArockiaRajamanickam",
    "t": "Fix false negative for `disallowed-name` on non-constant module-level names",
    "draft": false,
-   "size": 112,
-   "files": 12,
+   "size": 96,
+   "files": 7,
    "created": "2026-08-09",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "labels": [
     "False Negative 🦋"
    ],
    "milestone": "4.3.0",
    "rd": "CHANGES_REQUESTED",
-   "merge": "CONFLICTING",
-   "ci": "not-run",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
    "citot": 2,
    "cifail": 0,
    "nrev": 4,
@@ -944,7 +909,7 @@
    "links": [],
    "lastcom": [
     "ArockiaRajamanickam",
-    "2026-08-30"
+    "2026-11-23"
    ]
   },
   {
@@ -998,7 +963,7 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
    "ci": "not-run",
-   "citot": 5,
+   "citot": 3,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -1028,7 +993,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 4,
    "cifail": 0,
@@ -1121,14 +1086,14 @@
    "size": 15,
    "files": 3,
    "created": "2026-09-03",
-   "updated": "2026-10-08",
+   "updated": "2026-11-24",
    "labels": [
     "Import system",
     "False Positive 🦟"
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 7,
    "cifail": 0,
@@ -1142,8 +1107,8 @@
     ]
    ],
    "lastcom": [
-    "-",
-    "-"
+    "denysherych3",
+    "2026-11-24"
    ]
   },
   {
@@ -1247,7 +1212,7 @@
    "size": 95,
    "files": 3,
    "created": "2026-09-10",
-   "updated": "2026-10-08",
+   "updated": "2026-11-25",
    "labels": [
     "False Negative 🦋"
    ],
@@ -1267,8 +1232,8 @@
     ]
    ],
    "lastcom": [
-    "github-actions",
-    "2026-09-23"
+    "hereiszepedro",
+    "2026-11-25"
    ]
   },
   {
@@ -1452,7 +1417,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 2,
    "cifail": 0,
    "nrev": 0,
@@ -1550,7 +1515,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "CHANGES_REQUESTED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "failing",
    "citot": 51,
    "cifail": 2,
@@ -1801,10 +1766,10 @@
    "a": "agustin18",
    "t": "Fix false positive 'too-few-public-methods' (R0903) for subscripted generic classes",
    "draft": false,
-   "size": 152,
+   "size": 150,
    "files": 3,
    "created": "2026-10-04",
-   "updated": "2026-10-24",
+   "updated": "2026-11-22",
    "labels": [
     "typing",
     "False Positive 🦟"
@@ -1813,7 +1778,7 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
    "ci": "green",
-   "citot": 43,
+   "citot": 45,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -1825,8 +1790,8 @@
     ]
    ],
    "lastcom": [
-    "github-actions",
-    "2026-10-24"
+    "codspeed",
+    "2026-11-22"
    ]
   },
   {
@@ -1993,7 +1958,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 4,
    "cifail": 0,
@@ -2086,7 +2051,7 @@
    "size": 121,
    "files": 10,
    "created": "2026-10-10",
-   "updated": "2026-11-20",
+   "updated": "2026-11-22",
    "labels": [
     "False Negative 🦋",
     "python 3.14"
@@ -2122,7 +2087,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 53,
    "cifail": 0,
@@ -2254,7 +2219,7 @@
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "green",
    "citot": 60,
    "cifail": 0,
    "nrev": 2,
@@ -2541,7 +2506,7 @@
    "size": 146,
    "files": 4,
    "created": "2026-10-14",
-   "updated": "2026-11-17",
+   "updated": "2026-11-28",
    "labels": [
     "False Positive 🦟",
     "Assignment expression",
@@ -2564,7 +2529,7 @@
    ],
    "lastcom": [
     "shan3520",
-    "2026-11-17"
+    "2026-11-28"
    ]
   },
   {
@@ -2765,41 +2730,6 @@
    ]
   },
   {
-   "n": 11672,
-   "a": "VedantBhayani",
-   "t": "Fix a crash when the output stream cannot encode a message",
-   "draft": false,
-   "size": 127,
-   "files": 3,
-   "created": "2026-10-17",
-   "updated": "2026-11-20",
-   "labels": [
-    "Crash 💥",
-    "backport maintenance/4.1.x"
-   ],
-   "milestone": "4.2.0",
-   "rd": "CHANGES_REQUESTED",
-   "merge": "UNKNOWN",
-   "ci": "green",
-   "citot": 45,
-   "cifail": 0,
-   "nrev": 2,
-   "mrev": [
-    "Pierre-Sassoulas"
-   ],
-   "links": [
-    [
-     9277,
-     "",
-     ""
-    ]
-   ],
-   "lastcom": [
-    "codspeed",
-    "2026-11-20"
-   ]
-  },
-  {
    "n": 11673,
    "a": "mehdimirzafaruk",
    "t": "Emit missing-parentheses-for-call-in-test for methods accessed via attribute",
@@ -2973,7 +2903,7 @@
    "size": 84,
    "files": 5,
    "created": "2026-10-18",
-   "updated": "2026-11-18",
+   "updated": "2026-11-20",
    "labels": [
     "Control flow",
     "Regression",
@@ -2998,8 +2928,8 @@
     ]
    ],
    "lastcom": [
-    "github-actions",
-    "2026-11-18"
+    "agustin18",
+    "2026-11-20"
    ]
   },
   {
@@ -3215,7 +3145,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 4,
    "cifail": 0,
    "nrev": 0,
@@ -3247,7 +3177,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 2,
    "cifail": 0,
    "nrev": 0,
@@ -3312,7 +3242,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 5,
    "cifail": 0,
    "nrev": 0,
@@ -3376,7 +3306,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 4,
    "cifail": 0,
    "nrev": 0,
@@ -3440,8 +3370,8 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
+   "merge": "UNKNOWN",
+   "ci": "not-run",
    "citot": 4,
    "cifail": 0,
    "nrev": 2,
@@ -3472,7 +3402,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -3505,7 +3435,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 3,
    "cifail": 0,
    "nrev": 0,
@@ -3537,7 +3467,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 3,
    "cifail": 0,
    "nrev": 0,
@@ -3629,7 +3559,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 3,
    "cifail": 0,
    "nrev": 0,
@@ -3661,7 +3591,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 4,
    "cifail": 0,
    "nrev": 0,
@@ -3758,7 +3688,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 4,
    "cifail": 0,
    "nrev": 0,
@@ -3790,7 +3720,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 4,
    "cifail": 0,
    "nrev": 0,
@@ -3822,7 +3752,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 4,
    "cifail": 0,
    "nrev": 0,
@@ -3907,7 +3837,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 5,
    "cifail": 0,
    "nrev": 0,
@@ -3974,7 +3904,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 3,
    "cifail": 0,
    "nrev": 0,
@@ -4064,7 +3994,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 43,
    "cifail": 0,
@@ -4123,7 +4053,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 48,
    "cifail": 0,
@@ -4157,7 +4087,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 43,
    "cifail": 0,
@@ -4216,16 +4146,16 @@
    "size": 27,
    "files": 4,
    "created": "2026-11-03",
-   "updated": "2026-11-09",
+   "updated": "2026-11-24",
    "labels": [
     "False Positive 🦟"
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "failing",
-   "citot": 45,
-   "cifail": 1,
+   "ci": "awaiting-approval",
+   "citot": 47,
+   "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [
@@ -4237,7 +4167,7 @@
    ],
    "lastcom": [
     "denysherych3",
-    "2026-11-09"
+    "2026-11-24"
    ]
   },
   {
@@ -4287,7 +4217,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 43,
    "cifail": 0,
@@ -4386,7 +4316,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -4743,7 +4673,7 @@
    "size": 171,
    "files": 5,
    "created": "2026-11-14",
-   "updated": "2026-11-15",
+   "updated": "2026-11-28",
    "labels": [
     "False Positive 🦟"
    ],
@@ -4763,8 +4693,8 @@
     ]
    ],
    "lastcom": [
-    "github-actions",
-    "2026-11-15"
+    "Dio77799",
+    "2026-11-28"
    ]
   },
   {
@@ -4899,7 +4829,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -4932,7 +4862,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "awaiting-approval",
    "citot": 5,
    "cifail": 0,
@@ -4966,7 +4896,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 50,
    "cifail": 0,
@@ -4999,7 +4929,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 32,
    "cifail": 0,
@@ -5032,7 +4962,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 48,
    "cifail": 0,
@@ -5059,7 +4989,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "failing",
    "citot": 30,
    "cifail": 1,
@@ -5141,10 +5071,10 @@
    "a": "VanshajPoonia",
    "t": "Document how to give a reporter plugin its own options",
    "draft": false,
-   "size": 76,
-   "files": 2,
+   "size": 80,
+   "files": 3,
    "created": "2026-11-18",
-   "updated": "2026-11-19",
+   "updated": "2026-11-25",
    "labels": [
     "Documentation :green_book:",
     "Skip news :mute:"
@@ -5152,9 +5082,9 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "failing",
-   "citot": 29,
-   "cifail": 1,
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [
@@ -5167,38 +5097,6 @@
    "lastcom": [
     "codecov",
     "2026-11-18"
-   ]
-  },
-  {
-   "n": 11849,
-   "a": "DeviousCardi",
-   "t": "Emit too-few-format-args for str.format strings with explicit position gaps",
-   "draft": false,
-   "size": 134,
-   "files": 7,
-   "created": "2026-11-18",
-   "updated": "2026-11-19",
-   "labels": [
-    "False Negative 🦋"
-   ],
-   "milestone": "",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
-   "ci": "green",
-   "citot": 48,
-   "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
-   "links": [
-    [
-     8012,
-     "",
-     ""
-    ]
-   ],
-   "lastcom": [
-    "codspeed",
-    "2026-11-19"
    ]
   },
   {
@@ -5298,6 +5196,774 @@
     "-",
     "-"
    ]
+  },
+  {
+   "n": 11855,
+   "a": "wozhenbang2004",
+   "t": "Clarify unused argument suppression in the FAQ",
+   "draft": false,
+   "size": 13,
+   "files": 1,
+   "created": "2026-11-20",
+   "updated": "2026-11-20",
+   "labels": [
+    "Documentation :green_book:",
+    "Skip news :mute:"
+   ],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "failing",
+   "citot": 29,
+   "cifail": 1,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "codecov",
+    "2026-11-20"
+   ]
+  },
+  {
+   "n": 11856,
+   "a": "wozhenbang2004",
+   "t": "Explain mutation in global-variable-not-assigned",
+   "draft": false,
+   "size": 15,
+   "files": 1,
+   "created": "2026-11-20",
+   "updated": "2026-11-20",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     9522,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11858,
+   "a": "a3ylf",
+   "t": "Lint extensionless scripts named after their parent directory",
+   "draft": false,
+   "size": 74,
+   "files": 4,
+   "created": "2026-11-20",
+   "updated": "2026-11-20",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     8050,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11859,
+   "a": "Y2XNishan",
+   "t": "Fix inline message suppression for trailing comments",
+   "draft": false,
+   "size": 395,
+   "files": 5,
+   "created": "2026-11-21",
+   "updated": "2026-11-21",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     945,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11861,
+   "a": "Y2XNishan",
+   "t": "Fix PascalCase class attribute underscore prefixes",
+   "draft": false,
+   "size": 23,
+   "files": 3,
+   "created": "2026-11-22",
+   "updated": "2026-11-22",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11862,
+   "a": "Y2XNishan",
+   "t": "Check constructor arguments for implicitly raised exceptions",
+   "draft": false,
+   "size": 492,
+   "files": 4,
+   "created": "2026-11-22",
+   "updated": "2026-11-22",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11863,
+   "a": "qianeric-backup",
+   "t": "Report an unknown reporter as a usage error instead of a traceback",
+   "draft": false,
+   "size": 17,
+   "files": 2,
+   "created": "2026-11-22",
+   "updated": "2026-11-22",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11864,
+   "a": "Taylor15200",
+   "t": "Avoid raising-bad-type when the called function always raises",
+   "draft": true,
+   "size": 79,
+   "files": 4,
+   "created": "2026-11-22",
+   "updated": "2026-11-22",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11865,
+   "a": "Taylor15200",
+   "t": "Explain how to exempt framework subclasses from R0903",
+   "draft": true,
+   "size": 23,
+   "files": 3,
+   "created": "2026-11-22",
+   "updated": "2026-11-22",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11866,
+   "a": "aryankinha",
+   "t": "Remove redundant token from ignore-long-lines pattern",
+   "draft": false,
+   "size": 15,
+   "files": 6,
+   "created": "2026-11-23",
+   "updated": "2026-11-26",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "green",
+   "citot": 45,
+   "cifail": 0,
+   "nrev": 1,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "aryankinha",
+    "2026-11-25"
+   ]
+  },
+  {
+   "n": 11867,
+   "a": "shan3520",
+   "t": "Fix `undefined-loop-variable` false positive for names in a function signature",
+   "draft": false,
+   "size": 86,
+   "files": 4,
+   "created": "2026-11-23",
+   "updated": "2026-11-24",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "green",
+   "citot": 45,
+   "cifail": 0,
+   "nrev": 1,
+   "mrev": [],
+   "links": [
+    [
+     5480,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "shan3520",
+    "2026-11-24"
+   ]
+  },
+  {
+   "n": 11869,
+   "a": "grayjk",
+   "t": "allow instance attributes for dataclass/NamedTuple w/o public methods",
+   "draft": false,
+   "size": 113,
+   "files": 7,
+   "created": "2026-11-24",
+   "updated": "2026-11-26",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 2,
+   "mrev": [],
+   "links": [
+    [
+     9058,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "grayjk",
+    "2026-11-24"
+   ]
+  },
+  {
+   "n": 11870,
+   "a": "mvanhorn",
+   "t": "Extend use-set-for-membership to all provably hashable objects",
+   "draft": false,
+   "size": 303,
+   "files": 9,
+   "created": "2026-11-24",
+   "updated": "2026-11-24",
+   "labels": [
+    "Enhancement ✨"
+   ],
+   "milestone": "4.2.0",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "green",
+   "citot": 47,
+   "cifail": 0,
+   "nrev": 1,
+   "mrev": [
+    "Pierre-Sassoulas"
+   ],
+   "links": [
+    [
+     4933,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "mvanhorn",
+    "2026-11-24"
+   ]
+  },
+  {
+   "n": 11871,
+   "a": "abhinavrastogi2627",
+   "t": "Fix docstyle quote checks when linting stdin",
+   "draft": false,
+   "size": 97,
+   "files": 3,
+   "created": "2026-11-24",
+   "updated": "2026-11-27",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "green",
+   "citot": 45,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     9053,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "github-actions",
+    "2026-11-25"
+   ]
+  },
+  {
+   "n": 11872,
+   "a": "qianeric-backup",
+   "t": "Report an unknown `--output-format` as a usage error instead of a traceback",
+   "draft": false,
+   "size": 18,
+   "files": 2,
+   "created": "2026-11-25",
+   "updated": "2026-11-25",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11873,
+   "a": "BlackYuriJDU",
+   "t": "Report glob.glob0, glob.glob1 and typing._UnionGenericAlias as deprecated",
+   "draft": false,
+   "size": 29,
+   "files": 7,
+   "created": "2026-11-25",
+   "updated": "2026-11-25",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     11765,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11874,
+   "a": "BlackYuriJDU",
+   "t": "Fix missing-type-doc false positive after positional-only parameters",
+   "draft": false,
+   "size": 103,
+   "files": 5,
+   "created": "2026-11-25",
+   "updated": "2026-11-25",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     11843,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11875,
+   "a": "mvanhorn",
+   "t": "Missing-function-docstring on methods overriding a subscripted base",
+   "draft": false,
+   "size": 117,
+   "files": 5,
+   "created": "2026-11-25",
+   "updated": "2026-11-25",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "green",
+   "citot": 46,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     7934,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "codspeed",
+    "2026-11-25"
+   ]
+  },
+  {
+   "n": 11876,
+   "a": "APX403",
+   "t": "Fix `used-before-assignment` for a `try`/`finally` nested in an `except` handler",
+   "draft": false,
+   "size": 48,
+   "files": 4,
+   "created": "2026-11-26",
+   "updated": "2026-11-26",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     8686,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11879,
+   "a": "shashank11yadav",
+   "t": "Fix unexpected-special-method-signature false positive for positional-only self",
+   "draft": false,
+   "size": 50,
+   "files": 4,
+   "created": "2026-11-26",
+   "updated": "2026-11-26",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     11878,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11880,
+   "a": "Amorth",
+   "t": "Fix the \"Duplication\" report always showing zero duplicated lines",
+   "draft": false,
+   "size": 33,
+   "files": 3,
+   "created": "2026-11-27",
+   "updated": "2026-11-29",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11881,
+   "a": "dualfroz",
+   "t": "pyreverse: add --no-sort-members option",
+   "draft": false,
+   "size": 99,
+   "files": 10,
+   "created": "2026-11-27",
+   "updated": "2026-11-27",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     8776,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11882,
+   "a": "NakulKhanna2001",
+   "t": "Report invalid names on repeated instance attribute assignments",
+   "draft": false,
+   "size": 87,
+   "files": 7,
+   "created": "2026-11-28",
+   "updated": "2026-11-28",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     8879,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11883,
+   "a": "saruk-vedant",
+   "t": "fix: respect boolean values for store_true options in config files",
+   "draft": false,
+   "size": 246,
+   "files": 13,
+   "created": "2026-11-28",
+   "updated": "2026-11-28",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     8460,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11885,
+   "a": "itushw",
+   "t": "Randomize the test order with pytest-random-order",
+   "draft": false,
+   "size": 10,
+   "files": 3,
+   "created": "2026-11-28",
+   "updated": "2026-11-29",
+   "labels": [
+    "Maintenance",
+    "Skip news :mute:"
+   ],
+   "milestone": "",
+   "rd": "CHANGES_REQUESTED",
+   "merge": "UNKNOWN",
+   "ci": "failing",
+   "citot": 40,
+   "cifail": 7,
+   "nrev": 2,
+   "mrev": [
+    "Pierre-Sassoulas"
+   ],
+   "links": [
+    [
+     9063,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "github-actions",
+    "2026-11-29"
+   ]
+  },
+  {
+   "n": 11886,
+   "a": "BlackYuriJDU",
+   "t": "Fix protected-access false positive for a qualified base class",
+   "draft": false,
+   "size": 25,
+   "files": 3,
+   "created": "2026-11-28",
+   "updated": "2026-11-28",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     11884,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11888,
+   "a": "StrikeRougeAgent",
+   "t": "Add a cache-dir option to set where persistent data is stored",
+   "draft": false,
+   "size": 140,
+   "files": 10,
+   "created": "2026-11-29",
+   "updated": "2026-11-29",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     8443,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
   }
  ],
  "issues": [
@@ -5330,6 +5996,19 @@
    "state": "open",
    "state_reason": null,
    "title": "Add different configuration for different sub directories"
+  },
+  {
+   "comments": 3,
+   "labels": [
+    "Bug :beetle:",
+    "Minor 💅",
+    "Needs PR"
+   ],
+   "number": 945,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "# pylint: disable=wrong-spelling-in-comment does not work"
   },
   {
    "comments": 49,
@@ -5573,6 +6252,19 @@
    "title": "Please consider warning on keyword arguments before positional unpacking arguments"
   },
   {
+   "comments": 3,
+   "labels": [
+    "Enhancement ✨",
+    "Checkers",
+    "Needs PR"
+   ],
+   "number": 4933,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "Extends ``use-set-for-membership`` for all hashable classes"
+  },
+  {
    "comments": 9,
    "labels": [
     "False Positive 🦟",
@@ -5679,6 +6371,19 @@
    "state": "open",
    "state_reason": "reopened",
    "title": "Warn if module dunders are below imports"
+  },
+  {
+   "comments": 4,
+   "labels": [
+    "typing",
+    "False Positive 🦟",
+    "Needs PR"
+   ],
+   "number": 5480,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "False positive `undefined-loop-variable` in function signature when the typing match a variable name"
   },
   {
    "comments": 6,
@@ -5923,13 +6628,13 @@
    "title": "False positive `used-before-assignment` with walrus operator inside binary operation"
   },
   {
-   "comments": 3,
+   "comments": 4,
    "labels": [
     "False Positive 🦟",
     "Needs PR"
    ],
    "number": 7548,
-   "reactions": 0,
+   "reactions": 1,
    "state": "open",
    "state_reason": null,
    "title": "unused-import false positive for names in string argument to typing.cast"
@@ -5995,9 +6700,21 @@
    ],
    "number": 7891,
    "reactions": 6,
+   "state": "closed",
+   "state_reason": "completed",
+   "title": "False positive `no-member` when attempting to access `_asdict`, which is a valid `NamedTuple` method, in a subclass of `NamedTuple`"
+  },
+  {
+   "comments": 2,
+   "labels": [
+    "False Positive 🦟",
+    "Needs PR"
+   ],
+   "number": 7934,
+   "reactions": 1,
    "state": "open",
    "state_reason": null,
-   "title": "False positive `no-member` when attempting to access `_asdict`, which is a valid `NamedTuple` method, in a subclass of `NamedTuple`"
+   "title": "Missing Class Docstring false positive when inheriting from a generic class of a TypedDict instance"
   },
   {
    "comments": 3,
@@ -6014,18 +6731,6 @@
    "title": "Incorrect unsupported-membership-test error on TypedDict"
   },
   {
-   "comments": 1,
-   "labels": [
-    "False Negative 🦋",
-    "Needs specification :closed_lock_with_key:"
-   ],
-   "number": 8012,
-   "reactions": 0,
-   "state": "open",
-   "state_reason": null,
-   "title": "False negative `too-few-format-args`"
-  },
-  {
    "comments": 4,
    "labels": [
     "Enhancement ✨",
@@ -6036,6 +6741,19 @@
    "state": "open",
    "state_reason": null,
    "title": "Pyreverse: Duplicated class variables"
+  },
+  {
+   "comments": 6,
+   "labels": [
+    "Bug :beetle:",
+    "Import system",
+    "Needs investigation 🔬"
+   ],
+   "number": 8050,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "Pylint doesn't check file if it's named exactly like the directory where the file is"
   },
   {
    "comments": 18,
@@ -6147,6 +6865,32 @@
    "title": "Incorrect type inferance after a conditional raise"
   },
   {
+   "comments": 1,
+   "labels": [
+    "Enhancement ✨",
+    "Needs PR"
+   ],
+   "number": 8443,
+   "reactions": 3,
+   "state": "open",
+   "state_reason": null,
+   "title": "Allow setting PYLINT_HOME via pyproject.toml"
+  },
+  {
+   "comments": 7,
+   "labels": [
+    "Configuration",
+    "Good first issue",
+    "Hacktoberfest",
+    "Needs PR"
+   ],
+   "number": 8460,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "Pylint does not respect false values for boolean config options in toml files"
+  },
+  {
    "comments": 0,
    "labels": [
     "False Positive 🦟",
@@ -6197,6 +6941,19 @@
   {
    "comments": 0,
    "labels": [
+    "Control flow",
+    "False Positive 🦟",
+    "C: used-before-assignment"
+   ],
+   "number": 8686,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "`used-before-assignment` for assignment in inner try when outer try returns"
+  },
+  {
+   "comments": 0,
+   "labels": [
     "False Positive 🦟",
     "Needs PR"
    ],
@@ -6218,6 +6975,31 @@
    "state": "closed",
    "state_reason": "completed",
    "title": "Recursive defining a function with classmethod decorator triggers crashing"
+  },
+  {
+   "comments": 5,
+   "labels": [
+    "Enhancement ✨",
+    "pyreverse",
+    "Needs PR"
+   ],
+   "number": 8776,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "pyreverse: add option to skip sorting of attribute and method names"
+  },
+  {
+   "comments": 3,
+   "labels": [
+    "False Negative 🦋",
+    "Needs PR"
+   ],
+   "number": 8879,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "Issues with `invalid-name`"
   },
   {
    "comments": 1,
@@ -6281,6 +7063,17 @@
    "title": "E0110 False positive when using attrs.field"
   },
   {
+   "comments": 1,
+   "labels": [
+    "Needs decision :lock:"
+   ],
+   "number": 9053,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "docstyle doesn't work with --from-stdin"
+  },
+  {
    "comments": 4,
    "labels": [
     "False Positive 🦟",
@@ -6293,7 +7086,22 @@
    "title": "Undeserved unexpected-line-ending-format on Windows"
   },
   {
-   "comments": 1,
+   "comments": 8,
+   "labels": [
+    "Proposal 📨",
+    "High priority",
+    "dataclasses",
+    "Needs decision :lock:",
+    "Needs specification :closed_lock_with_key:"
+   ],
+   "number": 9058,
+   "reactions": 22,
+   "state": "open",
+   "state_reason": null,
+   "title": "Do not raise ``too-many-instance-attributes`` on dataclasses or with a higher threshold"
+  },
+  {
+   "comments": 2,
    "labels": [
     "Good first issue",
     "Hacktoberfest",
@@ -6447,18 +7255,6 @@
    "title": "Pyreverse: Duplicate arrows when class attribute is assigned more than once"
   },
   {
-   "comments": 2,
-   "labels": [
-    "Crash 💥",
-    "Needs investigation 🔬"
-   ],
-   "number": 9277,
-   "reactions": 2,
-   "state": "open",
-   "state_reason": null,
-   "title": "Crash - on windows - pylint crashed with a ``AstroidError`` - UnicodeEncodeError: 'charmap' codec can't encode characters in position"
-  },
-  {
    "comments": 0,
    "labels": [
     "Checkers",
@@ -6567,6 +7363,17 @@
    "state": "open",
    "state_reason": null,
    "title": "[too-many-function-args] False negative when calling `super().__init__()` with non-self argument"
+  },
+  {
+   "comments": 4,
+   "labels": [
+    "Documentation :green_book:"
+   ],
+   "number": 9522,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "PyLint reports \"no assignment is done\" but variable is changed in the scope of the procedure"
   },
   {
    "comments": 1,
@@ -7342,6 +8149,24 @@
    "state": "open",
    "state_reason": null,
    "title": "Wrong error hint and false-positive of W9016 `missing-type-doc` (docparams checker) related to positional-only parameters"
+  },
+  {
+   "comments": 0,
+   "labels": [],
+   "number": 11878,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "unexpected-special-method-signature false positive when `self` is positional-only"
+  },
+  {
+   "comments": 0,
+   "labels": [],
+   "number": 11884,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "protected-access false positive for `mod.Parent._foo(self)` when the base class is written as `mod.Parent`"
   }
  ]
 }

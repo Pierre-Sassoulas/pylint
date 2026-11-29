@@ -86,6 +86,41 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    11871: (
+        "review",
+        "green",
+        "confirmed",
+        "New, 97 lines by abhinavrastogi2627 for issue 9053 (Needs decision): docstyle quote checks do not run on <code>--from-stdin</code>. Spelling findings fixed 25 November; 17 CLI regression cases. Green, primer no effect.",
+        "Review; 9053 is labelled Needs decision, so say whether stdin support is wanted.",
+    ),
+    11870: (
+        "review",
+        "green",
+        "confirmed",
+        "New, 303 lines by mvanhorn for your issue 4933 (enhancement, milestone 4.2.0): <code>use-set-for-membership</code> now fires for any provably hashable elements, not only literals. Primer adds 318 (home-assistant 262, astropy 18, black 16, ansible 10), mostly tuples of named constants like <code>e.errno in (errno.ENOENT, errno.ELOOP)</code>; you commented that devs use tuples by default. Optional extension, so only opted-in users see them.",
+        "Review: decide whether named-constant tuples should count; it is an opt-in extension.",
+    ),
+    11875: (
+        "review",
+        "green",
+        "confirmed",
+        "New, 117 lines by mvanhorn for issue 7934 (FP, 1 reaction): <code>missing-function-docstring</code> on methods overriding a subscripted generic base (<code>Base[T]</code>) when astroid cannot infer the subscript. Uses the shared ancestor helper. Green; primer removes 63 (sentry 50, poetry-core 8, home-assistant 4, psycopg 1).",
+        "Review: high primer impact.",
+    ),
+    11867: (
+        "review",
+        "green",
+        "confirmed",
+        "New, 86 lines by shan3520 for issue 5480 (FP): <code>undefined-loop-variable</code> for names in a function signature. chrikrah approved 24 November: the new test fails without the change. Green, primer no effect.",
+        "Merge.",
+    ),
+    11866: (
+        "review",
+        "green",
+        "confirmed",
+        "New, 15 lines by aryankinha for issue 8913 (docs): removes a redundant token from the default <code>ignore-long-lines</code> regex (<code>\\S+</code> already takes the trailing <code>&gt;</code>). chrikrah approved 26 November after running the suite. Green; CodSpeed flask_j2 walltime +9% is noise.",
+        "Merge.",
+    ),
     11663: (
         "author",
         "astroid",
@@ -101,7 +136,7 @@ V = {
         "author",
         "changes",
         "confirmed",
-        "New, 24 lines by agustin18 for issue 9986 (Regression FP): <code>unbalanced-dict-unpacking</code> on <code>.items()</code> of a dict held in an instance attribute or defined in another scope. Green, full coverage, primer clean. 18 November: Pierre requested changes (adds both false positives and false negatives), pushed functional test cases on the branch (CI now red on purpose), asked whether astroid 3392 (len constraints, Pierre) is the right fix, and will merge #11846 first so the branch must rebase.",
+        "New, 24 lines by agustin18 for issue 9986 (Regression FP): <code>unbalanced-dict-unpacking</code> on <code>.items()</code> of a dict held in an instance attribute or defined in another scope. Green, full coverage, primer clean. 18 November: Pierre requested changes (adds both false positives and false negatives), pushed functional test cases on the branch (CI now red on purpose), asked whether astroid 3392 (len constraints, Pierre) is the right fix, and will merge #11846 first so the branch must rebase. 20 November: agustin18 agreed scope is the wrong condition (the four missed cases are never-mutated dicts) and will rework it.",
         "Wait for agustin18 to rebase on #11846 and make the pushed tests pass, or move to astroid 3392.",
     ),
     11683: (
@@ -157,15 +192,15 @@ V = {
         "review",
         "green",
         "confirmed",
-        "85 lines by shan3520 for issue 7538 (FP): <code>used-before-assignment</code> when a branch of a nested conditional expression uses a name its test binds with a walrus. 43/43 green. 9 November: new commit merging the walrus branches (complexity limit); 43/43 green. 17 November: shan3520 pinged you: since the PR opened, a walrus that an <code>and</code>/<code>or</code> may skip no longer counts as always assigned, and the statement-limit fix. Green.",
-        "Review: shan3520 pinged you 17 November.",
+        "85 lines by shan3520 for issue 7538 (FP): <code>used-before-assignment</code> when a branch of a nested conditional expression uses a name its test binds with a walrus. 43/43 green. 9 November: new commit merging the walrus branches (complexity limit); 43/43 green. 17 November: shan3520 pinged you: since the PR opened, a walrus that an <code>and</code>/<code>or</code> may skip no longer counts as always assigned, and the statement-limit fix. Green. 28 November: shan3520 asked jacobtylerwalls (used-before-assignment author) to look.",
+        "Review, or leave it to jacobtylerwalls, who was asked on 28 November.",
     ),
     11205: (
-        "approve",
-        "held",
+        "review",
+        "yours",
         "confirmed",
-        "Issue 7572 (enhancement, Good first issue): pyreverse <code>--theme</code> option for dark-mode diagrams, 971 lines. The author fixed the R0801 duplicate-code on 13 October and pinged you and DudeNr33 on 27 October: all green. Last changes requested by you on 7 October. 3 November: the author merged main; that run is held, so the old green no longer counts.",
-        "Approve the run, then re-review (large; DudeNr33 also requested changes before).",
+        "Issue 7572 (enhancement, Good first issue): pyreverse <code>--theme</code> option for dark-mode diagrams, 971 lines. The author fixed the R0801 duplicate-code on 13 October and pinged you and DudeNr33 on 27 October: all green. Last changes requested by you on 7 October. 3 November: the author merged main; that run is held, so the old green no longer counts. 29 November: you re-reviewed; follow-ups replayed on local branch pr-11205-v2, but pushing them makes R0801 fail CI until the astroid guard removal lands (astroid 4.4.0, #11817). Draft review written. Milestone 4.3.0.",
+        "Post your draft review; push the follow-ups after the astroid 4.4.0 bump.",
     ),
     11621: (
         "review",
@@ -340,13 +375,6 @@ V = {
         "New (18 November), docs only by VanshajPoonia: new section in the plugins how-to on giving a reporter plugin options (register an option-only checker, read <code>self.linter.config</code>), linked from the output docs. Diff read 18 November: no CI or config files, no risky calls, ASCII only. Runs held (3 checks).  19 November: runs approved at 957ad9963 (6), CI running. 19 November: all green except Changelog Entry Check: the approved run carries the opened-event payload, before Skip news was added. Docs only.",
         "Review the docs; re-run or ignore the changelog check (Skip news is set).",
     ),
-    11849: (
-        "review",
-        "green",
-        "confirmed",
-        'New (18 November), 120 lines by DeviousCardi for issue 8012 (FN): <code>"{1}".format(20)</code> needs two arguments but was not reported; now the number of positional arguments needed is the highest explicit position plus one. Also stops <code>too-many-format-args</code> on <code>"{1}".format(20, 21)</code> and <code>"{2} {0}".format(1, 2, 3)</code>. New <code>parse_format_method_string_positions</code> in <code>checkers/utils.py</code>, the old function kept as a wrapper (public helper, signature unchanged). Diff read 18 November: no CI or config files, no risky calls, ASCII only. Runs held (3 checks).  19 November: runs approved at 20ae7b8a9 (8), CI running. 19 November: CI green at 20ae7b8a9 (45 pass).',
-        "Review: CI green, explicit-position counting in the new format-string parser.",
-    ),
     11852: (
         "review",
         "green",
@@ -362,11 +390,130 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11856: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 15 lines by wozhenbang2004: <code>global-variable-not-assigned</code> details explain that mutating a global does not need <code>global</code>. Docs only. Runs held.",
+        "Approve the run, then merge: docs.",
+    ),
+    11865: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 23 lines by Taylor15200: docs on exempting framework subclasses from R0903, plus an option help tweak in <code>design_analysis.py</code>. Runs held.",
+        "Approve the run, then review: docs.",
+    ),
+    11881: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 99 lines by dualfroz for issue 8776 (enhancement, pyreverse): <code>--no-sort-members</code> keeps attribute and method order as in the source. Runs held.",
+        "Approve the run, then review with DudeNr33.",
+    ),
+    11864: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 79 lines by Taylor15200 for issue 4772 (enhancement, High effort): no <code>raising-bad-type</code> when raising the result of a function that always raises. Runs held.",
+        "Approve the run, then review.",
+    ),
+    11862: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 492 lines by Y2XNishan for issue 4033 (FN): constructor arguments not checked for <code>raise MyError</code> (implicit instantiation). Large for a FN. Runs held.",
+        "Approve the run when time allows; big review.",
+    ),
+    11882: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 87 lines by NakulKhanna2001 for issue 8879 (FN): <code>invalid-name</code> not reported on repeated instance attribute assignments. Runs held.",
+        "Approve the run, then review: check the primer for new invalid-name hits.",
+    ),
+    11861: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 23 lines by Y2XNishan for issue 6568 (invalid-name FP/FN): PascalCase class attribute naming style rejects underscore prefixes. Runs held.",
+        "Approve the run, then review.",
+    ),
+    11876: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 48 lines by APX403 for issue 8686 (FP, Control flow): <code>used-before-assignment</code> for an assignment in an inner <code>try</code>/<code>finally</code> nested in an <code>except</code> handler. Runs held.",
+        "Approve the run, then review.",
+    ),
+    11879: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 50 lines by shashank11yadav (issue author) for 11878 (FP): <code>unexpected-special-method-signature</code> miscounts when <code>self</code> is positional-only (<code>def __exit__(self, /, exc_type, value, tb)</code>). Runs held.",
+        "Approve the run, then review.",
+    ),
+    11886: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 25 lines by BlackYuriJDU for issue 11884 (FP, filed 28 November): <code>protected-access</code> on <code>mod.Parent._foo(self)</code> when the base is written <code>mod.Parent</code>. Small change in the class checker. This author opened duplicates (11873, 11874); this one has no other PR. Runs held.",
+        "Approve the run, then review.",
+    ),
+    11888: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 140 lines by StrikeRougeAgent for issue 8443 (enhancement, 3 reactions): new <code>cache-dir</code> option to set where persistent data (stats cache) is stored, instead of only <code>PYLINT_HOME</code>. Touches <code>caching.py</code>, right after the GHSA-r376 symlink fix there: check it keeps the symlink refusal and the 0700 mode. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held.",
+        "Approve the run, then review against the 4.1.5 security fix in caching.py.",
+    ),
+    11863: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 17 lines by qianeric-backup: an unknown <code>--output-format</code> reporter escapes argparse as an <code>InvalidReporterError</code> traceback; now a usage error. Same author opened the same fix again as 11872. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held.",
+        "Approve the run, then review; close 11872 as its duplicate.",
+    ),
+    11883: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 246 lines by saruk-vedant for issue 8460 (Configuration, Good first issue): <code>store_true</code> options ignore <code>false</code> in ini/toml config. Earlier attempts 10903 and 11540 were closed on 4 October; this is the only open one. Config functional tests for true/false/invalid. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held.",
+        "Approve the run, then review against the reasons 10903/11540 were closed.",
+    ),
+    11880: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 33 lines by Amorth (no issue): with <code>--reports=y</code> the Duplication table always shows 0 duplicated lines even when R0801 fires. Small fix in <code>symilar.py</code> plus unit test. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held.",
+        "Approve the run, then review: small.",
+    ),
+    11859: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 395 lines by Y2XNishan for issue 945 (bug, Minor): <code># pylint: disable=wrong-spelling-in-comment</code> on a trailing comment does not suppress the message for that comment. Touches <code>message_state_handler</code> and <code>file_state</code>: core pragma handling, big for a Minor issue. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held.",
+        "Approve the run, then review carefully: core pragma state.",
+    ),
+    11858: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 74 lines by a3ylf for issue 8050 (bug): an extensionless script named like its parent directory is not linted. Fix in <code>expand_modules</code>, unit test plus a CLI test that runs <code>python -m pylint</code> in a subprocess (same as existing tests). Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held.",
+        "Approve the run, then review.",
+    ),
+    11869: (
+        "approve",
+        "held",
+        "confirmed",
+        "Trusted (grayjk). Issue 9058 (High priority, 22 reactions): no <code>too-many-instance-attributes</code> on dataclasses and NamedTuple classes without public methods. Option 1 from 9058 (your pick). chrikrah approved 26 November after the description was fixed to match the code; an inherited public method is not counted, documented in <code>details.rst</code>. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held.",
+        "Approve the run; merge when green (4.2.0 ride-along).",
+    ),
     11824: (
         "review",
         "green",
         "confirmed",
-        "New (14 November), 160 lines by Dio77799 for issue 8501 (false positive): <code>import pkg.sub</code> reported unused when the submodule is only reached through another binding of the package (<code>import pkg as alias; alias.sub</code>, <code>from pkg import mid</code>). Before reporting a dotted import, walks every <code>Name</code> in the scope (the module for top-level imports), follows its attribute chain and checks whether a binding of that name is an import of a parent package. Diff read 14 November: only variables.py and tests, no risky calls, ASCII only. Watch: <code>scope.nodes_of_class(nodes.Name)</code> per unused dotted import is a full-module walk with a <code>lookup</code> per matching name, so cost grows with module size times unused dotted imports; check the benchmark/primer timing. 15 November CI at ab8b9a957: green. Primer removes astropy <code>Unused import pyarrow.csv</code> (the fix, true) and an astropy <code>no-member</code> on <code>ndarray.mask</code> that the change cannot touch (noise); pandas L505 noise.",
+        "New (14 November), 160 lines by Dio77799 for issue 8501 (false positive): <code>import pkg.sub</code> reported unused when the submodule is only reached through another binding of the package (<code>import pkg as alias; alias.sub</code>, <code>from pkg import mid</code>). Before reporting a dotted import, walks every <code>Name</code> in the scope (the module for top-level imports), follows its attribute chain and checks whether a binding of that name is an import of a parent package. Diff read 14 November: only variables.py and tests, no risky calls, ASCII only. Watch: <code>scope.nodes_of_class(nodes.Name)</code> per unused dotted import is a full-module walk with a <code>lookup</code> per matching name, so cost grows with module size times unused dotted imports; check the benchmark/primer timing. 15 November CI at ab8b9a957: green. Primer removes astropy <code>Unused import pyarrow.csv</code> (the fix, true) and an astropy <code>no-member</code> on <code>ndarray.mask</code> that the change cannot touch (noise); pandas L505 noise. 28 November: the author pinged (fixes a CPython <code>concurrent/futures/process.py</code> case).",
         "Review: check the cost of the module walk per dotted import (benchmark job), otherwise small and correct on the primer.",
     ),
     11816: (
@@ -487,13 +634,6 @@ V = {
         "confirmed",
         'New, 37 lines by Parsiffall1 for issue 9239 (FP): <code>too-many-function-args</code> on <code>self.handlers["handle"](self, 1)</code>, a function taken from a class-level dict and called with explicit <code>self</code>. A bare <code>FunctionDef</code> is never bound, so <code>_determine_callable</code> now counts no implicit <code>self</code>; that replaces the old special case for calls inside the class body (removed). The whole functional suite will tell whether the removal is safe. Not run locally. 8 November: 46 green, full suite passes with the old special case removed, primer no effect.',
         "Review.",
-    ),
-    11778: (
-        "retrigger",
-        "rerun",
-        "confirmed",
-        "New, 27 lines by denysherych3 (first PR) for issue 11353 (FP): <code>reimported</code> for <code>from . import json as my_json</code> next to <code>import json</code>, because the empty relative base made the name a bare <code>json</code>. Resolves the relative base to its absolute name with <code>get_import_name</code>. Second PR for this issue: #11377 (rzaman8677, 15 lines, CI never ran) skips every relative import instead, which would also hide a real reimport (<code>import pkg.mod</code> then <code>from . import mod</code> inside <code>pkg</code>). This one is the more precise. Not run locally. 8 November: 42 green; only CodeQL <code>Analyze (python)</code> red (bundle download HTTP 504, infra). Primer removes 3 flask <code>reimported</code> on <code>import typing as t</code> next to <code>from . import typing as ft</code> (flask's own <code>flask/typing.py</code>): true FPs, the issue's exact case.",
-        "Rerun CodeQL, review; close #11377 in its favour.",
     ),
     11775: (
         "author",
@@ -981,6 +1121,13 @@ V = {
         "Approve the run.",
     ),
     # ---- retrigger --------------------------------------------------------
+    11855: (
+        "retrigger",
+        "red",
+        "confirmed",
+        "New, 13 lines by wozhenbang2004: FAQ clarification on suppressing <code>unused-argument</code>. Only red check is the changelog check, from before the Skip news label.",
+        "Re-run the changelog check, then merge: docs.",
+    ),
     11581: (
         "retrigger",
         "rerun",
@@ -994,8 +1141,8 @@ V = {
         "decide",
         "dup",
         "duplicate",
-        "15 lines by rzaman8677 for issue 11353 (FP, <code>reimported</code> on <code>from . import json</code> next to <code>import json</code>), CI never ran since 3 September. Skips the comparison for any relative import, so it would also hide a real reimport through a relative path. #11778 (2 November) resolves the absolute name instead.",
-        "Close in favour of #11778 once that is green, with thanks.",
+        "15 lines by rzaman8677 for issue 11353 (FP, <code>reimported</code> on <code>from . import json</code> next to <code>import json</code>), CI never ran since 3 September. Skips the comparison for any relative import, so it would also hide a real reimport through a relative path. #11778 (2 November) resolves the absolute name instead. 24 November: 11778's author wants to close theirs in favour of this one.",
+        "Decide together with 11778.",
     ),
     11376: (
         "retrigger",
@@ -1060,12 +1207,12 @@ V = {
         "Retrigger. The size needs a primer run before review.",
     ),
     # ---- author's move ----------------------------------------------------
-    11672: (
-        "review",
-        "yours",
-        "crash",
-        "Crash 9277 (2 reactions): <code>UnicodeEncodeError</code> when stdout cannot encode a message. Green, chrikrah approved, but you requested changes on 22 October: the 9277 traceback goes through colorama's <code>AnsiToWin32</code> wrapper in <code>ColorizedTextReporter</code>, which this PR may not fix; plus a fragment rewording. 20 November: you took it over and pushed 2f3501bce (sanitize with the stream encoding before the first write, <code>AnsiToWin32.stream.encoding</code> read, tests with a chunked writer and real colorama) plus a fragment edit. 45 checks: all green except CodSpeed walltime (cold_start -7.8%, flask_j2 -8.9%), walltime noise on an output-path change. Your 22 October change request still blocks; chrikrah approved earlier. Milestone 4.2.0, backport label still on.",
-        "Dismiss your own change request, approve, merge; backport.",
+    11885: (
+        "author",
+        "changes",
+        "confirmed",
+        "New, 10 lines by itushw, takes over 11177 (closed): optional <code>pytest-random-order</code> for issue 9063. You requested changes 29 November: fix the isolation failures it finds before merging, run it several times. CI red (7).",
+        "Wait for the author.",
     ),
     11715: (
         "review",
@@ -1159,11 +1306,11 @@ V = {
         "After astroid 4.4.0: re-run CI and merge, or close it if the 11817 test already covers the case.",
     ),
     11241: (
-        "author",
-        "waiting",
+        "approve",
+        "held",
         "confirmed",
-        "Conflicting, no CI, four reviews deep. Author replied end of August.",
-        "Needs a rebase from the author before anything else.",
+        "Conflicting, no CI, four reviews deep. Author replied end of August. 23 November: the author came back, resolved the merge conflict with #11080 (291e5a24) and marked your three threads resolved (addressed in d9fcdc8). Runs held.",
+        "Approve the run, then re-review your three threads.",
     ),
     11255: (
         "author",
@@ -1171,13 +1318,6 @@ V = {
         "confirmed",
         "Changes requested, no CI run, author's last reply in mid-August.",
         "Waiting on the author.",
-    ),
-    11177: (
-        "author",
-        "waiting",
-        "feature",
-        "Optional pytest-random-order for isolation hunting; one red check, one maintainer review.",
-        "Low stakes, decide yes or no rather than letting it age.",
     ),
     11194: (
         "author",
@@ -1205,7 +1345,7 @@ V = {
         "author",
         "waiting",
         "confirmed",
-        "Released: 2 checks red out of 48, patch coverage 85%, and no changelog fragment.",
+        "Released: 2 checks red out of 48, patch coverage 85%, and no changelog fragment. 25 November: hereiszepedro reviewed (also fixes 8419): duplicate message when astroid already infers the annotated name, plus two more findings. Author's move.",
         "Waiting on the author.",
     ),
     11450: (
@@ -1233,6 +1373,34 @@ V = {
         "Ask for a rebase onto #11011, keeping only the package-root fix.",
     ),
     # ---- decide first -----------------------------------------------------
+    11778: (
+        "decide",
+        "dup pair",
+        "dup",
+        "27 lines by denysherych3 for issue 11353 (FP): <code>reimported</code> for <code>from . import json as my_json</code> next to <code>import json</code>. Resolves the relative base to its absolute name, the more precise of the two PRs (primer removes 3 true flask FPs). 24 November: the author said they would close it in favour of 11377 (opened earlier, skips every relative import, so it would hide a real reimport) and reported one remaining case there (relative import inside a function). Still open.",
+        "Decide which one to keep: ask denysherych3 to keep 11778 open (more precise) and close 11377, or take 11377 with the precise resolution.",
+    ),
+    11874: (
+        "decide",
+        "duplicate",
+        "dup",
+        "BlackYuriJDU, 103 lines for issue 11843: <code>missing-type-doc</code> after positional-only parameters, third PR for it after 11845 (green, in review) and 11854 (already labelled Duplicate).",
+        "Close as a duplicate of 11845.",
+    ),
+    11873: (
+        "decide",
+        "duplicate",
+        "dup",
+        "BlackYuriJDU, 29 lines for issue 11765: the same glob.glob0/glob.glob1/typing._UnionGenericAlias deprecation entries as 11766 (YashG1836, milestone 4.2.0, green, opened first).",
+        "Close as a duplicate of 11766.",
+    ),
+    11872: (
+        "decide",
+        "duplicate",
+        "dup",
+        "Same fix as 11863 by the same author (qianeric-backup), opened 3 days later: unknown reporter as a usage error instead of a traceback.",
+        "Close as a duplicate of 11863.",
+    ),
     11854: (
         "decide",
         "dup",
@@ -1877,7 +2045,8 @@ RELEASE = {
             'Get a review, or merge it yourself on the "strictly makes astroid better" basis '
             "you announced: set a date and say so on the PR.",
             "the only blocker of astroid 4.4.0, so of pylint 4.2.0. Green, mergeable, yours. "
-            "Review requested from DanielNoord; cdce8p asked on 14 November, no answer in 6 days.",
+            "Review requested from DanielNoord; cdce8p asked on 14 November: no activity at all "
+            "in 15 days (29 November).",
         ),
         (
             "https://github.com/pylint-dev/astroid/milestone/129",
@@ -1900,16 +2069,21 @@ RELEASE = {
     ],
     # Astroid milestone PRs whose state the data does not show: n -> action.
     "astroid_notes": {
-        3454: "pypy3.11 cancelled at the 20-minute timeout (7 minutes on main), everything "
-        "else green. Same on 3476 today, so likely the runner: re-run the cancelled job "
-        "(command below); if it times out again, ask the author.",
-        3476: "Merge once the pypy3.11 re-run passes (cancelled at the 20-minute timeout, "
-        "everything else green, you approved).",
+        3454: "pypy3.11 cancelled at the 20-minute timeout on 20 November, everything else "
+        "green; the re-run was never done. Re-run it (command below), then review.",
+        3384: "You approved on 20 November; pypy3.11 cancelled at the timeout, everything else "
+        "green. Re-run it (command below), then merge.",
+        3491: "Replaces 3471 (closed by mistake, fork deleted; same changes after your updates, "
+        "you were about to merge it). Diff read 29 November: no CI files, ASCII only. "
+        "Approve the run (command below), then merge.",
+        3468: "New commit since 20 November, runs held again. Diff read 29 November: no CI "
+        "files, ASCII only. Approve the run (command below), then review.",
     },
     # Commands for the astroid items above (re-runs of cancelled jobs).
     "astroid_commands": [
-        "gh run rerun 43758488228 --repo pylint-dev/astroid --failed  # 3476 pypy",
         "gh run rerun 44739988584 --repo pylint-dev/astroid --failed  # 3454 pypy",
+        "gh run rerun 44827773589 --repo pylint-dev/astroid --failed  # 3384 pypy",
+        'for pr in 3491 3468; do sha=$(gh pr view "$pr" --repo pylint-dev/astroid --json headRefOid --jq .headRefOid); gh api "repos/pylint-dev/astroid/actions/runs?head_sha=$sha&status=action_required" --jq \'.workflow_runs[].id\' | xargs -I{} gh api -X POST "repos/pylint-dev/astroid/actions/runs/{}/approve"; done',
     ],
     # Your own PRs in the milestone that are not the gate: n -> (title, action, why).
     "own": {
@@ -1944,7 +2118,7 @@ if RELEASE:
         '<p class="rubric">The release date is set by the gate below, nothing else. Until it opens, '
         "merge as many fixes as possible: the milestone items first, then the best-ranked ready "
         "pull requests (all fixes merged before the cut ship in "
-        f"{E(pylint_v)}, as there is no more 4.1.x). When the gate opens, release at once: whatever "
+        f"{E(pylint_v)}). When the gate opens, release at once: whatever "
         "is not merged moves to the next patch milestone, it never holds the release.</p>"
         "<h4>Gate (in order)</h4><ol>"
         + "".join(_gate_item(*g) for g in RELEASE["gate"])
