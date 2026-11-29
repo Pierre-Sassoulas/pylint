@@ -5233,7 +5233,10 @@
    "files": 1,
    "created": "2026-11-20",
    "updated": "2026-11-20",
-   "labels": [],
+   "labels": [
+    "Documentation :green_book:",
+    "Skip news :mute:"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5263,7 +5266,10 @@
    "files": 4,
    "created": "2026-11-20",
    "updated": "2026-11-20",
-   "labels": [],
+   "labels": [
+    "Bug :beetle:",
+    "Import system"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5293,7 +5299,10 @@
    "files": 5,
    "created": "2026-11-21",
    "updated": "2026-11-21",
-   "labels": [],
+   "labels": [
+    "Bug :beetle:",
+    "C: Pragma's"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5323,7 +5332,10 @@
    "files": 3,
    "created": "2026-11-22",
    "updated": "2026-11-22",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟",
+    "C: invalid-name"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5347,7 +5359,9 @@
    "files": 4,
    "created": "2026-11-22",
    "updated": "2026-11-22",
-   "labels": [],
+   "labels": [
+    "False Negative 🦋"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5371,7 +5385,10 @@
    "files": 2,
    "created": "2026-11-22",
    "updated": "2026-11-22",
-   "labels": [],
+   "labels": [
+    "Bug :beetle:",
+    "Command line"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5395,7 +5412,10 @@
    "files": 4,
    "created": "2026-11-22",
    "updated": "2026-11-22",
-   "labels": [],
+   "labels": [
+    "Enhancement ✨",
+    "Control flow"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5419,7 +5439,10 @@
    "files": 3,
    "created": "2026-11-22",
    "updated": "2026-11-22",
-   "labels": [],
+   "labels": [
+    "Documentation :green_book:",
+    "Skip news :mute:"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5443,7 +5466,9 @@
    "files": 6,
    "created": "2026-11-23",
    "updated": "2026-11-26",
-   "labels": [],
+   "labels": [
+    "Maintenance"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5467,7 +5492,9 @@
    "files": 4,
    "created": "2026-11-23",
    "updated": "2026-11-24",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5497,7 +5524,10 @@
    "files": 7,
    "created": "2026-11-24",
    "updated": "2026-11-26",
-   "labels": [],
+   "labels": [
+    "Enhancement ✨",
+    "dataclasses"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5561,7 +5591,10 @@
    "files": 3,
    "created": "2026-11-24",
    "updated": "2026-11-27",
-   "labels": [],
+   "labels": [
+    "Bug :beetle:",
+    "Optional Checkers"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5591,7 +5624,11 @@
    "files": 2,
    "created": "2026-11-25",
    "updated": "2026-11-25",
-   "labels": [],
+   "labels": [
+    "Bug :beetle:",
+    "Command line",
+    "Duplicate 🐫"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5615,7 +5652,10 @@
    "files": 7,
    "created": "2026-11-25",
    "updated": "2026-11-25",
-   "labels": [],
+   "labels": [
+    "Duplicate 🐫",
+    "False Negative 🦋"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5645,7 +5685,11 @@
    "files": 5,
    "created": "2026-11-25",
    "updated": "2026-11-25",
-   "labels": [],
+   "labels": [
+    "Duplicate 🐫",
+    "False Positive 🦟",
+    "Optional Checkers"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5675,7 +5719,9 @@
    "files": 5,
    "created": "2026-11-25",
    "updated": "2026-11-25",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5705,7 +5751,11 @@
    "files": 4,
    "created": "2026-11-26",
    "updated": "2026-11-26",
-   "labels": [],
+   "labels": [
+    "Control flow",
+    "False Positive 🦟",
+    "C: used-before-assignment"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5735,7 +5785,9 @@
    "files": 4,
    "created": "2026-11-26",
    "updated": "2026-11-26",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5765,7 +5817,10 @@
    "files": 3,
    "created": "2026-11-27",
    "updated": "2026-11-29",
-   "labels": [],
+   "labels": [
+    "Bug :beetle:",
+    "duplicate-code"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5789,7 +5844,10 @@
    "files": 10,
    "created": "2026-11-27",
    "updated": "2026-11-27",
-   "labels": [],
+   "labels": [
+    "Enhancement ✨",
+    "pyreverse"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5819,7 +5877,10 @@
    "files": 7,
    "created": "2026-11-28",
    "updated": "2026-11-28",
-   "labels": [],
+   "labels": [
+    "False Negative 🦋",
+    "C: invalid-name"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5849,7 +5910,10 @@
    "files": 13,
    "created": "2026-11-28",
    "updated": "2026-11-28",
-   "labels": [],
+   "labels": [
+    "Bug :beetle:",
+    "Configuration"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5914,7 +5978,9 @@
    "files": 3,
    "created": "2026-11-28",
    "updated": "2026-11-28",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
@@ -5944,7 +6010,10 @@
    "files": 10,
    "created": "2026-11-29",
    "updated": "2026-11-29",
-   "labels": [],
+   "labels": [
+    "Enhancement ✨",
+    "Configuration"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",

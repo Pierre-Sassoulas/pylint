@@ -2251,12 +2251,15 @@
    "a": "hector2394",
    "t": "Avoid reentrant cleanup of attribute inference iterators",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 70,
    "created": "2026-11-22",
-   "updated": "2026-11-22",
+   "updated": "2026-11-29",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -2264,7 +2267,10 @@
      "ref": "pylint-dev/pylint#11860",
      "title": "\"ValueError: generator already executing\" in astroid _infer_attribute printed at exit (pylint 4.1.x / astroid 4.3.x)",
      "state": "open",
-     "labels": [],
+     "labels": [
+      "Bug :beetle:",
+      "Astroid"
+     ],
      "reactions": 0,
      "pr": false
     }
@@ -2293,12 +2299,16 @@
    "a": "hatemadi15",
    "t": "Make dataclass fields after a KW_ONLY sentinel keyword-only",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠",
+    "dataclasses"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 100,
    "created": "2026-11-23",
-   "updated": "2026-11-23",
+   "updated": "2026-11-29",
    "ci": "green",
    "cifail": 0,
    "links": [
@@ -2332,12 +2342,15 @@
    "a": "APX403",
    "t": "Declare the `numpy.finfo` constants that NumPy 2.4 sets in C",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 129,
    "created": "2026-11-25",
-   "updated": "2026-11-25",
+   "updated": "2026-11-29",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -2359,12 +2372,15 @@
    "a": "BlackYuriJDU",
    "t": "Infer a union of a PEP 695 type parameter as a UnionType",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 85,
    "created": "2026-11-25",
-   "updated": "2026-11-25",
+   "updated": "2026-11-29",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -2372,7 +2388,10 @@
      "ref": "pylint-dev/astroid#3488",
      "title": "Ancestor inference fails when a generic base class is parameterized with a union",
      "state": "open",
-     "labels": [],
+     "labels": [
+      "Bug 🪳",
+      "inference"
+     ],
      "reactions": 0,
      "pr": false
     }
@@ -2412,12 +2431,16 @@
    "a": "Pushkar-Shahi",
    "t": "Avoid yielding inside except blocks to prevent generator finalization ValueError",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Duplicate 🐫",
+    "inference"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 107,
    "created": "2026-11-26",
-   "updated": "2026-11-26",
+   "updated": "2026-11-29",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -2425,7 +2448,10 @@
      "ref": "pylint-dev/pylint#11860",
      "title": "\"ValueError: generator already executing\" in astroid _infer_attribute printed at exit (pylint 4.1.x / astroid 4.3.x)",
      "state": "open",
-     "labels": [],
+     "labels": [
+      "Bug :beetle:",
+      "Astroid"
+     ],
      "reactions": 0,
      "pr": false
     }
@@ -2436,12 +2462,15 @@
    "a": "qianeric-backup",
    "t": "Fix as_string() rendering an unterminated f-string when the body ends with the delimiter",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "ast"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 46,
    "created": "2026-11-28",
-   "updated": "2026-11-28",
+   "updated": "2026-11-29",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": []
