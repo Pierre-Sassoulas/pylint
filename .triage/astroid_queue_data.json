@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-11-29",
+ "snapshot": "2026-12-01",
  "prs": [
   {
    "n": 2965,
@@ -122,34 +122,6 @@
       "Needs astroid update"
      ],
      "reactions": 0,
-     "pr": false
-    }
-   ]
-  },
-  {
-   "n": 3120,
-   "a": "Pierre-Sassoulas",
-   "t": "Add inference for t-strings",
-   "draft": false,
-   "labels": [
-    "Enhancement ✨"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "4.4.0",
-   "size": 494,
-   "created": "2026-06-28",
-   "updated": "2026-11-14",
-   "ci": "green",
-   "cifail": 0,
-   "links": [
-    {
-     "ref": "pylint-dev/astroid#2789",
-     "title": "TemplateString: Proper inference similar to JoinedStr._infer and additional tests for the as_string()",
-     "state": "open",
-     "labels": [
-      "python 3.14"
-     ],
-     "reactions": 2,
      "pr": false
     }
    ]
@@ -345,7 +317,7 @@
    "draft": false,
    "labels": [
     "Bug 🪳",
-    "backport maintenance/4.3.x"
+    "backport maintenance/4.4.x"
    ],
    "rd": "CHANGES_REQUESTED",
    "milestone": "4.5.0",
@@ -399,7 +371,7 @@
    "size": 431,
    "created": "2026-08-12",
    "updated": "2026-08-21",
-   "ci": "green",
+   "ci": "not-run",
    "cifail": 0,
    "links": [
     {
@@ -901,11 +873,11 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 136,
+   "size": 71,
    "created": "2026-10-03",
-   "updated": "2026-10-26",
-   "ci": "green",
-   "cifail": 0,
+   "updated": "2026-11-30",
+   "ci": "failing",
+   "cifail": 6,
    "links": []
   },
   {
@@ -1131,48 +1103,6 @@
    "ci": "green",
    "cifail": 0,
    "links": []
-  },
-  {
-   "n": 3384,
-   "a": "haigou-web",
-   "t": "Fix order-dependent inference caused by caching budget-truncated results",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "inference"
-   ],
-   "rd": "APPROVED",
-   "milestone": "4.4.0",
-   "size": 152,
-   "created": "2026-10-12",
-   "updated": "2026-11-20",
-   "ci": "green",
-   "cifail": 0,
-   "links": [
-    {
-     "ref": "pylint-dev/pylint#11582",
-     "title": "Output varies based on file order",
-     "state": "open",
-     "labels": [
-      "Bug :beetle:",
-      "Astroid",
-      "inference"
-     ],
-     "reactions": 0,
-     "pr": false
-    },
-    {
-     "ref": "pylint-dev/astroid#3383",
-     "title": "Inference cache stores results truncated by the inference budget, making inference order-dependent",
-     "state": "open",
-     "labels": [
-      "Bug 🪳",
-      "inference"
-     ],
-     "reactions": 0,
-     "pr": false
-    }
-   ]
   },
   {
    "n": 3385,
@@ -1641,41 +1571,13 @@
     "Bug 🪳"
    ],
    "rd": "REVIEW_REQUIRED",
-   "milestone": "4.4.0",
+   "milestone": "",
    "size": 101,
    "created": "2026-10-23",
-   "updated": "2026-11-15",
+   "updated": "2026-11-30",
    "ci": "green",
    "cifail": 0,
    "links": []
-  },
-  {
-   "n": 3441,
-   "a": "LJimmy007",
-   "t": "Continue applying transforms after a None return",
-   "draft": false,
-   "labels": [
-    "Bug 🪳"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "",
-   "size": 91,
-   "created": "2026-10-23",
-   "updated": "2026-11-20",
-   "ci": "green",
-   "cifail": 0,
-   "links": [
-    {
-     "ref": "pylint-dev/astroid#809",
-     "title": "Next transformer not called if previous transformer returns `None`.",
-     "state": "open",
-     "labels": [
-      "Bug 🪳"
-     ],
-     "reactions": 0,
-     "pr": false
-    }
-   ]
   },
   {
    "n": 3442,
@@ -1883,34 +1785,6 @@
    ]
   },
   {
-   "n": 3454,
-   "a": "rahul05ranjan",
-   "t": "Expand PEP 604 unions in isinstance()/issubclass() classinfo",
-   "draft": false,
-   "labels": [
-    "Bug 🪳"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "4.4.0",
-   "size": 155,
-   "created": "2026-10-29",
-   "updated": "2026-11-20",
-   "ci": "green",
-   "cifail": 0,
-   "links": [
-    {
-     "ref": "pylint-dev/astroid#3453",
-     "title": "isinstance() / issubclass() with a PEP 604 union classinfo (e.g. int | str) always infers False; narrowing discards all values",
-     "state": "open",
-     "labels": [
-      "Bug 🪳"
-     ],
-     "reactions": 0,
-     "pr": false
-    }
-   ]
-  },
-  {
    "n": 3455,
    "a": "YashG1836",
    "t": "Support functions decorated with enum.member",
@@ -2045,7 +1919,7 @@
    "milestone": "",
    "size": 86,
    "created": "2026-11-03",
-   "updated": "2026-11-28",
+   "updated": "2026-11-30",
    "ci": "failing",
    "cifail": 1,
    "links": [
@@ -2089,67 +1963,6 @@
    "size": 50,
    "created": "2026-11-07",
    "updated": "2026-11-08",
-   "ci": "green",
-   "cifail": 0,
-   "links": []
-  },
-  {
-   "n": 3468,
-   "a": "PDGGK",
-   "t": "Do not treat ``enum.nonmember`` values as enum members",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "Brain 🧠"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "4.4.0",
-   "size": 69,
-   "created": "2026-11-09",
-   "updated": "2026-11-20",
-   "ci": "awaiting-approval",
-   "cifail": 0,
-   "links": [
-    {
-     "ref": "pylint-dev/astroid#3467",
-     "title": "enum.nonmember() values are listed in __members__, so pylint reports invalid-enum-extension",
-     "state": "open",
-     "labels": [
-      "Bug 🪳",
-      "Brain 🧠"
-     ],
-     "reactions": 0,
-     "pr": false
-    },
-    {
-     "ref": "pylint-dev/pylint#6887",
-     "title": "False positives `invalid-enum-extension`",
-     "state": "closed",
-     "labels": [
-      "False Positive 🦟",
-      "Needs astroid update",
-      "enum"
-     ],
-     "reactions": 1,
-     "pr": false
-    }
-   ]
-  },
-  {
-   "n": 3474,
-   "a": "ychampion",
-   "t": "Return ClassDef from dataclass_transform when __init__ generation is skipped",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "Brain 🧠",
-    "dataclasses"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "4.4.0",
-   "size": 51,
-   "created": "2026-11-14",
-   "updated": "2026-11-19",
    "ci": "green",
    "cifail": 0,
    "links": []
@@ -2280,16 +2093,16 @@
    "n": 3484,
    "a": "Pierre-Sassoulas",
    "t": "Add a framework for functional tests like in pylint",
-   "draft": true,
+   "draft": false,
    "labels": [
     "Maintenance",
     "Skip news :mute:"
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 17254,
+   "size": 17318,
    "created": "2026-11-23",
-   "updated": "2026-11-23",
+   "updated": "2026-11-30",
    "ci": "green",
    "cifail": 0,
    "links": []
@@ -2393,35 +2206,6 @@
       "inference"
      ],
      "reactions": 0,
-     "pr": false
-    }
-   ]
-  },
-  {
-   "n": 3491,
-   "a": "hakarrr",
-   "t": "Do not bind functools.partial class attributes before Python 3.14",
-   "draft": false,
-   "labels": [
-    "Bug 🪳"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "4.4.0",
-   "size": 171,
-   "created": "2026-11-25",
-   "updated": "2026-11-26",
-   "ci": "awaiting-approval",
-   "cifail": 0,
-   "links": [
-    {
-     "ref": "pylint-dev/pylint#2271",
-     "title": "False positive for ``redundant-keyword-arg`` in class with ``partial()`` class attribute function",
-     "state": "open",
-     "labels": [
-      "False Positive 🦟",
-      "Needs PR"
-     ],
-     "reactions": 4,
      "pr": false
     }
    ]

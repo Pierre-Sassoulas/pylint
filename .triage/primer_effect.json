@@ -19810,22 +19810,22 @@
   "commit": "b2a8d21c8"
  },
  "11866": {
-  "date": "2026-11-24",
+  "date": "2026-11-30",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "0f5b123c8"
+  "commit": "657bae5ac"
  },
  "11867": {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "1bbdd0b2e"
+  "commit": "141e93e12"
  },
  "11870": {
   "date": "2026-11-24",
@@ -22207,5 +22207,109 @@
   "projects": {},
   "items": [],
   "commit": "8ba9e87eb"
+ },
+ "11891": {
+  "date": "2026-11-30",
+  "added": 12,
+  "removed": 0,
+  "changed": 1,
+  "projects": {
+   "pandas": {
+    "added": 0,
+    "removed": 0,
+    "changed": 1
+   },
+   "poetry-core": {
+    "added": 6,
+    "removed": 0,
+    "changed": 0
+   },
+   "pygame": {
+    "added": 6,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "pandas",
+    "changed",
+    "redefined-variable-type",
+    "Moved from `505:16`-`505:47` to `507:16`-`507:43`."
+   ],
+   [
+    "poetry-core",
+    "added",
+    "import-private-name",
+    "*Imported private object (_is_wildcard_candidate)*"
+   ],
+   [
+    "poetry-core",
+    "added",
+    "import-private-name",
+    "*Imported private object (_single_wildcard_range_string)*"
+   ],
+   [
+    "poetry-core",
+    "added",
+    "import-private-name",
+    "*Imported private object (_is_wildcard_candidate)*"
+   ],
+   [
+    "poetry-core",
+    "added",
+    "import-private-name",
+    "*Imported private object (_single_wildcard_range_string)*"
+   ],
+   [
+    "poetry-core",
+    "added",
+    "import-private-name",
+    "*Imported private object (_display_max_text)*"
+   ],
+   [
+    "poetry-core",
+    "added",
+    "import-private-name",
+    "*Imported private object (_compact_markers)*"
+   ],
+   [
+    "pygame",
+    "added",
+    "import-private-name",
+    "*Imported private object (_camera)*"
+   ],
+   [
+    "pygame",
+    "added",
+    "import-private-name",
+    "*Imported private object (_camera_opencv)*"
+   ],
+   [
+    "pygame",
+    "added",
+    "import-private-name",
+    "*Imported private object (_camera_opencv)*"
+   ],
+   [
+    "pygame",
+    "added",
+    "import-private-name",
+    "*Imported private object (_camera)*"
+   ],
+   [
+    "pygame",
+    "added",
+    "import-private-name",
+    "*Imported private object (_camera_vidcapture)*"
+   ],
+   [
+    "pygame",
+    "added",
+    "import-private-name",
+    "*Imported private object (_internal_mod_init)*"
+   ]
+  ],
+  "commit": "9caddc59f"
  }
 }

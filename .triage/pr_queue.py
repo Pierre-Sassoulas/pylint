@@ -86,6 +86,20 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    11894: (
+        'review',
+        'green',
+        'confirmed',
+        'New, docs only by aryankinha (part of issue 9052): the Pyreverse <code>ClassChecker</code> example used a re-exported path and produced an empty diagram; now uses the defining module and shows how to keep two generations of ancestors. Green, <code>other</code> fragment.',
+        'Merge: docs.',
+    ),
+    11891: (
+        'review',
+        'green',
+        'confirmed',
+        "Trusted (kasium), 34/-49 lines for kasium's issue 10739 (Needs decision): <code>import-private-name</code>'s <code>same_root_dir</code> checked whether the imported top-level package name appears among the importing file's <em>directory</em> names, so the result depended on the checkout folder name (a clone folder named like the package hid the message). Now compares the top-level package of the two modules. Fragment says false negative: can add messages, never removes a real one. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Green.",
+        'Review; it settles 10739 by making the rule independent of the checkout path: say so on the issue, then merge.',
+    ),
     11871: (
         "review",
         "green",
@@ -115,11 +129,11 @@ V = {
         "Merge.",
     ),
     11866: (
-        "review",
-        "green",
-        "confirmed",
-        "New, 15 lines by aryankinha for issue 8913 (docs): removes a redundant token from the default <code>ignore-long-lines</code> regex (<code>\\S+</code> already takes the trailing <code>&gt;</code>). chrikrah approved 26 November after running the suite. Green; CodSpeed flask_j2 walltime +9% is noise.",
-        "Merge.",
+        'review',
+        'green',
+        'confirmed',
+        'New, 15 lines by aryankinha for issue 8913 (docs): removes a redundant token from the default <code>ignore-long-lines</code> regex (<code>\\S+</code> already takes the trailing <code>&gt;</code>). chrikrah approved 26 November after running the suite. Green; CodSpeed flask_j2 walltime +9% is noise. 30 November: the author added an angle-bracketed URL test to <code>line_too_long.py</code> (removing <code>&lt;?</code> fails it); green, primer no effect.',
+        'Merge.',
     ),
     11663: (
         "author",
@@ -196,11 +210,11 @@ V = {
         "Review, or leave it to jacobtylerwalls, who was asked on 28 November.",
     ),
     11205: (
-        "review",
-        "yours",
-        "confirmed",
-        "Issue 7572 (enhancement, Good first issue): pyreverse <code>--theme</code> option for dark-mode diagrams, 971 lines. The author fixed the R0801 duplicate-code on 13 October and pinged you and DudeNr33 on 27 October: all green. Last changes requested by you on 7 October. 3 November: the author merged main; that run is held, so the old green no longer counts. 29 November: you re-reviewed; follow-ups replayed on local branch pr-11205-v2, but pushing them makes R0801 fail CI until the astroid guard removal lands (astroid 4.4.0, #11817). Draft review written. Milestone 4.3.0.",
-        "Post your draft review; push the follow-ups after the astroid 4.4.0 bump.",
+        'approve',
+        'held',
+        'confirmed',
+        "Issue 7572 (enhancement, Good first issue): pyreverse <code>--theme</code> option for dark-mode diagrams, 971 lines. 29 November you re-reviewed and replayed follow-ups on local branch pr-11205-v2 (push blocked by R0801). 30 November the author pushed fbdbf7ec6: the unsupported <code>.mmd</code> theme error moved to <code>Run.run</code> (stderr, exit 1, like #11711), and a shared <code>get_inferred_name</code> helper in <code>checkers/utils.py</code> removes the duplicated block that tripped R0801; also widens the prettier exclude to functional pyreverse outputs. Green on the author's fork. Diff read 1 December: no risky calls, ASCII only. Runs held. Milestone 4.3.0.",
+        'Approve the run; then compare with pr-11205-v2 and post your draft review (some follow-ups may now be moot).',
     ),
     11621: (
         "review",
@@ -390,6 +404,27 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11898: (
+        'approve',
+        'held',
+        'confirmed',
+        "Trusted (grayjk), 14 lines for grayjk's issue 11897 (FN, filed 30 November): <code>invalid-name</code> and <code>disallowed-name</code> never checked positional-only arguments; one line adds <code>node.args.posonlyargs</code> to the name check. Tests in both functional files. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Runs held.",
+        'Approve the run; merge when green (4.2.0 ride-along).',
+    ),
+    11896: (
+        'approve',
+        'held',
+        'confirmed',
+        "New, 185 lines by Boulea7 for issue 6478 (FN): <code>differing-type-doc</code> now also reports a Sphinx parameter documented as one built-in type and annotated as another (<code>str</code> vs <code>int</code>). Only plain built-in names resolved in the annotation's scope, so user classes and generics are never compared. Opt-in extension. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Runs held.",
+        'Approve the run, then review.',
+    ),
+    11893: (
+        'approve',
+        'held',
+        'crash',
+        'New, 24 lines by waw666waw666 for issue 11892 (crash, filed the same minute): <code>UnicodeDecodeError</code> when <code>valid-magic-values</code> holds a malformed escape such as <code>\\x</code>. Now keeps the value literally. Functional test with an rc file. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, then merge: 5 lines of code.',
+    ),
     11856: (
         "approve",
         "held",
@@ -454,11 +489,11 @@ V = {
         "Approve the run, then review.",
     ),
     11886: (
-        "approve",
-        "held",
-        "confirmed",
-        "New, 25 lines by BlackYuriJDU for issue 11884 (FP, filed 28 November): <code>protected-access</code> on <code>mod.Parent._foo(self)</code> when the base is written <code>mod.Parent</code>. Small change in the class checker. This author opened duplicates (11873, 11874); this one has no other PR. Runs held.",
-        "Approve the run, then review.",
+        'author',
+        'question',
+        'confirmed',
+        'New, 25 lines by BlackYuriJDU for issue 11884 (FP, filed 28 November): <code>protected-access</code> on <code>mod.Parent._foo(self)</code> when the base is written <code>mod.Parent</code>. Small change in the class checker. This author opened duplicates (11873, 11874); this one has no other PR. Runs held. 30 November: grayjk asked for a test covering <code>mod.Parent</code> (the case of the issue).',
+        'Wait for the author.',
     ),
     11888: (
         "approve",
@@ -807,16 +842,11 @@ V = {
         "Review: regression fix, small core change in <code>run.py</code>.",
     ),
     11743: (
-        "review",
-        "ready",
-        "feature",
-        "New, 188 lines by fly1d for issue 5092 (<em>Documentation</em>, 1 reaction): with no Enchant "
-        "dictionary installed, <code>--spelling-dict=en_US</code> fails with an empty list of valid "
-        "choices; now says no dictionaries are available and to check pyenchant. Adds a custom "
-        "<code>_SpellingDictionaryAction</code> and widens <code>_Argument.action</code> typing to "
-        "<code>type[argparse.Action]</code>. CI green, primer no effect. A lot of machinery for one "
-        "error message.",
-        "Low priority; ask whether a plain check in the checker's <code>open()</code> would do.",
+        'author',
+        'question',
+        'feature',
+        'New, 188 lines by fly1d for issue 5092 (<em>Documentation</em>, 1 reaction): with no Enchant dictionary installed, <code>--spelling-dict=en_US</code> fails with an empty list of valid choices; now says no dictionaries are available and to check pyenchant. Adds a custom <code>_SpellingDictionaryAction</code> and widens <code>_Argument.action</code> typing to <code>type[argparse.Action]</code>. CI green, primer no effect. A lot of machinery for one error message. 30 November: DanielNoord asked whether it can call <code>super()</code>.',
+        'Wait for the author.',
     ),
     11740: (
         "approve",
@@ -1299,11 +1329,11 @@ V = {
         "Ping.",
     ),
     11171: (
-        "author",
-        "blocked",
-        "confirmed",
-        "Typing.NamedTuple members on <code>self</code> (pylint 7891 family). You took it over 20 November: the workaround is dropped and the fix relies on astroid #3476, so CI fails until astroid 4.4.0. 11817 now carries a regression test for the namedtuple API on <code>self</code> (9c803354d).",
-        "After astroid 4.4.0: re-run CI and merge, or close it if the 11817 test already covers the case.",
+        'author',
+        'blocked',
+        'confirmed',
+        "Typing.NamedTuple members on <code>self</code> (issue 4070, pylint 7891 family). You took it over 20 November; the fix relies on astroid #3476, now in astroid 4.4.0, but the PR's CI still installs 4.3.x until #11817 merges. #11817 sweep (30 November) confirmed 4070 is fixed with 4.4.0 and left it to this PR.",
+        'Right after #11817: merge main in, re-run CI, merge (4.2.0 if before the cut).',
     ),
     11241: (
         "approve",
@@ -1373,6 +1403,13 @@ V = {
         "Ask for a rebase onto #11011, keeping only the package-root fix.",
     ),
     # ---- decide first -----------------------------------------------------
+    11895: (
+        'decide',
+        'superseded',
+        'dup',
+        'New, 34 lines by pethapixels-create for issue 2271 (<code>redundant-keyword-arg</code> on a <code>functools.partial</code> class attribute). 2271 is already closed: astroid #3491 (in astroid 4.4.0) fixes it and #11817 carries the regression test. The pylint-side change also sets <code>implicit_args = 0</code> for any call with filled partial arguments, which would be wrong for a real bound <code>partialmethod</code>. Runs held.',
+        'Close: fixed by astroid 4.4.0, tested in #11817.',
+    ),
     11778: (
         "decide",
         "dup pair",
@@ -1884,8 +1921,9 @@ def lane_members(lane: str) -> list:
 
 
 def worth_a_run(n: int) -> bool:
-    _untrusted, category, not_high, _score, minus_reactions, _ = priority(n)
-    return category <= 1 or not not_high or minus_reactions <= -2
+    untrusted, category, not_high, _score, minus_reactions, _ = priority(n)
+    # A trusted contributor's run is always worth it: cheapest review there is.
+    return not untrusted or category <= 1 or not not_high or minus_reactions <= -2
 
 
 KIND_NAMES = (
@@ -2036,60 +2074,43 @@ if _label_cmds:
 RELEASE = {
     "pylint": "4.2.0",
     "astroid": "4.4.0",
+    # The astroid release is out: no astroid section, ride along = one-click merges only.
+    "gate_open": True,
     "gate": [
-        (
-            "https://github.com/pylint-dev/astroid/pull/3120",
-            "astroid #3120",
-            "gate",
-            "Add inference for t-strings (python 3.14, astroid#2789, 2 reactions)",
-            'Get a review, or merge it yourself on the "strictly makes astroid better" basis '
-            "you announced: set a date and say so on the PR.",
-            "the only blocker of astroid 4.4.0, so of pylint 4.2.0. Green, mergeable, yours. "
-            "Review requested from DanielNoord; cdce8p asked on 14 November: no activity at all "
-            "in 15 days (29 November).",
-        ),
-        (
-            "https://github.com/pylint-dev/astroid/milestone/129",
-            "astroid 4.4.0",
-            "release",
-            "Release astroid 4.4.0",
-            "Right after the gate: open PRs of the 4.4.0 milestone not merged by then move to 4.4.1.",
-            "pylint's bump pins <code>astroid==4.4</code> and its CI stays red until it is on PyPI.",
-        ),
         (
             "https://github.com/pylint-dev/pylint/pull/11817",
             "#11817",
             "bump",
             "Upgrade astroid 4.4.0, add regression tests for closed issues",
-            "Once 4.4.0 is on PyPI: add a test for any astroid fix merged after 20 November, "
-            "green CI, merge, release pylint 4.2.0.",
-            "rebased 20 November (tip 9c803354d, 7 commits, + enum members imported in the class "
-            "body and namedtuple API on self); red now only because astroid 4.4.0 is not on PyPI.",
+            "CI is re-running against astroid 4.4.0 from PyPI. When green: mark it ready, get an "
+            "approval (or merge it yourself), merge.",
+            "the last step before the release. astroid #3120 (t-strings) merged and astroid 4.4.0 "
+            "published on 30 November. Tip b6c7660ac: 26 regression tests, closes 2271 and 9250, "
+            "suite green locally on PyPI 4.4.0; the 30 November run only failed on the missing "
+            "PyPI package. 1 December: no failed check, 8 still running.",
+        ),
+        (
+            "https://github.com/pylint-dev/pylint/milestone/137",
+            "pylint 4.2.0",
+            "release",
+            "Release pylint 4.2.0",
+            "Right after #11817: release (tbump, release PR, tag the merged commit, GitHub release, "
+            "merge-back). Move what is not merged to 4.2.1 (fixes) or 4.3.0 (features).",
+            "nothing else holds it: every item below is optional.",
         ),
     ],
-    # Astroid milestone PRs whose state the data does not show: n -> action.
-    "astroid_notes": {
-        3454: "pypy3.11 cancelled at the 20-minute timeout on 20 November, everything else "
-        "green; the re-run was never done. Re-run it (command below), then review.",
-        3384: "You approved on 20 November; pypy3.11 cancelled at the timeout, everything else "
-        "green. Re-run it (command below), then merge.",
-        3491: "Replaces 3471 (closed by mistake, fork deleted; same changes after your updates, "
-        "you were about to merge it). Diff read 29 November: no CI files, ASCII only. "
-        "Approve the run (command below), then merge.",
-        3468: "New commit since 20 November, runs held again. Diff read 29 November: no CI "
-        "files, ASCII only. Approve the run (command below), then review.",
-    },
-    # Commands for the astroid items above (re-runs of cancelled jobs).
-    "astroid_commands": [
-        "gh run rerun 44739988584 --repo pylint-dev/astroid --failed  # 3454 pypy",
-        "gh run rerun 44827773589 --repo pylint-dev/astroid --failed  # 3384 pypy",
-        'for pr in 3491 3468; do sha=$(gh pr view "$pr" --repo pylint-dev/astroid --json headRefOid --jq .headRefOid); gh api "repos/pylint-dev/astroid/actions/runs?head_sha=$sha&status=action_required" --jq \'.workflow_runs[].id\' | xargs -I{} gh api -X POST "repos/pylint-dev/astroid/actions/runs/{}/approve"; done',
-    ],
+    "astroid_notes": {},
+    "astroid_commands": [],
     # Your own PRs in the milestone that are not the gate: n -> (title, action, why).
     "own": {
+        11171: (
+            "Fix typing.NamedTuple generated member inference (taken over)",
+            "Right after #11817: merge main in, re-run CI, merge before the release tag.",
+            "the fix is astroid #3476, in 4.4.0; red only until the bump is on main. Closes 4070.",
+        ),
         11689: (
             "Default py-version to the project's requires-python",
-            "Ride along: merge if another maintainer approves before the gate, else move to 4.3.0.",
+            "Merge only if another maintainer has approved by the release, else move to 4.3.0.",
             "yours, review requested since 18 October; only codecov/patch red. Must not hold the release.",
         ),
     },
@@ -2113,14 +2134,22 @@ if RELEASE:
 
     _astroid_prs = sorted(astroid_queue.load_data()["prs"], key=astroid_queue.priority)
     pylint_v, astroid_v = RELEASE["pylint"], RELEASE["astroid"]
+    gate_open = RELEASE.get("gate_open", False)
     todo.append(
         f"<h3>0. Release pylint {E(pylint_v)} with astroid {E(astroid_v)}</h3>"
-        '<p class="rubric">The release date is set by the gate below, nothing else. Until it opens, '
-        "merge as many fixes as possible: the milestone items first, then the best-ranked ready "
-        "pull requests (all fixes merged before the cut ship in "
-        f"{E(pylint_v)}). When the gate opens, release at once: whatever "
-        "is not merged moves to the next patch milestone, it never holds the release.</p>"
-        "<h4>Gate (in order)</h4><ol>"
+        + (
+            f'<p class="rubric">astroid {E(astroid_v)} is out: release as soon as the gate below '
+            "is done. Until then, merge only what is one click away (the milestone items, then the "
+            f"ready list below; all ship in {E(pylint_v)}). Whatever needs more review moves to "
+            "the next milestone, it never holds the release.</p>"
+            if gate_open
+            else '<p class="rubric">The release date is set by the gate below, nothing else. Until it opens, '
+            "merge as many fixes as possible: the milestone items first, then the best-ranked ready "
+            "pull requests (all fixes merged before the cut ship in "
+            f"{E(pylint_v)}). When the gate opens, release at once: whatever "
+            "is not merged moves to the next patch milestone, it never holds the release.</p>"
+        )
+        + "<h4>Gate (in order)</h4><ol>"
         + "".join(_gate_item(*g) for g in RELEASE["gate"])
         + "</ol>"
     )
@@ -2129,7 +2158,7 @@ if RELEASE:
     in_astroid = [
         p
         for p in _astroid_prs
-        if p.get("milestone") == astroid_v and p["a"] != DATA["owner"]
+        if p.get("milestone") == astroid_v and p["a"] != DATA["owner"] and not gate_open
     ]
     ready = sorted(
         (
@@ -2184,11 +2213,16 @@ if RELEASE:
         n for n, r in rows.items() if r.get("milestone") == pylint_v and n in V
     ]
     ready_pylint = sorted(
-        (n for n in in_pylint if not waiting_on_author(n) or needs_takeover(n)),
+        (
+            n
+            for n in in_pylint
+            if (not waiting_on_author(n) or needs_takeover(n)) and n not in RELEASE["own"]
+        ),
         key=priority,
     )
     waiting_pylint = sorted(
-        (n for n in in_pylint if n not in ready_pylint), key=priority
+        (n for n in in_pylint if n not in ready_pylint and n not in RELEASE["own"]),
+        key=priority,
     )
     todo.append(f"<h4>pylint {E(pylint_v)} milestone</h4><ol>")
     todo.extend(
@@ -2216,13 +2250,21 @@ if RELEASE:
     # milestone when merging so the release notes find them.
     ride = [
         n
-        for n in lane_members("merge") + lane_members("review")
+        for n in lane_members("merge")
+        + ([] if gate_open else lane_members("review"))
+        + [m for m in lane_members("review") if gate_open and V[m][4].startswith("Merge")]
         if n not in release_shown
     ][:RELEASE_RIDE_ALONG]
     if ride:
         todo.append(
-            f'<h4>Ride along if reviewed before the gate</h4><p class="rubric">Green and waiting on '
-            f"you, best-ranked first. Set milestone {E(pylint_v)} when merging.</p><ol>"
+            (
+                "<h4>Ride along: one click before the release</h4><p class=\"rubric\">Approved, or "
+                "green and reviewed so only the merge is left, best-ranked first."
+                if gate_open
+                else "<h4>Ride along if reviewed before the gate</h4><p class=\"rubric\">Green and "
+                "waiting on you, best-ranked first."
+            )
+            + f" Set milestone {E(pylint_v)} when merging.</p><ol>"
         )
         todo.extend(todo_item(n) for n in ride)
         todo.append("</ol>")
