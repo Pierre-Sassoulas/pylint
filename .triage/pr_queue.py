@@ -2082,12 +2082,18 @@ RELEASE = {
             "#11817",
             "bump",
             "Upgrade astroid 4.4.0, add regression tests for closed issues",
-            "CI is re-running against astroid 4.4.0 from PyPI. When green: mark it ready, get an "
-            "approval (or merge it yourself), merge.",
+            "Check the primer first: batch 0 (astropy) on 3.11 was killed after 22 minutes "
+            "(&quot;operation was canceled&quot;, not the 75-minute timeout) and 3.15 batch 0 still "
+            "showed running 12 hours later. Re-run it; if it dies again, measure astropy peak memory "
+            "with astroid 4.3.4 against 4.4.0 before releasing. When the primer passes: mark it "
+            "ready, get an approval (or merge it yourself), merge.",
             "the last step before the release. astroid #3120 (t-strings) merged and astroid 4.4.0 "
             "published on 30 November. Tip b6c7660ac: 26 regression tests, closes 2271 and 9250, "
             "suite green locally on PyPI 4.4.0; the 30 November run only failed on the missing "
-            "PyPI package. 1 December: no failed check, 8 still running.",
+            "PyPI package. This run is the first primer on astroid 4.4.0 (the earlier ones failed at "
+            "install). On main, batch 0 takes 22 minutes. On 14 November astropy alone was "
+            "OOM-killed locally on astroid main (4.3.4 passed): a memory regression would ship to "
+            "every large codebase with 4.2.0.",
         ),
         (
             "https://github.com/pylint-dev/pylint/milestone/137",
