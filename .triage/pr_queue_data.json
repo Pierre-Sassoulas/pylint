@@ -6045,7 +6045,10 @@
    "files": 4,
    "created": "2026-11-30",
    "updated": "2026-11-30",
-   "labels": [],
+   "labels": [
+    "False Negative 🦋",
+    "Optional Checkers"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
@@ -6075,7 +6078,11 @@
    "files": 5,
    "created": "2026-11-30",
    "updated": "2026-11-30",
-   "labels": [],
+   "labels": [
+    "Configuration",
+    "Crash 💥",
+    "Optional Checkers"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
@@ -6105,7 +6112,10 @@
    "files": 2,
    "created": "2026-11-30",
    "updated": "2026-11-30",
-   "labels": [],
+   "labels": [
+    "pyreverse",
+    "Documentation :green_book:"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
@@ -6129,7 +6139,10 @@
    "files": 3,
    "created": "2026-11-30",
    "updated": "2026-11-30",
-   "labels": [],
+   "labels": [
+    "Duplicate 🐫",
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
@@ -6159,7 +6172,10 @@
    "files": 6,
    "created": "2026-11-30",
    "updated": "2026-11-30",
-   "labels": [],
+   "labels": [
+    "False Negative 🦋",
+    "Optional Checkers"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
@@ -6189,7 +6205,10 @@
    "files": 6,
    "created": "2026-11-30",
    "updated": "2026-11-30",
-   "labels": [],
+   "labels": [
+    "False Negative 🦋",
+    "C: invalid-name"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
