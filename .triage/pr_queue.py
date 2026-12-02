@@ -217,11 +217,11 @@ V = {
         "Review, or leave it to jacobtylerwalls, who was asked on 28 November.",
     ),
     11205: (
-        'approve',
-        'held',
+        'review',
+        'yours',
         'confirmed',
-        "Issue 7572 (enhancement, Good first issue): pyreverse <code>--theme</code> option for dark-mode diagrams, 971 lines. 29 November you re-reviewed and replayed follow-ups on local branch pr-11205-v2 (push blocked by R0801). 30 November the author pushed fbdbf7ec6: the unsupported <code>.mmd</code> theme error moved to <code>Run.run</code> (stderr, exit 1, like #11711), and a shared <code>get_inferred_name</code> helper in <code>checkers/utils.py</code> removes the duplicated block that tripped R0801; also widens the prettier exclude to functional pyreverse outputs. Green on the author's fork. Diff read 1 December: no risky calls, ASCII only. Runs held. Milestone 4.3.0.",
-        'Approve the run; then compare with pr-11205-v2 and post your draft review (some follow-ups may now be moot).',
+        "Issue 7572 (enhancement, Good first issue): pyreverse <code>--theme</code> option for dark-mode diagrams. 2 December you pushed your follow-ups (6388fd163): Mermaid frontmatter at the current indent, default dot output byte-identical to before, and a revert of the author's shared <code>get_inferred_name</code> helper. Only the <code>pylint</code> job is red: R0801 similar lines, the duplicated Slice-name guard in async_checker/typecheck. #11817 (astroid 4.4.1) merged 2 December and closed 11609, so the guard is no longer needed. Milestone 4.3.0.",
+        'Merge main in, drop the duplicated guard (astroid 4.4.1 gives every inferred result a name path), push; then approve.',
     ),
     11621: (
         "review",
@@ -426,11 +426,11 @@ V = {
         'Approve the run; merge when green (4.2.0 ride-along).',
     ),
     11903: (
-        'approve',
-        'held',
+        'merge',
+        'green',
         'confirmed',
-        "New (2 December), 33 lines by a new account (akoroderdeniteenfeld-sudo) for issue 11902 (llucax, 1 December): <b>regression</b>, F0010 when linting a directory without <code>__init__.py</code> under a local namespace package whose name is also an installed regular package with a module of the same name (cookiecutter templates with cookiecutter installed). llucax's table: 4.1.3+astroid 4.3.4 OK; pylint 4.1.4 alone (#11650) or astroid 4.4.0 alone (#3445) each break it; still broken on both mains. So it ships in 4.2.0 unless fixed. Fix: in <code>expand_modules</code>, an explicit directory with no initializer counts as a namespace even when the name resolves to an installed module. Unit test reproduces on main. Diff read 2 December: no CI or config files, no risky calls, ASCII only. Runs held.",
-        "Approve the run, check the test is the issue's layout, merge before the 4.2.0 tag; backport to 4.1.x.",
+        "New (2 December), 33 lines by a new account (akoroderdeniteenfeld-sudo) for issue 11902 (llucax, 1 December): <b>regression</b>, F0010 when linting a directory without <code>__init__.py</code> under a local namespace package whose name is also an installed regular package with a module of the same name (cookiecutter templates with cookiecutter installed). llucax's table: 4.1.3+astroid 4.3.4 OK; pylint 4.1.4 alone (#11650) or astroid 4.4.0 alone (#3445) each break it; still broken on both mains. So it ships in 4.2.0 unless fixed. Fix: in <code>expand_modules</code>, an explicit directory with no initializer counts as a namespace even when the name resolves to an installed module. Unit test reproduces on main. Diff read 2 December: no CI or config files, no risky calls, ASCII only. You approved the run 2 December: green (47 checks), codecov full patch coverage, primer no effect.",
+        'Merge before the 4.2.0 tag, with the backport label for 4.1.x.',
     ),
     11898: (
         'approve',
@@ -783,15 +783,11 @@ V = {
         "Close as a duplicate of #11694.",
     ),
     11760: (
-        "decide",
-        "design",
-        "feature",
-        "New, 413 lines by HoBoIs: a checker for decompression bombs (<code>zipfile</code> "
-        "<code>extract</code>/<code>extractall</code> without size checks). 12 jobs red. You requested "
-        "changes on 29 October: the home-assistant primer hit is a false positive, and telling every "
-        "possible size check apart is hopeless. The author answers that the zipfile docs warn against "
-        "<code>extractall</code> and offers another heuristic.",
-        "Decide: close (security linters like bandit cover it) or an optional extension at most.",
+        'decide',
+        'question',
+        'feature',
+        'New, 413 lines by HoBoIs: a checker for decompression bombs (<code>zipfile</code> <code>extract</code>/<code>extractall</code> without size checks). 12 jobs red. You requested changes on 29 October: the home-assistant primer hit is a false positive, and telling every possible size check apart is hopeless. The author answers that the zipfile docs warn against <code>extractall</code> and offers another heuristic. 2 December: HoBoIs asked you whether a narrower implementation (far fewer false positives, fewer cases found) would be preferable.',
+        'Answer HoBoIs: narrower and opt-in, or close as out of scope for a linter.',
     ),
     11761: (
         "approve",
@@ -2085,47 +2081,43 @@ RELEASE = {
     "gate_open": True,
     "gate": [
         (
-            "https://github.com/pylint-dev/pylint/pull/11817",
-            "#11817",
-            "bump",
-            "Upgrade astroid 4.4.1, add regression tests for closed issues",
-            "CI running on the 2 December push (astroid 4.4.1). When the primer passes "
-            "(batch 0 included): get an approval (or merge it yourself), merge.",
-            "the bump. The 1 December primer kill was real: astroid 4.4.0 leaked memory "
-            "(guard cache, astroid #3497) and numpy-heavy code was slow (#3499); both shipped "
-            "in astroid 4.4.1 on 2 December, and astroid #3506 now checks peak memory in CI.",
-        ),
-        (
             "https://github.com/pylint-dev/pylint/pull/11903",
             "#11903",
             "regression",
             "F0010 on a directory without __init__.py shadowed by an installed package (issue 11902)",
-            "Approve the run (command below), check, merge before the tag; label for 4.1.x backport.",
+            "Merge, with the backport label for 4.1.x.",
             "a regression from #11650 (4.1.4) and astroid #3445 (4.4.0): each alone breaks "
-            "cookiecutter-style template repos; 4.2.0 combines both. 33-line fix, runs held.",
+            "cookiecutter-style template repos; 4.2.0 combines both. Green, primer no effect, "
+            "full patch coverage.",
+        ),
+        (
+            "https://github.com/pylint-dev/pylint/pull/11171",
+            "#11171",
+            "yours",
+            "Fix typing.NamedTuple generated member inference (taken over)",
+            "Merge main in, re-run CI, merge.",
+            "#11817 (astroid 4.4.1) merged 2 December, so the astroid fix it needs (#3476) is "
+            "on main now; red only because the branch predates the bump. Closes 4070. Drop it "
+            "from the gate if CI shows more than the old base.",
         ),
         (
             "https://github.com/pylint-dev/pylint/milestone/137",
             "pylint 4.2.0",
             "release",
             "Release pylint 4.2.0",
-            "Right after #11817 and #11903: release (tbump, release PR, tag the merged commit, "
+            "Right after #11903 (and #11171): release (tbump, release PR, tag the merged commit, "
             "GitHub release, merge-back). Move what is not merged to 4.2.1 (fixes) or 4.3.0 (features).",
-            "nothing else holds it: every item below is optional.",
+            "the astroid 4.4.1 bump (#11817) is merged; nothing else holds it.",
         ),
     ],
     "astroid_notes": {},
     "astroid_commands": [],
     # Your own PRs in the milestone that are not the gate: n -> (title, action, why).
     "own": {
-        11171: (
-            "Fix typing.NamedTuple generated member inference (taken over)",
-            "Right after #11817: merge main in, re-run CI, merge before the release tag.",
-            "the fix is astroid #3476, in 4.4.0; red only until the bump is on main. Closes 4070.",
-        ),
         11689: (
             "Default py-version to the project's requires-python",
-            "Merge only if another maintainer has approved by the release, else move to 4.3.0.",
+            "Merge only if another maintainer has approved by the release, else move to 4.3.0. "
+            "Rebased 2 December; the primer now lints each package with its own requires-python.",
             "yours, review requested since 18 October; only codecov/patch red. Must not hold the release.",
         ),
     },
@@ -2224,8 +2216,14 @@ if RELEASE:
         )
         release_astroid_shown.update(p["n"] for p in waiting)
 
+    gate_prs = {
+        int(g[0].rsplit("/", 1)[1]) for g in RELEASE["gate"] if "/pull/" in g[0]
+    }
+    release_shown.update(gate_prs)
     in_pylint = [
-        n for n, r in rows.items() if r.get("milestone") == pylint_v and n in V
+        n
+        for n, r in rows.items()
+        if r.get("milestone") == pylint_v and n in V and n not in gate_prs
     ]
     ready_pylint = sorted(
         (
@@ -2267,7 +2265,7 @@ if RELEASE:
         n
         for n in lane_members("merge")
         + ([] if gate_open else lane_members("review"))
-        + [m for m in lane_members("review") if gate_open and V[m][4].startswith("Merge")]
+        + [m for m in lane_members("review") if gate_open and V[m][4].startswith("Merge") and not V[m][4].startswith("Merge main")]
         if n not in release_shown
     ][:RELEASE_RIDE_ALONG]
     if ride:

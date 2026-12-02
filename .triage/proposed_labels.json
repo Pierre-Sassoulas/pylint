@@ -1,4 +1,19 @@
 {
- "astroid": {},
- "pylint": {}
+ "astroid": {
+  "3507": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨",
+    "inference"
+   ]
+  }
+ },
+ "pylint": {
+  "11903": {
+   "kind": "pr",
+   "labels": [
+    "backport maintenance/4.1.x"
+   ]
+  }
+ }
 }

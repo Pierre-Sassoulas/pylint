@@ -4011,107 +4011,13 @@
   "commit": "27cb47184"
  },
  "11205": {
-  "date": "2026-11-27",
-  "added": 4,
-  "removed": 6,
-  "changed": 2,
-  "projects": {
-   "astropy": {
-    "added": 2,
-    "removed": 0,
-    "changed": 2
-   },
-   "django": {
-    "added": 0,
-    "removed": 5,
-    "changed": 0
-   },
-   "home-assistant": {
-    "added": 1,
-    "removed": 0,
-    "changed": 0
-   },
-   "music21": {
-    "added": 1,
-    "removed": 1,
-    "changed": 0
-   }
-  },
-  "items": [
-   [
-    "astropy",
-    "changed",
-    "too-many-ancestors",
-    "message: `Too many ancestors (23/7)` → `Too many ancestors (25/7)`"
-   ],
-   [
-    "astropy",
-    "changed",
-    "too-many-ancestors",
-    "message: `Too many ancestors (28/7)` → `Too many ancestors (30/7)`"
-   ],
-   [
-    "astropy",
-    "added",
-    "attribute-defined-outside-init",
-    "*Attribute 'lineno' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "added",
-    "attribute-defined-outside-init",
-    "*Attribute 'lexpos' defined outside __init__*"
-   ],
-   [
-    "django",
-    "removed",
-    "invalid-name",
-    "*Attribute name \"MIGRATION_MODULES\" doesn't conform to snake_case naming style*"
-   ],
-   [
-    "django",
-    "removed",
-    "invalid-name",
-    "*Attribute name \"ALLOWED_HOSTS\" doesn't conform to snake_case naming style*"
-   ],
-   [
-    "django",
-    "removed",
-    "invalid-name",
-    "*Attribute name \"DEBUG\" doesn't conform to snake_case naming style*"
-   ],
-   [
-    "django",
-    "removed",
-    "invalid-name",
-    "*Attribute name \"MAILERS\" doesn't conform to snake_case naming style*"
-   ],
-   [
-    "django",
-    "removed",
-    "invalid-name",
-    "*Attribute name \"EMAIL_BACKEND\" doesn't conform to snake_case naming style*"
-   ],
-   [
-    "home-assistant",
-    "added",
-    "no-member",
-    "*Instance of 'IntentError' has no 'response' member*"
-   ],
-   [
-    "music21",
-    "added",
-    "invalid-name",
-    "*Attribute name \"id\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
-   ],
-   [
-    "music21",
-    "removed",
-    "invalid-name",
-    "*Attribute name \"id\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
-   ]
-  ],
-  "commit": "b40580b5c"
+  "date": "2026-12-02",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "6388fd163"
  },
  "11220": {
   "date": "2026-08-02",
@@ -14957,8 +14863,8 @@
   "commit": "96ed40d9d"
  },
  "11689": {
-  "date": "2026-10-18",
-  "added": 263,
+  "date": "2026-12-02",
+  "added": 264,
   "removed": 4,
   "changed": 0,
   "projects": {
@@ -14978,7 +14884,7 @@
     "changed": 0
    },
    "django": {
-    "added": 7,
+    "added": 8,
     "removed": 0,
     "changed": 0
    },
@@ -15389,162 +15295,6 @@
    ],
    [
     "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "undefined-variable",
-    "*Undefined variable 'IterParser'*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
     "added",
     "unspecified-encoding",
     "*Using open without explicitly specifying an encoding*"
@@ -16240,7 +15990,157 @@
     "*Using open without explicitly specifying an encoding*"
    ],
    [
-    "black",
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "undefined-variable",
+    "*Undefined variable 'IterParser'*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "astropy",
     "added",
     "unspecified-encoding",
     "*Using open without explicitly specifying an encoding*"
@@ -16258,7 +16158,7 @@
     "*Using open without explicitly specifying an encoding*"
    ],
    [
-    "django",
+    "black",
     "added",
     "unspecified-encoding",
     "*Using open without explicitly specifying an encoding*"
@@ -16280,6 +16180,18 @@
     "added",
     "unspecified-encoding",
     "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "django",
+    "added",
+    "unspecified-encoding",
+    "*Using open without explicitly specifying an encoding*"
+   ],
+   [
+    "django",
+    "added",
+    "bad-dunder-name",
+    "*Bad or misspelled dunder method name __replace__.*"
    ],
    [
     "django",
@@ -16612,7 +16524,7 @@
     "*Using open without explicitly specifying an encoding*"
    ]
   ],
-  "commit": "52fa61a6f"
+  "commit": "b301689f2"
  },
  "11690": {
   "date": "2026-11-18",
@@ -22311,5 +22223,14 @@
    ]
   ],
   "commit": "9caddc59f"
+ },
+ "11903": {
+  "date": "2026-12-02",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "6e75a06c8"
  }
 }

@@ -141,8 +141,8 @@
    "size": 130,
    "created": "2026-07-28",
    "updated": "2026-12-02",
-   "ci": "running",
-   "cifail": 0,
+   "ci": "failing",
+   "cifail": 1,
    "links": []
   },
   {
@@ -2201,8 +2201,23 @@
    "size": 132,
    "created": "2026-12-02",
    "updated": "2026-12-02",
-   "ci": "running",
+   "ci": "failing",
    "cifail": 3,
+   "links": []
+  },
+  {
+   "n": 3507,
+   "a": "StrikeRougeAgent",
+   "t": "Understand `__missing__` when subscripting a dict subclass",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 119,
+   "created": "2026-12-02",
+   "updated": "2026-12-02",
+   "ci": "awaiting-approval",
+   "cifail": 0,
    "links": []
   }
  ]
