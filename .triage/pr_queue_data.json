@@ -6226,7 +6226,10 @@
    "files": 5,
    "created": "2026-12-01",
    "updated": "2026-12-01",
-   "labels": [],
+   "labels": [
+    "False Negative 🦋",
+    "unnecessary-lambda"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",

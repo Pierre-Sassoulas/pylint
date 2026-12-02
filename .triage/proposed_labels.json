@@ -7,15 +7,6 @@
     "False Positive 🦟"
    ]
   },
-  "11903": {
-   "kind": "pr",
-   "labels": [
-    "Bug :beetle:",
-    "Regression",
-    "Import system",
-    "namespace-package"
-   ]
-  },
   "11902": {
    "kind": "issue",
    "labels": [
@@ -25,18 +16,13 @@
     "namespace-package"
    ]
   },
-  "11905": {
+  "11903": {
    "kind": "pr",
    "labels": [
-    "False Negative 🦋",
-    "unnecessary-lambda"
-   ]
-  },
-  "11904": {
-   "kind": "issue",
-   "labels": [
-    "False Negative 🦋",
-    "unnecessary-lambda"
+    "Bug :beetle:",
+    "Regression",
+    "Import system",
+    "namespace-package"
    ]
   }
  }
