@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-01",
+ "snapshot": "2026-12-02",
  "prs": [
   {
    "n": 2965,
@@ -138,11 +138,11 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 28,
+   "size": 130,
    "created": "2026-07-28",
-   "updated": "2026-10-08",
-   "ci": "failing",
-   "cifail": 2,
+   "updated": "2026-12-02",
+   "ci": "running",
+   "cifail": 0,
    "links": []
   },
   {
@@ -174,7 +174,7 @@
    "milestone": "",
    "size": 121,
    "created": "2026-07-31",
-   "updated": "2026-08-17",
+   "updated": "2026-12-01",
    "ci": "failing",
    "cifail": 2,
    "links": [
@@ -321,10 +321,10 @@
    ],
    "rd": "CHANGES_REQUESTED",
    "milestone": "4.5.0",
-   "size": 664,
+   "size": 662,
    "created": "2026-08-08",
-   "updated": "2026-11-14",
-   "ci": "green",
+   "updated": "2026-12-01",
+   "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
     {
@@ -1049,78 +1049,6 @@
      "pr": false
     }
    ]
-  },
-  {
-   "n": 3380,
-   "a": "xiehuanyi",
-   "t": "Infer the last matching dictionary entry on subscription",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "inference"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "",
-   "size": 54,
-   "created": "2026-10-12",
-   "updated": "2026-10-23",
-   "ci": "green",
-   "cifail": 0,
-   "links": []
-  },
-  {
-   "n": 3381,
-   "a": "xiehuanyi",
-   "t": "Honor explicit default values in dict.fromkeys inference",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "Brain 🧠"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "",
-   "size": 82,
-   "created": "2026-10-12",
-   "updated": "2026-10-23",
-   "ci": "green",
-   "cifail": 0,
-   "links": []
-  },
-  {
-   "n": 3382,
-   "a": "xiehuanyi",
-   "t": "Infer distinct values when calculating literal collection lengths",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "inference"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "",
-   "size": 98,
-   "created": "2026-10-12",
-   "updated": "2026-11-20",
-   "ci": "green",
-   "cifail": 0,
-   "links": []
-  },
-  {
-   "n": 3385,
-   "a": "xiehuanyi",
-   "t": "Preserve unknown elements during container inference",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "inference"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "",
-   "size": 82,
-   "created": "2026-10-12",
-   "updated": "2026-10-23",
-   "ci": "green",
-   "cifail": 0,
-   "links": []
   },
   {
    "n": 3388,
@@ -2257,6 +2185,24 @@
    "updated": "2026-11-29",
    "ci": "awaiting-approval",
    "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3506,
+   "a": "Pierre-Sassoulas",
+   "t": "Check the peak memory of inference on real code in CI",
+   "draft": false,
+   "labels": [
+    "topic-performance",
+    "Skip news :mute:"
+   ],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 132,
+   "created": "2026-12-02",
+   "updated": "2026-12-02",
+   "ci": "running",
+   "cifail": 3,
    "links": []
   }
  ]

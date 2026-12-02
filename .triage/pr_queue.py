@@ -86,6 +86,13 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    11907: (
+        'review',
+        'green',
+        'confirmed',
+        'New (2 December), docs only by yushao2 for issue 10262 (Question, Needs decision): <code>too-many-statements</code> details now say nested function statements count in the enclosing function, with a bad/good example pair (inner function vs module-level helper). Documents the current behaviour, so it answers the question without deciding to change it. Green.',
+        'Merge if you agree the current counting stays; close 10262 with it.',
+    ),
     11894: (
         'review',
         'green',
@@ -404,6 +411,27 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11901: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (1 December), 56 lines by Arjun220905 for issue 3879 (FP): <code>no-member</code> on <code>Sub()._Base__x</code>, a name mangled by the base class. New <code>_has_mangled_attribute</code> walks the class and its ancestors, matching the class that declared the name; replaces the old owner-name check (which also returned True = emit early on NotFoundError). Watch: <code>cls.ancestors()</code> on every private-looking <code>no-member</code> candidate; uses <code>owner._proxied</code>. Diff read 2 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, then review.',
+    ),
+    11905: (
+        'approve',
+        'held',
+        'confirmed',
+        "Trusted (grayjk), 24 lines for grayjk's issue 11904 (FN, filed 1 December): <code>unnecessary-lambda</code> ignored positional-only lambda parameters (<code>lambda x, /: print(x)</code>). Adds <code>posonlyargs</code>; also drops two dead <code>or []</code> guards in typecheck.py (astroid always gives a list). Same family as 11898. Diff read 2 December: no CI or config files, no risky calls, ASCII only. Runs held.",
+        'Approve the run; merge when green (4.2.0 ride-along).',
+    ),
+    11903: (
+        'approve',
+        'held',
+        'confirmed',
+        "New (2 December), 33 lines by a new account (akoroderdeniteenfeld-sudo) for issue 11902 (llucax, 1 December): <b>regression</b>, F0010 when linting a directory without <code>__init__.py</code> under a local namespace package whose name is also an installed regular package with a module of the same name (cookiecutter templates with cookiecutter installed). llucax's table: 4.1.3+astroid 4.3.4 OK; pylint 4.1.4 alone (#11650) or astroid 4.4.0 alone (#3445) each break it; still broken on both mains. So it ships in 4.2.0 unless fixed. Fix: in <code>expand_modules</code>, an explicit directory with no initializer counts as a namespace even when the name resolves to an installed module. Unit test reproduces on main. Diff read 2 December: no CI or config files, no risky calls, ASCII only. Runs held.",
+        "Approve the run, check the test is the issue's layout, merge before the 4.2.0 tag; backport to 4.1.x.",
+    ),
     11898: (
         'approve',
         'held',
@@ -489,11 +517,11 @@ V = {
         "Approve the run, then review.",
     ),
     11886: (
-        'author',
-        'question',
+        'approve',
+        'held',
         'confirmed',
-        'New, 25 lines by BlackYuriJDU for issue 11884 (FP, filed 28 November): <code>protected-access</code> on <code>mod.Parent._foo(self)</code> when the base is written <code>mod.Parent</code>. Small change in the class checker. This author opened duplicates (11873, 11874); this one has no other PR. Runs held. 30 November: grayjk asked for a test covering <code>mod.Parent</code> (the case of the issue).',
-        'Wait for the author.',
+        'New, 25 lines by BlackYuriJDU for issue 11884 (FP, filed 28 November): <code>protected-access</code> on <code>mod.Parent._foo(self)</code> when the base is written <code>mod.Parent</code>. Small change in the class checker. This author opened duplicates (11873, 11874); this one has no other PR. Runs held. 30 November grayjk asked for a <code>mod.Parent</code> test; 1 December the author added one (<code>argparse.ArgumentParser._get_formatter(self)</code> in a subclass, fails before the fix). Runs held again.',
+        'Approve the run, then review.',
     ),
     11888: (
         "approve",
@@ -1403,33 +1431,12 @@ V = {
         "Ask for a rebase onto #11011, keeping only the package-root fix.",
     ),
     # ---- decide first -----------------------------------------------------
-    11895: (
-        'decide',
-        'superseded',
-        'dup',
-        'New, 34 lines by pethapixels-create for issue 2271 (<code>redundant-keyword-arg</code> on a <code>functools.partial</code> class attribute). 2271 is already closed: astroid #3491 (in astroid 4.4.0) fixes it and #11817 carries the regression test. The pylint-side change also sets <code>implicit_args = 0</code> for any call with filled partial arguments, which would be wrong for a real bound <code>partialmethod</code>. Runs held.',
-        'Close: fixed by astroid 4.4.0, tested in #11817.',
-    ),
     11778: (
         "decide",
         "dup pair",
         "dup",
         "27 lines by denysherych3 for issue 11353 (FP): <code>reimported</code> for <code>from . import json as my_json</code> next to <code>import json</code>. Resolves the relative base to its absolute name, the more precise of the two PRs (primer removes 3 true flask FPs). 24 November: the author said they would close it in favour of 11377 (opened earlier, skips every relative import, so it would hide a real reimport) and reported one remaining case there (relative import inside a function). Still open.",
         "Decide which one to keep: ask denysherych3 to keep 11778 open (more precise) and close 11377, or take 11377 with the precise resolution.",
-    ),
-    11874: (
-        "decide",
-        "duplicate",
-        "dup",
-        "BlackYuriJDU, 103 lines for issue 11843: <code>missing-type-doc</code> after positional-only parameters, third PR for it after 11845 (green, in review) and 11854 (already labelled Duplicate).",
-        "Close as a duplicate of 11845.",
-    ),
-    11873: (
-        "decide",
-        "duplicate",
-        "dup",
-        "BlackYuriJDU, 29 lines for issue 11765: the same glob.glob0/glob.glob1/typing._UnionGenericAlias deprecation entries as 11766 (YashG1836, milestone 4.2.0, green, opened first).",
-        "Close as a duplicate of 11766.",
     ),
     11872: (
         "decide",
@@ -2073,7 +2080,7 @@ if _label_cmds:
 # patch milestone otherwise. None of the ride-along items may hold the release.
 RELEASE = {
     "pylint": "4.2.0",
-    "astroid": "4.4.0",
+    "astroid": "4.4.1",
     # The astroid release is out: no astroid section, ride along = one-click merges only.
     "gate_open": True,
     "gate": [
@@ -2081,27 +2088,29 @@ RELEASE = {
             "https://github.com/pylint-dev/pylint/pull/11817",
             "#11817",
             "bump",
-            "Upgrade astroid 4.4.0, add regression tests for closed issues",
-            "Check the primer first: batch 0 (astropy) on 3.11 was killed after 22 minutes "
-            "(&quot;operation was canceled&quot;, not the 75-minute timeout) and 3.15 batch 0 still "
-            "showed running 12 hours later. Re-run it; if it dies again, measure astropy peak memory "
-            "with astroid 4.3.4 against 4.4.0 before releasing. When the primer passes: mark it "
-            "ready, get an approval (or merge it yourself), merge.",
-            "the last step before the release. astroid #3120 (t-strings) merged and astroid 4.4.0 "
-            "published on 30 November. Tip b6c7660ac: 26 regression tests, closes 2271 and 9250, "
-            "suite green locally on PyPI 4.4.0; the 30 November run only failed on the missing "
-            "PyPI package. This run is the first primer on astroid 4.4.0 (the earlier ones failed at "
-            "install). On main, batch 0 takes 22 minutes. On 14 November astropy alone was "
-            "OOM-killed locally on astroid main (4.3.4 passed): a memory regression would ship to "
-            "every large codebase with 4.2.0.",
+            "Upgrade astroid 4.4.1, add regression tests for closed issues",
+            "CI running on the 2 December push (astroid 4.4.1). When the primer passes "
+            "(batch 0 included): get an approval (or merge it yourself), merge.",
+            "the bump. The 1 December primer kill was real: astroid 4.4.0 leaked memory "
+            "(guard cache, astroid #3497) and numpy-heavy code was slow (#3499); both shipped "
+            "in astroid 4.4.1 on 2 December, and astroid #3506 now checks peak memory in CI.",
+        ),
+        (
+            "https://github.com/pylint-dev/pylint/pull/11903",
+            "#11903",
+            "regression",
+            "F0010 on a directory without __init__.py shadowed by an installed package (issue 11902)",
+            "Approve the run (command below), check, merge before the tag; label for 4.1.x backport.",
+            "a regression from #11650 (4.1.4) and astroid #3445 (4.4.0): each alone breaks "
+            "cookiecutter-style template repos; 4.2.0 combines both. 33-line fix, runs held.",
         ),
         (
             "https://github.com/pylint-dev/pylint/milestone/137",
             "pylint 4.2.0",
             "release",
             "Release pylint 4.2.0",
-            "Right after #11817: release (tbump, release PR, tag the merged commit, GitHub release, "
-            "merge-back). Move what is not merged to 4.2.1 (fixes) or 4.3.0 (features).",
+            "Right after #11817 and #11903: release (tbump, release PR, tag the merged commit, "
+            "GitHub release, merge-back). Move what is not merged to 4.2.1 (fixes) or 4.3.0 (features).",
             "nothing else holds it: every item below is optional.",
         ),
     ],
