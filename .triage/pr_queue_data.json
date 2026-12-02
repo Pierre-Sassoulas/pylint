@@ -6166,7 +6166,9 @@
    "files": 4,
    "created": "2026-12-01",
    "updated": "2026-12-01",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
@@ -6196,7 +6198,12 @@
    "files": 3,
    "created": "2026-12-01",
    "updated": "2026-12-02",
-   "labels": [],
+   "labels": [
+    "Bug :beetle:",
+    "Regression",
+    "Import system",
+    "namespace-package"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",

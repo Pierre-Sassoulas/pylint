@@ -1,29 +1,4 @@
 {
  "astroid": {},
- "pylint": {
-  "11901": {
-   "kind": "pr",
-   "labels": [
-    "False Positive 🦟"
-   ]
-  },
-  "11902": {
-   "kind": "issue",
-   "labels": [
-    "Bug :beetle:",
-    "Regression",
-    "Import system",
-    "namespace-package"
-   ]
-  },
-  "11903": {
-   "kind": "pr",
-   "labels": [
-    "Bug :beetle:",
-    "Regression",
-    "Import system",
-    "namespace-package"
-   ]
-  }
- }
+ "pylint": {}
 }
