@@ -4497,7 +4497,7 @@
    "labels": [
     "performance"
    ],
-   "milestone": "4.2.0",
+   "milestone": "4.3.0",
    "rd": "CHANGES_REQUESTED",
    "merge": "MERGEABLE",
    "ci": "green",
@@ -4552,7 +4552,7 @@
    "labels": [
     "performance"
    ],
-   "milestone": "4.2.0",
+   "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
    "ci": "green",
@@ -5530,7 +5530,7 @@
     "Enhancement ✨",
     "dataclasses"
    ],
-   "milestone": "",
+   "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
    "ci": "awaiting-approval",
@@ -5562,7 +5562,7 @@
    "labels": [
     "Enhancement ✨"
    ],
-   "milestone": "4.2.0",
+   "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "green",
@@ -6076,7 +6076,7 @@
     "False Negative 🦋",
     "Optional Checkers"
    ],
-   "milestone": "",
+   "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
