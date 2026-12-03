@@ -2210,7 +2210,10 @@
    "a": "StrikeRougeAgent",
    "t": "Understand `__missing__` when subscripting a dict subclass",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Enhancement ✨",
+    "inference"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 119,
@@ -2225,7 +2228,10 @@
    "a": "Boulea7",
    "t": "Treat direct __set_name__ replacements as uninferable",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 368,
@@ -2251,7 +2257,10 @@
    "a": "Boulea7",
    "t": "Stop inferring the removed str.decode method",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 11,
@@ -2266,7 +2275,10 @@
    "a": "phatstraws",
    "t": "Keep instance attributes of slotted classes that also slot `__dict__`",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 23,

@@ -1,47 +1,4 @@
 {
- "astroid": {
-  "3507": {
-   "kind": "pr",
-   "labels": [
-    "Enhancement ✨",
-    "inference"
-   ]
-  },
-  "3508": {
-   "kind": "pr",
-   "labels": [
-    "Bug 🪳",
-    "inference"
-   ]
-  },
-  "3510": {
-   "kind": "pr",
-   "labels": [
-    "Bug 🪳",
-    "Brain 🧠"
-   ]
-  },
-  "3511": {
-   "kind": "pr",
-   "labels": [
-    "Bug 🪳",
-    "inference"
-   ]
-  }
- },
- "pylint": {
-  "11903": {
-   "kind": "pr",
-   "labels": [
-    "backport maintenance/4.1.x"
-   ]
-  },
-  "11910": {
-   "kind": "issue",
-   "labels": [
-    "False Positive 🦟",
-    "inference"
-   ]
-  }
- }
+ "astroid": {},
+ "pylint": {}
 }

@@ -688,9 +688,7 @@
    "created": "2026-07-16",
    "updated": "2026-11-20",
    "labels": [
-    "Blocked 🚧",
-    "False Positive 🦟",
-    "Needs astroid update"
+    "False Positive 🦟"
    ],
    "milestone": "4.2.0",
    "rd": "CHANGES_REQUESTED",
@@ -6202,7 +6200,8 @@
     "Bug :beetle:",
     "Regression",
     "Import system",
-    "namespace-package"
+    "namespace-package",
+    "backport maintenance/4.1.x"
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
