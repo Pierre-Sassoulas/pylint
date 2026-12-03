@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-02",
+ "snapshot": "2026-12-03",
  "prs": [
   {
    "n": 2965,
@@ -814,9 +814,9 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 151,
+   "size": 164,
    "created": "2026-10-01",
-   "updated": "2026-11-16",
+   "updated": "2026-12-02",
    "ci": "failing",
    "cifail": 8,
    "links": [
@@ -875,9 +875,9 @@
    "milestone": "",
    "size": 71,
    "created": "2026-10-03",
-   "updated": "2026-11-30",
+   "updated": "2026-12-03",
    "ci": "failing",
-   "cifail": 6,
+   "cifail": 1,
    "links": []
   },
   {
@@ -2216,6 +2216,62 @@
    "size": 119,
    "created": "2026-12-02",
    "updated": "2026-12-02",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3508,
+   "a": "Boulea7",
+   "t": "Treat direct __set_name__ replacements as uninferable",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 368,
+   "created": "2026-12-02",
+   "updated": "2026-12-02",
+   "ci": "green",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/astroid#1007",
+     "title": "Inference ignores a custom ``__set_name__`` that replaces the class attribute (e.g. matplotlib ax.set_yticks)",
+     "state": "open",
+     "labels": [
+      "Bug 🪳"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3510,
+   "a": "Boulea7",
+   "t": "Stop inferring the removed str.decode method",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 11,
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "ci": "failing",
+   "cifail": 1,
+   "links": []
+  },
+  {
+   "n": 3511,
+   "a": "phatstraws",
+   "t": "Keep instance attributes of slotted classes that also slot `__dict__`",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 23,
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": []

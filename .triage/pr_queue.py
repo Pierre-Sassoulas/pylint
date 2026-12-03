@@ -397,11 +397,11 @@ V = {
         "Review the docs; re-run or ignore the changelog check (Skip news is set).",
     ),
     11852: (
-        "review",
-        "green",
-        "confirmed",
-        "New (19 November), 74 lines by SnakeO (first PR) for issue 3502 (Bug, Needs PR, open since 2020; no other PR): <code>attribute-defined-outside-init</code> is skipped for a class when a base, or an ancestor's base, cannot be inferred (<code>_has_uninferable_base</code>, uses <code>infer_all</code>). Avoids <code>has_known_bases</code> on purpose, since every <code>Enum</code> subclass fails it; tested with an <code>Enum</code> case that still warns. Diff read 19 November: no CI or config files, no risky calls, ASCII only. The helper is called inside the per-attribute loop (could be hoisted). 20 November: runs released, all green; primer removes <code>attribute-defined-outside-init</code> on astropy; CodSpeed +76% is walltime noise.",
-        "Review; hoisting the helper out of the per-attribute loop is optional.",
+        'review',
+        'green',
+        'confirmed',
+        "New (19 November), 74 lines by SnakeO (first PR) for issue 3502 (Bug, Needs PR, open since 2020; no other PR): <code>attribute-defined-outside-init</code> is skipped for a class when a base, or an ancestor's base, cannot be inferred (<code>_has_uninferable_base</code>, uses <code>infer_all</code>). Avoids <code>has_known_bases</code> on purpose, since every <code>Enum</code> subclass fails it; tested with an <code>Enum</code> case that still warns. Diff read 19 November: no CI or config files, no risky calls, ASCII only. The helper is called inside the per-attribute loop (could be hoisted). 20 November: runs released, all green; primer removes <code>attribute-defined-outside-init</code> on astropy; CodSpeed +76% is walltime noise. 3 December: the author pinged for a review; still green and merges cleanly.",
+        'Review; hoisting the helper out of the per-attribute loop is optional. 4.2.0 if merged before final (FP fix).',
     ),
     11851: (
         "approve",
@@ -524,11 +524,11 @@ V = {
         'Approve the run, then review.',
     ),
     11888: (
-        "approve",
-        "held",
-        "confirmed",
-        "New, 140 lines by StrikeRougeAgent for issue 8443 (enhancement, 3 reactions): new <code>cache-dir</code> option to set where persistent data (stats cache) is stored, instead of only <code>PYLINT_HOME</code>. Touches <code>caching.py</code>, right after the GHSA-r376 symlink fix there: check it keeps the symlink refusal and the 0700 mode. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held.",
-        "Approve the run, then review against the 4.1.5 security fix in caching.py.",
+        'approve',
+        'held',
+        'confirmed',
+        'New, 140 lines by StrikeRougeAgent for issue 8443 (enhancement, 3 reactions): new <code>cache-dir</code> option to set where persistent data (stats cache) is stored, instead of only <code>PYLINT_HOME</code>. Touches <code>caching.py</code>, right after the GHSA-r376 symlink fix there: check it keeps the symlink refusal and the 0700 mode. Diff read 29 November: no CI or config files, no risky calls, ASCII only. 3 December: merged main (10 commits, conflicts with the GHSA-r376 fix in caching.py resolved) and added a commit: the crash report directory is created with mode 0700 under <code>cache-dir</code>. New <code>get_pylint_home(cache_dir)</code> in constants.py; the symlink refusal stays in <code>save_results</code>. Diff re-read 3 December: no CI or config files, no risky calls, ASCII only. Runs held. Enhancement: 4.3.0.',
+        'Approve the run, then review against the 4.1.5 security fix in caching.py (4.3.0).',
     ),
     11863: (
         "approve",
@@ -783,11 +783,11 @@ V = {
         "Close as a duplicate of #11694.",
     ),
     11760: (
-        'decide',
+        'author',
         'question',
         'feature',
-        'New, 413 lines by HoBoIs: a checker for decompression bombs (<code>zipfile</code> <code>extract</code>/<code>extractall</code> without size checks). 12 jobs red. You requested changes on 29 October: the home-assistant primer hit is a false positive, and telling every possible size check apart is hopeless. The author answers that the zipfile docs warn against <code>extractall</code> and offers another heuristic. 2 December: HoBoIs asked you whether a narrower implementation (far fewer false positives, fewer cases found) would be preferable.',
-        'Answer HoBoIs: narrower and opt-in, or close as out of scope for a linter.',
+        'New, 413 lines by HoBoIs: a checker for decompression bombs (<code>zipfile</code> <code>extract</code>/<code>extractall</code> without size checks). 12 jobs red. You requested changes on 29 October: the home-assistant primer hit is a false positive, and telling every possible size check apart is hopeless. The author answers that the zipfile docs warn against <code>extractall</code> and offers another heuristic. 2 December: HoBoIs asked you whether a narrower implementation (far fewer false positives, fewer cases found) would be preferable. 2 December you answered: the idea is hard to maintain in pylint, better as a pylint extension in its own pip package.',
+        'Wait for HoBoIs; close if they agree to publish it as a separate plugin.',
     ),
     11761: (
         "approve",
@@ -2095,19 +2095,29 @@ RELEASE = {
             "#11171",
             "yours",
             "Fix typing.NamedTuple generated member inference (taken over)",
-            "Merge main in, re-run CI, merge.",
+            "Merge main in (merges cleanly), re-run CI, merge; drop the Blocked and Needs astroid update labels.",
             "#11817 (astroid 4.4.1) merged 2 December, so the astroid fix it needs (#3476) is "
             "on main now; red only because the branch predates the bump. Closes 4070. Drop it "
             "from the gate if CI shows more than the old base.",
         ),
         (
+            "https://github.com/pylint-dev/pylint/pull/11675",
+            "#11675",
+            "crash",
+            "Fall back to a single process when ProcessPoolExecutor cannot be created (issue 11674)",
+            "Merge (approved, green, milestone 4.2.0).",
+            "a crash with --jobs on locked-down hosts; approved, one click.",
+        ),
+        (
             "https://github.com/pylint-dev/pylint/milestone/137",
             "pylint 4.2.0",
             "release",
-            "Release pylint 4.2.0",
-            "Right after #11903 (and #11171): release (tbump, release PR, tag the merged commit, "
-            "GitHub release, merge-back). Move what is not merged to 4.2.1 (fixes) or 4.3.0 (features).",
-            "the astroid 4.4.1 bump (#11817) is merged; nothing else holds it.",
+            "Release pylint 4.2.0 (final)",
+            "4.2.0b0 is tagged (2 December). After the three above: optional 4.2.0b1 if a behaviour "
+            "change went in (11689, 11816, 11766, 11621, 11859), else the final straight away "
+            "(tbump, release PR, tag, GitHub release, merge-back). Move what is not merged to "
+            "4.2.1 (fixes) or 4.3.0 (features).",
+            "after b0 the final takes fixes only; behaviour changes need a beta first.",
         ),
     ],
     "astroid_notes": {},
@@ -2116,7 +2126,7 @@ RELEASE = {
     "own": {
         11689: (
             "Default py-version to the project's requires-python",
-            "Merge only if another maintainer has approved by the release, else move to 4.3.0. "
+            "Merge only if another maintainer approves before a 4.2.0b1 (it changes a default), else move to 4.3.0. "
             "Rebased 2 December; the primer now lints each package with its own requires-python.",
             "yours, review requested since 18 October; only codecov/patch red. Must not hold the release.",
         ),
