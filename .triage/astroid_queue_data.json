@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-03",
+ "snapshot": "2026-12-04",
  "prs": [
   {
    "n": 2965,
@@ -2218,7 +2218,7 @@
    "milestone": "",
    "size": 119,
    "created": "2026-12-02",
-   "updated": "2026-12-02",
+   "updated": "2026-12-03",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": []
@@ -2236,7 +2236,7 @@
    "milestone": "",
    "size": 368,
    "created": "2026-12-02",
-   "updated": "2026-12-02",
+   "updated": "2026-12-03",
    "ci": "green",
    "cifail": 0,
    "links": [
@@ -2287,6 +2287,33 @@
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": []
+  },
+  {
+   "n": 3512,
+   "a": "Asimmirzac",
+   "t": "Give the inferred re.Pattern and re.Match classes their members",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 41,
+   "created": "2026-12-04",
+   "updated": "2026-12-04",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#7296",
+     "title": "pylint doesn't know re.Pattern members",
+     "state": "open",
+     "labels": [
+      "Needs astroid Brain 🧠",
+      "Needs PR"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
   }
  ]
 }

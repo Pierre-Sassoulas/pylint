@@ -1,4 +1,34 @@
 {
- "astroid": {},
- "pylint": {}
+ "astroid": {
+  "3512": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ]
+  }
+ },
+ "pylint": {
+  "11912": {
+   "kind": "pr",
+   "labels": [
+    "Crash 💥",
+    "duplicate-code"
+   ]
+  },
+  "11914": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟",
+    "C: arguments-differ"
+   ]
+  },
+  "11915": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋",
+    "C: used-before-assignment"
+   ]
+  }
+ }
 }

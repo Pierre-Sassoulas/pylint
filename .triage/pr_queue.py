@@ -411,33 +411,47 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11915: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (4 December), 130 lines by amritkang165 for issue 3506 (labelled Enhancement, Needs PR): <code>used-before-assignment</code> now reports comprehension conditions or iterables that read a target bound by a later <code>for</code> clause (<code>[x for x in data if y for y in data]</code>). New messages on existing code: wants a primer look. Diff read 4 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, check the primer, review (4.3.0).',
+    ),
+    11914: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (4 December), 95 lines by aozmekik for issue 5285 (FP, Needs PR, no other PR): <code>signature-mutators</code> only silenced the typecheck call checks; <code>_check_signature</code> now also skips <code>arguments-differ</code>/<code>arguments-renamed</code>/<code>signature-differs</code> when either method has a signature-mutating decorator. Functional test with an rc file. Diff read 4 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, then review (FP, 4.2.0 final if quick).',
+    ),
+    11912: (
+        'approve',
+        'held',
+        'crash',
+        'New (4 December), 36 lines by ppcvote, follow-up of #11672 (issue 9277): the standalone <code>symilar</code> command prints with plain <code>print()</code>, so it still crashes with UnicodeEncodeError when stdout cannot encode a duplicated line (cp950 Windows). Now writes with backslash/replace like the reporter. Diff read 4 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, then merge if green (crash, 4.2.0 final).',
+    ),
     11901: (
         'review',
-        'running',
+        'green',
         'confirmed',
-        'New (1 December), 56 lines by Arjun220905 for issue 3879 (FP): <code>no-member</code> on <code>Sub()._Base__x</code>, a name mangled by the base class. New <code>_has_mangled_attribute</code> walks the class and its ancestors, matching the class that declared the name; replaces the old owner-name check (which also returned True = emit early on NotFoundError). Watch: <code>cls.ancestors()</code> on every private-looking <code>no-member</code> candidate; uses <code>owner._proxied</code>. Diff read 2 December: no CI or config files, no risky calls, ASCII only. Runs approved 3 December.',
-        'Review when green (4.2.0 final if before the cut).',
+        'New (1 December), 56 lines by Arjun220905 for issue 3879 (FP): <code>no-member</code> on <code>Sub()._Base__x</code>, a name mangled by the base class. New <code>_has_mangled_attribute</code> walks the class and its ancestors, matching the class that declared the name; replaces the old owner-name check (which also returned True = emit early on NotFoundError). Watch: <code>cls.ancestors()</code> on every private-looking <code>no-member</code> candidate; uses <code>owner._proxied</code>. Diff read 2 December: no CI or config files, no risky calls, ASCII only. Runs approved 3 December: green.',
+        'Review, merge before the 4.2.0 final if clean.',
     ),
     11905: (
-        'review',
-        'running',
-        'confirmed',
-        "Trusted (grayjk), 24 lines for grayjk's issue 11904 (FN, filed 1 December): <code>unnecessary-lambda</code> ignored positional-only lambda parameters (<code>lambda x, /: print(x)</code>). Adds <code>posonlyargs</code>; also drops two dead <code>or []</code> guards in typecheck.py (astroid always gives a list). Same family as 11898. Diff read 2 December: no CI or config files, no risky calls, ASCII only. Runs approved 3 December.",
-        'Merge when green (4.2.0 final if before the cut).',
-    ),
-    11903: (
         'merge',
         'green',
         'confirmed',
-        "New (2 December), 33 lines by a new account (akoroderdeniteenfeld-sudo) for issue 11902 (llucax, 1 December): <b>regression</b>, F0010 when linting a directory without <code>__init__.py</code> under a local namespace package whose name is also an installed regular package with a module of the same name (cookiecutter templates with cookiecutter installed). llucax's table: 4.1.3+astroid 4.3.4 OK; pylint 4.1.4 alone (#11650) or astroid 4.4.0 alone (#3445) each break it; still broken on both mains. So it ships in 4.2.0 unless fixed. Fix: in <code>expand_modules</code>, an explicit directory with no initializer counts as a namespace even when the name resolves to an installed module. Unit test reproduces on main. Diff read 2 December: no CI or config files, no risky calls, ASCII only. You approved the run 2 December: green (47 checks), codecov full patch coverage, primer no effect.",
-        'Merge before the 4.2.0 tag, with the backport label for 4.1.x.',
+        "Trusted (grayjk), 24 lines for grayjk's issue 11904 (FN, filed 1 December): <code>unnecessary-lambda</code> ignored positional-only lambda parameters (<code>lambda x, /: print(x)</code>). Adds <code>posonlyargs</code>; also drops two dead <code>or []</code> guards in typecheck.py (astroid always gives a list). Same family as 11898. Diff read 2 December: no CI or config files, no risky calls, ASCII only. Runs approved 3 December: green (CodSpeed walltime is noise).",
+        'Merge (4.2.0 final ride-along).',
     ),
     11898: (
-        'review',
-        'running',
+        'merge',
+        'green',
         'confirmed',
-        "Trusted (grayjk), 14 lines for grayjk's issue 11897 (FN, filed 30 November): <code>invalid-name</code> and <code>disallowed-name</code> never checked positional-only arguments; one line adds <code>node.args.posonlyargs</code> to the name check. Tests in both functional files. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Runs approved 3 December.",
-        'Merge when green (4.2.0 final if before the cut).',
+        "Trusted (grayjk), 14 lines for grayjk's issue 11897 (FN, filed 30 November): <code>invalid-name</code> and <code>disallowed-name</code> never checked positional-only arguments; one line adds <code>node.args.posonlyargs</code> to the name check. Tests in both functional files. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Runs approved 3 December: green (CodSpeed walltime is noise).",
+        'Merge (4.2.0 final ride-along).',
     ),
     11896: (
         'approve',
@@ -445,13 +459,6 @@ V = {
         'confirmed',
         "New, 185 lines by Boulea7 for issue 6478 (FN): <code>differing-type-doc</code> now also reports a Sphinx parameter documented as one built-in type and annotated as another (<code>str</code> vs <code>int</code>). Only plain built-in names resolved in the annotation's scope, so user classes and generics are never compared. Opt-in extension. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Runs held.",
         'Approve the run, then review.',
-    ),
-    11893: (
-        'review',
-        'running',
-        'crash',
-        'New, 24 lines by waw666waw666 for issue 11892 (crash, filed the same minute): <code>UnicodeDecodeError</code> when <code>valid-magic-values</code> holds a malformed escape such as <code>\\x</code>. Now keeps the value literally. Functional test with an rc file. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Runs approved 3 December.',
-        'Merge when green (4.2.0 final if before the cut).',
     ),
     11856: (
         "approve",
@@ -517,11 +524,11 @@ V = {
         "Approve the run, then review.",
     ),
     11886: (
-        'review',
-        'running',
+        'approve',
+        'held',
         'confirmed',
-        'New, 25 lines by BlackYuriJDU for issue 11884 (FP, filed 28 November): <code>protected-access</code> on <code>mod.Parent._foo(self)</code> when the base is written <code>mod.Parent</code>. Small change in the class checker. This author opened duplicates (11873, 11874); this one has no other PR. 30 November grayjk asked for a <code>mod.Parent</code> test; 1 December the author added one (<code>argparse.ArgumentParser._get_formatter(self)</code> in a subclass, fails before the fix). Runs approved 3 December.',
-        'Review when green (4.2.0 final if before the cut).',
+        "New, 25 lines by BlackYuriJDU for issue 11884 (FP, filed 28 November): <code>protected-access</code> on <code>mod.Parent._foo(self)</code> when the base is written <code>mod.Parent</code>. Small change in the class checker. This author opened duplicates (11873, 11874); this one has no other PR. 30 November grayjk asked for a <code>mod.Parent</code> test; 1 December the author added one (<code>argparse.ArgumentParser._get_formatter(self)</code> in a subclass, fails before the fix). Runs approved 3 December; 4 December the author pushed 4a789b2cd (test accepts argparse's <code>_get_formatter</code> signature on every Python), diff re-read: clean. Runs held again.",
+        'Approve the run, then review (FP, 4.2.0 final if clean).',
     ),
     11888: (
         'approve',
@@ -531,11 +538,11 @@ V = {
         'Approve the run, then review against the 4.1.5 security fix in caching.py (4.3.0).',
     ),
     11863: (
-        'review',
-        'running',
+        'author',
+        'red',
         'confirmed',
-        'New, 17 lines by qianeric-backup: an unknown <code>--output-format</code> reporter escapes argparse as an <code>InvalidReporterError</code> traceback; now a usage error. Same author opened the same fix again as 11872. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs approved 3 December.',
-        'Merge when green (4.2.0 final if before the cut).',
+        'New, 17 lines by qianeric-backup: an unknown <code>--output-format</code> reporter escapes argparse as an <code>InvalidReporterError</code> traceback; now a usage error. Same author opened the same fix again as 11872. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs approved 3 December: tests red on every Python and the changelog fragment is missing.',
+        'Wait for the author (tests and fragment).',
     ),
     11883: (
         "approve",
@@ -587,11 +594,11 @@ V = {
         "Review: primer clean, so the restore-for-recheck does not double-report on real code; read the consumer change.",
     ),
     11814: (
-        "decide",
-        "design",
-        "confirmed",
-        "New (13 November), 170 lines by moelomda (first PR) for issue 8305 (bug): a relative <code>spelling-private-dict-file</code> in a config file followed the working directory, so running from a subdirectory missed the dictionary or created an empty one there. Now <code>_config_initialization</code> resolves it against the config file's directory before CLI options apply; CLI paths stay relative to the working directory. 151-line test file (ini/toml, <code>~</code>, <code>$VAR</code>, empty, CLI override, real Enchant). Diff read 13 November: no CI or config files, no risky calls; tests only set <code>HOME</code>/env in <code>monkeypatch</code>. Design question: special-cases one option; other path options (<code>ignore-paths</code>, <code>source-roots</code>...) have the same cwd problem, and it changes behaviour for configs that relied on the cwd. 14 November: still held (the pasted loops broke on line wrapping), head unchanged. 15 November CI at 943a55857: green; primer only known noise.",
-        "Decide: accept the one-option fix, or ask for a generic resolution of path options from config files.",
+        'author',
+        'changes',
+        'confirmed',
+        "New (13 November), 170 lines by moelomda (first PR) for issue 8305 (bug): a relative <code>spelling-private-dict-file</code> in a config file followed the working directory, so running from a subdirectory missed the dictionary or created an empty one there. Now <code>_config_initialization</code> resolves it against the config file's directory before CLI options apply; CLI paths stay relative to the working directory. 151-line test file (ini/toml, <code>~</code>, <code>$VAR</code>, empty, CLI override, real Enchant). Diff read 13 November: no CI or config files, no risky calls; tests only set <code>HOME</code>/env in <code>monkeypatch</code>. Design question: special-cases one option; other path options (<code>ignore-paths</code>, <code>source-roots</code>...) have the same cwd problem, and it changes behaviour for configs that relied on the cwd. 14 November: still held (the pasted loops broke on line wrapping), head unchanged. 15 November CI at 943a55857: green; primer only known noise. 3 December you requested changes: generated configs would store an absolute path; resolve it when the spelling checker reads it instead.",
+        'Wait for the author.',
     ),
     11813: (
         "review",
@@ -1279,13 +1286,6 @@ V = {
         "<code>_pytest</code> module).",
         "Review.",
     ),
-    11675: (
-        "merge",
-        "approved",
-        "crash",
-        "Crash 11674: <code>--jobs</code> above 1 crashes with <code>PermissionError</code> when <code>ProcessPoolExecutor</code> cannot be created (sandbox). Green. You requested changes on 22 October: check more before trying the pool so a one-CPU machine does not create an executor for nothing (+15 to +40 ms). 20 November: you took it over (author silent since your 22 October request; elupus thanked you the same day): <code>--jobs=0</code> resolved first, the executor probed only when <code>jobs &gt; 1</code> and not stdin, new test. You approved; 45/45 green at 722a50315, primer clean, milestone moved to 4.2.0 and backport label removed. CodSpeed walltime +60-68% on the <code>_j2</code> benchmarks is too good for this change: confirm they still run two processes before trusting it.",
-        "Merge (you approved; your commits on top, so a second maintainer is optional).",
-    ),
     11641: (
         "author",
         "spelling",
@@ -1599,13 +1599,6 @@ V = {
         "unrepro",
         "A test that documents a pyreverse gap. Mergeable, no CI, author gone since 2024.",
         "The test alone has value — take it over.",
-    ),
-    9690: (
-        "stale",
-        "abandoned",
-        "unrepro",
-        "34 lines fixing functional-test ref updating; changes requested in 2024, never answered.",
-        "Take over — it is one file and you know the harness.",
     ),
     9550: (
         "stale",
@@ -2081,39 +2074,32 @@ RELEASE = {
     "gate_open": True,
     "gate": [
         (
-            "https://github.com/pylint-dev/pylint/pull/11903",
-            "#11903",
-            "regression",
-            "F0010 on a directory without __init__.py shadowed by an installed package (issue 11902)",
-            "Merge, with the backport label for 4.1.x.",
-            "a regression from #11650 (4.1.4) and astroid #3445 (4.4.0): each alone breaks "
-            "cookiecutter-style template repos; 4.2.0 combines both. Green, primer no effect, "
-            "full patch coverage.",
-        ),
-        (
             "https://github.com/pylint-dev/pylint/pull/11171",
             "#11171",
             "yours",
             "Fix typing.NamedTuple generated member inference (taken over)",
-            "Merge main in (merges cleanly), re-run CI, merge; drop the Blocked and Needs astroid update labels.",
-            "#11817 (astroid 4.4.1) merged 2 December, so the astroid fix it needs (#3476) is "
-            "on main now; red only because the branch predates the bump. Closes 4070. Drop it "
-            "from the gate if CI shows more than the old base.",
+            "Merge main in (merges cleanly), re-run CI, merge.",
+            "the last gate item: #11903 (regression) and #11675 (crash) merged 3 December. The "
+            "astroid fix it needs (#3476) is on main with 4.4.1; red only because the branch "
+            "predates the bump. Closes 4070. Drop it from the gate if CI shows more than the old base.",
         ),
         (
-            "https://github.com/pylint-dev/pylint/pull/11675",
-            "#11675",
-            "crash",
-            "Fall back to a single process when ProcessPoolExecutor cannot be created (issue 11674)",
-            "Merge (approved, green, milestone 4.2.0).",
-            "a crash with --jobs on locked-down hosts; approved, one click.",
+            "https://github.com/Pierre-Sassoulas/pylint/tree/backport-11903-to-maintenance/4.1.x",
+            "backport #11903",
+            "4.1.x",
+            "Open the 4.1.x backport of #11903 by hand",
+            "Branch backport-11903-to-maintenance/4.1.x is on your fork (clean cherry-pick -x, "
+            "expand_modules tests pass): open the PR against maintenance/4.1.x.",
+            "every pull_request_target workflow (Backport, skip-news labeler) in pylint and astroid "
+            "has hit startup_failure since 3 December 21:20 with unchanged files: an org or "
+            "GitHub-side setting. The bot never made the backport.",
         ),
         (
             "https://github.com/pylint-dev/pylint/milestone/137",
             "pylint 4.2.0",
             "release",
             "Release pylint 4.2.0 (final)",
-            "4.2.0b0 is tagged (2 December). After the three above: optional 4.2.0b1 if a behaviour "
+            "4.2.0b0 is tagged (2 December). After #11171: optional 4.2.0b1 if a behaviour "
             "change went in (11689, 11816, 11766, 11621, 11859), else the final straight away "
             "(tbump, release PR, tag, GitHub release, merge-back). Move what is not merged to "
             "4.2.1 (fixes) or 4.3.0 (features).",
