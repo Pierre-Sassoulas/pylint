@@ -2293,7 +2293,10 @@
    "a": "Asimmirzac",
    "t": "Give the inferred re.Pattern and re.Match classes their members",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 41,

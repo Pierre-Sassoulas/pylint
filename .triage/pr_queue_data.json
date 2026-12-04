@@ -6159,7 +6159,10 @@
    "files": 3,
    "created": "2026-12-04",
    "updated": "2026-12-04",
-   "labels": [],
+   "labels": [
+    "Crash 💥",
+    "duplicate-code"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
@@ -6183,7 +6186,10 @@
    "files": 5,
    "created": "2026-12-04",
    "updated": "2026-12-04",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟",
+    "C: arguments-differ"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
@@ -6213,7 +6219,10 @@
    "files": 5,
    "created": "2026-12-04",
    "updated": "2026-12-04",
-   "labels": [],
+   "labels": [
+    "False Negative 🦋",
+    "C: used-before-assignment"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
