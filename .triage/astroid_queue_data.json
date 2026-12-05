@@ -2323,7 +2323,10 @@
    "a": "shashwatmishra18",
    "t": "Preserve alternative return values in builtin container inference",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 201,
@@ -2358,7 +2361,10 @@
    "a": "hereiszepedro",
    "t": "Let a repeated key replace the earlier value in inferred dict() calls",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 23,
