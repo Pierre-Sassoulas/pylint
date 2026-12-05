@@ -165,23 +165,5 @@ In examples users read in the documentation (`good.py` and `bad.py` in
 `doc/data/messages/`, code in `doc/user_guide/`), use concepts an elementary school aged
 child will be familiar with. Especially avoid `foo`, `bar`, `baz` and `foobar`.
 
-Good:
-
-```python
-def print_fruits():
-    fruit1 = "orange"
-    fruit2 = "apple"  # [unused-variable]
-    print(fruit1)
-```
-
-Avoid:
-
-```python
-def process_buffer():
-    buf = allocate(BUFFER_SIZE)
-    tmp = flush(buf)  # [unused-variable]
-    return buf
-```
-
 This rule is only for documentation. Test inputs, benchmarks and code in `pylint/` use
 realistic, neutral names, like real projects do.
