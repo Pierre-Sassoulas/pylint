@@ -51,6 +51,34 @@ If you are a pylint maintainer there's also:
 .. _`Checking stale pull requests status`: https://github.com/pylint-dev/pylint/pulls?q=is%3Aopen+is%3Apr+label%3A%22Work+in+progress%22%2C%22Needs+astroid+update%22%2C%22Waiting+on+author%22
 
 
+.. _check_existing_work:
+
+Checking that nobody is working on it yet
+-----------------------------------------
+
+Before you start working on an issue, check that nobody is working on it yet. If the
+issue already has an open pull request, do not open another one: review it or suggest
+improvements on it instead. Two pull requests for the same fix waste review time, and
+one of them will be closed.
+
+- Look at the "Development" box in the issue's sidebar: it lists the pull requests that
+  will close the issue. If one is merged, the fix may already be on ``main``: check
+  whether the bug still happens there. If one is closed, that attempt was abandoned:
+  read why before you start, so you do not repeat it.
+- `Search the open pull requests`_ for the issue number and for key words from its
+  title: a pull request that only mentions the issue is not in the "Development" box.
+- Read the comments, looking for one like "I'm working on this" or "Can I take this?".
+  People often say this and then never open a pull request, so a claim does not last
+  forever:
+
+  * The claim is **active** if the person who made it did something in the last 15 days:
+    a comment on the issue, or a commit or pull request for it. Do not work on the issue.
+  * The claim is **expired** if that person has done nothing for 15 days or more. You may
+    work on the issue. Say in your pull request description that the issue was claimed by
+    ``@<their login>`` on ``<date>``, with no activity since.
+
+.. _`Search the open pull requests`: https://github.com/pylint-dev/pylint/pulls?q=is%3Apr+is%3Aopen
+
 Creating a pull request
 -----------------------
 
@@ -62,7 +90,10 @@ your patch gets accepted:
 
 - Install the dev dependencies, see :ref:`contributor_install`.
 
-- Use our test suite and write new tests, see :ref:`contributor_testing`.
+- Check that nobody is working on it yet, see :ref:`check_existing_work`.
+
+- Use our test suite and write new tests, see :ref:`contributor_testing`. Cover every new
+  line and branch, see :ref:`test_coverage`.
 
 .. keep this in sync with the description of PULL_REQUEST_TEMPLATE.md!
 
@@ -112,6 +143,8 @@ Tips for Getting Started with Pylint Development
   so you will likely need to interact with ``astroid``.
   A short example of how to use ``astroid.extract_node`` is given
   :ref:`here <astroid_extract_node>`.
+
+* Check node types with ``isinstance``, see :ref:`checking_node_types`.
 
 * When fixing a bug for a specific check, search the code for the warning
   message to find where the warning is raised,
