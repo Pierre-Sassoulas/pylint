@@ -1,7 +1,7 @@
 {
- "snapshot": "2026-12-04",
+ "snapshot": "2026-12-05",
  "owner": "Pierre-Sassoulas",
- "open_total": 218,
+ "open_total": 220,
  "open_own": 23,
  "prs": [
   {
@@ -5551,7 +5551,7 @@
    "size": 18,
    "files": 2,
    "created": "2026-11-25",
-   "updated": "2026-11-29",
+   "updated": "2026-12-05",
    "labels": [
     "Bug :beetle:",
     "Command line",
@@ -5563,7 +5563,7 @@
    "ci": "awaiting-approval",
    "citot": 6,
    "cifail": 0,
-   "nrev": 0,
+   "nrev": 1,
    "mrev": [],
    "links": [],
    "lastcom": [
@@ -5845,8 +5845,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 2,
+   "ci": "green",
+   "citot": 45,
    "cifail": 0,
    "nrev": 1,
    "mrev": [],
@@ -5859,7 +5859,7 @@
    ],
    "lastcom": [
     "github-actions",
-    "2026-12-03"
+    "2026-12-04"
    ]
   },
   {
@@ -6158,7 +6158,7 @@
    "size": 38,
    "files": 3,
    "created": "2026-12-04",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "labels": [
     "Crash 💥",
     "duplicate-code"
@@ -6166,15 +6166,15 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 2,
+   "ci": "green",
+   "citot": 47,
    "cifail": 0,
-   "nrev": 0,
+   "nrev": 1,
    "mrev": [],
    "links": [],
    "lastcom": [
-    "-",
-    "-"
+    "codspeed",
+    "2026-12-04"
    ]
   },
   {
@@ -6193,8 +6193,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 2,
+   "ci": "green",
+   "citot": 32,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6206,8 +6206,8 @@
     ]
    ],
    "lastcom": [
-    "-",
-    "-"
+    "codspeed",
+    "2026-12-04"
    ]
   },
   {
@@ -6226,8 +6226,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 2,
+   "ci": "green",
+   "citot": 47,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6238,6 +6238,60 @@
      ""
     ]
    ],
+   "lastcom": [
+    "codspeed",
+    "2026-12-04"
+   ]
+  },
+  {
+   "n": 11916,
+   "a": "LiShuochen",
+   "t": "Fix --jobs=0 using a single process on cgroup v1 hosts",
+   "draft": false,
+   "size": 8,
+   "files": 3,
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     7338,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11917,
+   "a": "subha5554t",
+   "t": "Check the argument names of methods overriding a base class method",
+   "draft": false,
+   "size": 131,
+   "files": 4,
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
    "lastcom": [
     "-",
     "-"
@@ -6774,6 +6828,19 @@
    "state": "open",
    "state_reason": null,
    "title": "[R0801] Similarities false positive on abstract classes"
+  },
+  {
+   "comments": 7,
+   "labels": [
+    "Bug :beetle:",
+    "multiprocessing",
+    "Needs PR"
+   ],
+   "number": 7338,
+   "reactions": 2,
+   "state": "open",
+   "state_reason": null,
+   "title": "pylint -j0 always uses 1 core on real hardware in Linux"
   },
   {
    "comments": 4,

@@ -1,4 +1,41 @@
 {
- "astroid": {},
- "pylint": {}
+ "astroid": {
+  "3513": {
+   "kind": "issue",
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ]
+  },
+  "3514": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ]
+  },
+  "3515": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ]
+  }
+ },
+ "pylint": {
+  "11916": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:",
+    "multiprocessing"
+   ]
+  },
+  "11917": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋",
+    "C: invalid-name"
+   ]
+  }
+ }
 }

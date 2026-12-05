@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-04",
+ "snapshot": "2026-12-05",
  "prs": [
   {
    "n": 2965,
@@ -2314,6 +2314,68 @@
       "Needs PR"
      ],
      "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3514,
+   "a": "shashwatmishra18",
+   "t": "Preserve alternative return values in builtin container inference",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 201,
+   "created": "2026-12-04",
+   "updated": "2026-12-04",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/astroid#3513",
+     "title": "Builtin container inference drops alternative return values from direct calls",
+     "state": "open",
+     "labels": [],
+     "reactions": 0,
+     "pr": false
+    },
+    {
+     "ref": "pylint-dev/pylint#11910",
+     "title": "False-positive on variable outputs with jnp.split",
+     "state": "open",
+     "labels": [
+      "inference",
+      "False Positive 🦟"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3515,
+   "a": "hereiszepedro",
+   "t": "Let a repeated key replace the earlier value in inferred dict() calls",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 23,
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#4861",
+     "title": "`repeated-keyword` false-positive when overriding existing dict keys",
+     "state": "open",
+     "labels": [
+      "False Positive 🦟",
+      "Needs PR"
+     ],
+     "reactions": 1,
      "pr": false
     }
    ]
