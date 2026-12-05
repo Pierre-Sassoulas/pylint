@@ -10,6 +10,7 @@ The contributor guide will help you if you want to contribute to pylint itself.
    :titlesonly:
 
    contribute
+   documentation
    tests/index
    profiling
    oss_fuzz
