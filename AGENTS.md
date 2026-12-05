@@ -161,9 +161,5 @@ When replacing such a guard:
 
 ## Examples in user-facing documentation
 
-In examples users read in the documentation (`good.py` and `bad.py` in
-`doc/data/messages/`, code in `doc/user_guide/`), use concepts an elementary school aged
-child will be familiar with. Especially avoid `foo`, `bar`, `baz` and `foobar`.
-
-This rule is only for documentation. Test inputs, benchmarks and code in `pylint/` use
-realistic, neutral names, like real projects do.
+Follow "Writing documentation examples" in
+`doc/development_guide/contributor_guide/contribute.rst`.
