@@ -51,6 +51,104 @@ If you are a pylint maintainer there's also:
 .. _`Checking stale pull requests status`: https://github.com/pylint-dev/pylint/pulls?q=is%3Aopen+is%3Apr+label%3A%22Work+in+progress%22%2C%22Needs+astroid+update%22%2C%22Waiting+on+author%22
 
 
+.. _check_existing_work:
+
+Checking that nobody is working on it yet
+-----------------------------------------
+
+Do this twice: before you start working on an issue, and again right before you open
+your pull request. Someone may have opened one in between.
+
+**Rule: if the issue already has an open pull request, do not open another one.**
+Review that pull request or suggest improvements on it instead. Two pull requests for
+the same fix waste review time, and one of them will be closed.
+
+Step 1: list the pull requests linked to the issue
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+On GitHub, the pull requests that will close an issue appear in the "Development" box of
+the issue's sidebar. Get that list with this command. Only change ``11459`` to your issue
+number:
+
+.. code-block:: shell
+
+    gh api graphql -F number=11459 -f query='
+    query($number: Int!) {
+      repository(owner: "pylint-dev", name: "pylint") {
+        issue(number: $number) {
+          closedByPullRequestsReferences(first: 50, includeClosedPrs: true) {
+            nodes { number state url author { login } }
+          }
+        }
+      }
+    }' --jq '.data.repository.issue.closedByPullRequestsReferences.nodes[] | "\(.state) \(.url) by \(.author.login)"'
+
+Each output line is one pull request. Example output:
+
+.. code-block:: text
+
+    OPEN https://github.com/pylint-dev/pylint/pull/11460 by agustin18
+    CLOSED https://github.com/pylint-dev/pylint/pull/11542 by aipd506
+
+- A line starting with ``OPEN``: someone is already working on it. Stop and follow the
+  rule above.
+- ``MERGED``: the fix may already be on ``main``. Check whether the bug still happens there.
+- ``CLOSED``: that attempt was abandoned. Read why before you start, so you do not repeat
+  it.
+- No output at all: no pull request is linked. Go to step 2.
+
+If ``gh`` is not installed or not logged in, read the same data from the issue's web page.
+It works without a GitHub account. Only change ``11459`` to your issue number:
+
+.. code-block:: shell
+
+    curl -sL https://github.com/pylint-dev/pylint/issues/11459 | python3 -c '
+    import json, sys
+    page = sys.stdin.read()
+    key = "\"closedByPullRequestsReferences\":"
+    start = page.find(key)
+    if start == -1:
+        sys.exit("Development data not found: is this an issue URL, not a pull request URL?")
+    data, _ = json.JSONDecoder().raw_decode(page, start + len(key))
+    for pr in data["nodes"]:
+        print(pr["state"], pr["url"])
+    '
+
+The output and its meaning are the same as above, without the author.
+
+Step 2: search for pull requests that are not linked
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Step 1 only finds pull requests that say ``Closes #<number>`` (or ``Fixes``, ``Resolves``), or
+that a maintainer linked by hand. A pull request that only mentions the issue, or forgot
+to mention it, is not in that list. Search for those too:
+
+.. code-block:: shell
+
+    gh pr list --repo pylint-dev/pylint --state open --search "11459"
+    gh pr list --repo pylint-dev/pylint --state open --search "<key words from the issue title>"
+
+Step 3: check if someone said they are working on it
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+List the issue's comments with their dates. Only change ``11459`` to your issue number:
+
+.. code-block:: shell
+
+    gh issue view 11459 --repo pylint-dev/pylint --json comments --jq '.comments[] | "\(.createdAt[:10]) \(.author.login): \(.body | gsub("\n"; " ") | .[:100])"'
+
+Without ``gh``, read the comments on the issue's web page.
+
+Look for a comment like "I'm working on this" or "Can I take this?". People often say
+this and then never open a pull request, so a claim does not last forever:
+
+- The claim is **active** if the person who made it did something in the last 15 days: a
+  comment on the issue, or a commit or pull request for it. Do not work on the issue.
+- The claim is **expired** if that person has done nothing for 15 days or more. You may
+  work on the issue. Say in your pull request description that the issue was claimed by
+  ``@<their login>`` on ``<date>``, with no activity since.
+
+
 Creating a pull request
 -----------------------
 
@@ -63,7 +161,10 @@ your patch gets accepted:
 
 - Install the dev dependencies, see :ref:`contributor_install`.
 
-- Use our test suite and write new tests, see :ref:`contributor_testing`.
+- Check that nobody is working on it yet, see :ref:`check_existing_work`.
+
+- Use our test suite and write new tests, see :ref:`contributor_testing`. Cover every new
+  line and branch, see :ref:`test_coverage`.
 
 .. keep this in sync with the description of PULL_REQUEST_TEMPLATE.md!
 
@@ -114,6 +215,8 @@ Tips for Getting Started with Pylint Development
   A short example of how to use ``astroid.extract_node`` is given
   :ref:`here <astroid_extract_node>`.
 
+* Check node types with ``isinstance``, see :ref:`checking_node_types`.
+
 * When fixing a bug for a specific check, search the code for the warning
   message to find where the warning is raised,
   and therefore where the logic for that code exists.
@@ -121,26 +224,6 @@ Tips for Getting Started with Pylint Development
 * When adding a new checker class you can use the :file:`get_unused_message_id_category.py`
   script in :file:`./script` to get a message id that is not used by
   any of the other checkers.
-
-Building the documentation
-----------------------------
-
-You can use the makefile in the doc directory to build the documentation::
-
-  $ make -C doc/ install-dependencies
-  $ make -C doc/ html
-
-We're reusing generated files for speed, use ``make clean`` or ``tox -e docs`` when you want to start from scratch.
-
-.. _writing_documentation_examples:
-
-Writing documentation examples
-------------------------------
-
-In examples users read in the documentation (``good.py`` and ``bad.py`` in
-``doc/data/messages/``, code in ``doc/user_guide/``), use concepts an elementary school
-aged child will be familiar with. Especially avoid ``foo``, ``bar``, ``baz`` and
-``foobar``. Test inputs, benchmarks and code in ``pylint/`` use realistic names instead.
 
 How to choose the target version ?
 ----------------------------------

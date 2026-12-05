@@ -14,6 +14,25 @@ Pylint uses three types of tests: unittests, functional tests and primer tests.
 - :ref:`Primer tests <primer_tests>` you can suggest a new external repository to check but there's nothing to do
   most of the time.
 
+.. _test_coverage:
+
+Covering every new line and branch
+----------------------------------
+
+New and changed code in ``pylint/`` must be fully covered by tests: every line, and both
+sides of every branch (``if``/``else``, early ``return``, ``and``/``or`` short-circuit used as a
+guard). Codecov requires 100% patch coverage. A guard that no test ever takes is either
+dead code to remove or a missing test case to add.
+
+Check it locally on the tests you touched:
+
+.. code-block:: shell
+
+    pytest --cov=pylint --cov-branch --cov-report=term-missing tests/test_functional.py -k "<test name>"
+
+Each new or changed line in the diff should be absent from the ``Missing`` column, and no
+branch involving it should be listed as partial.
+
 .. _writing_unittests:
 
 Unittest tests
