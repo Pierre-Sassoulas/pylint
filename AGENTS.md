@@ -11,6 +11,8 @@ you start:
   `doc/development_guide/contributor_guide/tests/writing_test.rst`.
 - Writing checker code: "Checking node types" in
   `doc/development_guide/how_tos/custom_checkers.rst`.
+- Examples in the documentation: "Writing documentation examples" in
+  `doc/development_guide/contributor_guide/documentation.rst`.
 
 ## Rules only for agents
 
