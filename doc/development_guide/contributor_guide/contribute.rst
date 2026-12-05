@@ -56,8 +56,7 @@ If you are a pylint maintainer there's also:
 Checking that nobody is working on it yet
 -----------------------------------------
 
-Do this twice: before you start working on an issue, and again right before you open
-your pull request. Someone may have opened one in between.
+Before you start working on an issue, check that nobody is working on it yet.
 
 **Rule: if the issue already has an open pull request, do not open another one.**
 Review that pull request or suggest improvements on it instead. Two pull requests for
