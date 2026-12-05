@@ -20,8 +20,8 @@ Covering every new line and branch
 ----------------------------------
 
 New and changed code in ``pylint/`` must be fully covered by tests: every line, and both
-sides of every branch (``if``/``else``, early ``return``, ``and``/``or`` short-circuit used as a
-guard). Codecov requires 100% patch coverage. A guard that no test ever takes is either
+sides of every branch (``if``/``else``, early ``return``, ``and``/``or`` short-circuit
+used as a guard). Codecov requires 100% patch coverage. A guard that no test ever takes is either
 dead code to remove or a missing test case to add.
 
 Check it locally on the tests you touched:

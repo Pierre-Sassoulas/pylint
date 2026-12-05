@@ -56,16 +56,15 @@ If you are a pylint maintainer there's also:
 Checking that nobody is working on it yet
 -----------------------------------------
 
-Before you start working on an issue, check that nobody is working on it yet.
-
-**Rule: if the issue already has an open pull request, do not open another one.**
-Review that pull request or suggest improvements on it instead. Two pull requests for
-the same fix waste review time, and one of them will be closed.
+Before you start working on an issue, check that nobody is working on it yet. If the
+issue already has an open pull request, do not open another one: review it or suggest
+improvements on it instead. Two pull requests for the same fix waste review time, and
+one of them will be closed.
 
 - Look at the "Development" box in the issue's sidebar: it lists the pull requests that
-  will close the issue. ``Merged``: the fix may already be on ``main``, check whether the
-  bug still happens there. ``Closed``: that attempt was abandoned, read why before you
-  start, so you do not repeat it.
+  will close the issue. If one is merged, the fix may already be on ``main``: check
+  whether the bug still happens there. If one is closed, that attempt was abandoned:
+  read why before you start, so you do not repeat it.
 - `Search the open pull requests`_ for the issue number and for key words from its
   title: a pull request that only mentions the issue is not in the "Development" box.
 - Read the comments, looking for one like "I'm working on this" or "Can I take this?".

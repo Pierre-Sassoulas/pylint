@@ -12,7 +12,8 @@ You can use the makefile in the doc directory to build the documentation::
   $ make -C doc/ install-dependencies
   $ make -C doc/ html
 
-We're reusing generated files for speed, use ``make clean`` or ``tox -e docs`` when you want to start from scratch.
+We reuse generated files for speed. Use ``make clean`` or ``tox -e docs`` when you want
+to start from scratch.
 
 .. _writing_documentation_examples:
 
