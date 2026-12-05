@@ -158,3 +158,37 @@ When replacing such a guard:
   base — or the proxied node may legitimately lack the attribute (a `BoundMethod` can
   wrap a `Lambda`, which has no `.decorators`) — keep `hasattr`. That is honest
   duck-typing, not a grammar check, and `isinstance` cannot express it safely.
+
+## Examples in user-facing documentation
+
+Examples that users read in the documentation must be easy for a complete beginner, even
+a child, to understand. This covers the `good.py` and `bad.py` examples in
+`doc/data/messages/` and the code in `doc/user_guide/`.
+
+- Use names and values from everyday life: fruits, animals, colors, food (`apple`,
+  `cat`, `banana`). Avoid jargon used as filler (`BUFFER_SIZE`, `foo`, `bar`) when the
+  example does not need it.
+- Keep the example minimal: only what is needed to show the message.
+- When the message is about a technical construct, keep that construct exact, and make
+  everything around it friendly.
+
+Good:
+
+```python
+def print_fruits():
+    fruit1 = "orange"
+    fruit2 = "apple"  # [unused-variable]
+    print(fruit1)
+```
+
+Avoid:
+
+```python
+def process_buffer():
+    buf = allocate(BUFFER_SIZE)
+    tmp = flush(buf)  # [unused-variable]
+    return buf
+```
+
+This rule is only for documentation. Test inputs, benchmarks and code in `pylint/` use
+realistic, neutral names, like real projects do.
