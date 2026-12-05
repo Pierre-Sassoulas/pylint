@@ -62,91 +62,23 @@ Before you start working on an issue, check that nobody is working on it yet.
 Review that pull request or suggest improvements on it instead. Two pull requests for
 the same fix waste review time, and one of them will be closed.
 
-Step 1: list the pull requests linked to the issue
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+- Look at the "Development" box in the issue's sidebar: it lists the pull requests that
+  will close the issue. ``Merged``: the fix may already be on ``main``, check whether the
+  bug still happens there. ``Closed``: that attempt was abandoned, read why before you
+  start, so you do not repeat it.
+- `Search the open pull requests`_ for the issue number and for key words from its
+  title: a pull request that only mentions the issue is not in the "Development" box.
+- Read the comments, looking for one like "I'm working on this" or "Can I take this?".
+  People often say this and then never open a pull request, so a claim does not last
+  forever:
 
-On GitHub, the pull requests that will close an issue appear in the "Development" box of
-the issue's sidebar. Get that list with this command. Only change ``11459`` to your issue
-number:
+  * The claim is **active** if the person who made it did something in the last 15 days:
+    a comment on the issue, or a commit or pull request for it. Do not work on the issue.
+  * The claim is **expired** if that person has done nothing for 15 days or more. You may
+    work on the issue. Say in your pull request description that the issue was claimed by
+    ``@<their login>`` on ``<date>``, with no activity since.
 
-.. code-block:: shell
-
-    gh api graphql -F number=11459 -f query='
-    query($number: Int!) {
-      repository(owner: "pylint-dev", name: "pylint") {
-        issue(number: $number) {
-          closedByPullRequestsReferences(first: 50, includeClosedPrs: true) {
-            nodes { number state url author { login } }
-          }
-        }
-      }
-    }' --jq '.data.repository.issue.closedByPullRequestsReferences.nodes[] | "\(.state) \(.url) by \(.author.login)"'
-
-Each output line is one pull request. Example output:
-
-.. code-block:: text
-
-    OPEN https://github.com/pylint-dev/pylint/pull/11460 by agustin18
-    CLOSED https://github.com/pylint-dev/pylint/pull/11542 by aipd506
-
-- A line starting with ``OPEN``: someone is already working on it. Stop and follow the
-  rule above.
-- ``MERGED``: the fix may already be on ``main``. Check whether the bug still happens there.
-- ``CLOSED``: that attempt was abandoned. Read why before you start, so you do not repeat
-  it.
-- No output at all: no pull request is linked. Go to step 2.
-
-If ``gh`` is not installed or not logged in, read the same data from the issue's web page.
-It works without a GitHub account. Only change ``11459`` to your issue number:
-
-.. code-block:: shell
-
-    curl -sL https://github.com/pylint-dev/pylint/issues/11459 | python3 -c '
-    import json, sys
-    page = sys.stdin.read()
-    key = "\"closedByPullRequestsReferences\":"
-    start = page.find(key)
-    if start == -1:
-        sys.exit("Development data not found: is this an issue URL, not a pull request URL?")
-    data, _ = json.JSONDecoder().raw_decode(page, start + len(key))
-    for pr in data["nodes"]:
-        print(pr["state"], pr["url"])
-    '
-
-The output and its meaning are the same as above, without the author.
-
-Step 2: search for pull requests that are not linked
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Step 1 only finds pull requests that say ``Closes #<number>`` (or ``Fixes``, ``Resolves``), or
-that a maintainer linked by hand. A pull request that only mentions the issue, or forgot
-to mention it, is not in that list. Search for those too:
-
-.. code-block:: shell
-
-    gh pr list --repo pylint-dev/pylint --state open --search "11459"
-    gh pr list --repo pylint-dev/pylint --state open --search "<key words from the issue title>"
-
-Step 3: check if someone said they are working on it
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-List the issue's comments with their dates. Only change ``11459`` to your issue number:
-
-.. code-block:: shell
-
-    gh issue view 11459 --repo pylint-dev/pylint --json comments --jq '.comments[] | "\(.createdAt[:10]) \(.author.login): \(.body | gsub("\n"; " ") | .[:100])"'
-
-Without ``gh``, read the comments on the issue's web page.
-
-Look for a comment like "I'm working on this" or "Can I take this?". People often say
-this and then never open a pull request, so a claim does not last forever:
-
-- The claim is **active** if the person who made it did something in the last 15 days: a
-  comment on the issue, or a commit or pull request for it. Do not work on the issue.
-- The claim is **expired** if that person has done nothing for 15 days or more. You may
-  work on the issue. Say in your pull request description that the issue was claimed by
-  ``@<their login>`` on ``<date>``, with no activity since.
-
+.. _`Search the open pull requests`: https://github.com/pylint-dev/pylint/pulls?q=is%3Apr+is%3Aopen
 
 Creating a pull request
 -----------------------
