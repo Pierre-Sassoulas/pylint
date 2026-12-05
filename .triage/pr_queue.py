@@ -2044,17 +2044,6 @@ RELEASE = {
     "gate_open": True,
     "gate": [
         (
-            "https://github.com/Pierre-Sassoulas/pylint/tree/backport-11903-to-maintenance/4.1.x",
-            "backport #11903",
-            "4.1.x",
-            "Open the 4.1.x backport of #11903 by hand",
-            "Branch backport-11903-to-maintenance/4.1.x is on your fork (clean cherry-pick -x, "
-            "expand_modules tests pass): open the PR against maintenance/4.1.x.",
-            "every pull_request_target workflow (Backport, skip-news labeler) in pylint and astroid "
-            "has hit startup_failure since 3 December 21:20 (still on 5 December 22:15) with "
-            "unchanged files: an org or GitHub-side setting. The bot never made the backport.",
-        ),
-        (
             "https://github.com/pylint-dev/pylint/milestone/137",
             "pylint 4.2.0b1",
             "beta",
