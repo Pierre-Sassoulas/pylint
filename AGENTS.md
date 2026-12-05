@@ -163,7 +163,7 @@ When replacing such a guard:
 
 In examples users read in the documentation (`good.py` and `bad.py` in
 `doc/data/messages/`, code in `doc/user_guide/`), use concepts an elementary school aged
-child will be familiar with.
+child will be familiar with. Especially avoid `foo`, `bar`, `baz` and `foobar`.
 
 Good:
 
