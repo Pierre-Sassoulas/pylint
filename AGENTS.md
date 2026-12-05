@@ -161,16 +161,9 @@ When replacing such a guard:
 
 ## Examples in user-facing documentation
 
-Examples that users read in the documentation must be easy for a complete beginner, even
-a child, to understand. This covers the `good.py` and `bad.py` examples in
-`doc/data/messages/` and the code in `doc/user_guide/`.
-
-- Use names and values from everyday life: fruits, animals, colors, food (`apple`,
-  `cat`, `banana`). Avoid jargon used as filler (`BUFFER_SIZE`, `foo`, `bar`) when the
-  example does not need it.
-- Keep the example minimal: only what is needed to show the message.
-- When the message is about a technical construct, keep that construct exact, and make
-  everything around it friendly.
+In examples users read in the documentation (`good.py` and `bad.py` in
+`doc/data/messages/`, code in `doc/user_guide/`), use concepts an elementary school aged
+child will be familiar with.
 
 Good:
 
