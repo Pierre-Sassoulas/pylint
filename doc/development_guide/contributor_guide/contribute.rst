@@ -122,16 +122,6 @@ Tips for Getting Started with Pylint Development
   script in :file:`./script` to get a message id that is not used by
   any of the other checkers.
 
-Building the documentation
-----------------------------
-
-You can use the makefile in the doc directory to build the documentation::
-
-  $ make -C doc/ install-dependencies
-  $ make -C doc/ html
-
-We're reusing generated files for speed, use ``make clean`` or ``tox -e docs`` when you want to start from scratch.
-
 How to choose the target version ?
 ----------------------------------
 
