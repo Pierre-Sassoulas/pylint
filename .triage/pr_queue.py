@@ -135,13 +135,6 @@ V = {
         "New, 86 lines by shan3520 for issue 5480 (FP): <code>undefined-loop-variable</code> for names in a function signature. chrikrah approved 24 November: the new test fails without the change. Green, primer no effect.",
         "Merge.",
     ),
-    11866: (
-        'review',
-        'green',
-        'confirmed',
-        'New, 15 lines by aryankinha for issue 8913 (docs): removes a redundant token from the default <code>ignore-long-lines</code> regex (<code>\\S+</code> already takes the trailing <code>&gt;</code>). chrikrah approved 26 November after running the suite. Green; CodSpeed flask_j2 walltime +9% is noise. 30 November: the author added an angle-bracketed URL test to <code>line_too_long.py</code> (removing <code>&lt;?</code> fails it); green, primer no effect.',
-        'Merge.',
-    ),
     11663: (
         "author",
         "astroid",
@@ -223,15 +216,6 @@ V = {
         "Issue 7572 (enhancement, Good first issue): pyreverse <code>--theme</code> option for dark-mode diagrams. 2 December you pushed your follow-ups (6388fd163): Mermaid frontmatter at the current indent, default dot output byte-identical to before, and a revert of the author's shared <code>get_inferred_name</code> helper. Only the <code>pylint</code> job is red: R0801 similar lines, the duplicated Slice-name guard in async_checker/typecheck. #11817 (astroid 4.4.1) merged 2 December and closed 11609, so the guard is no longer needed. Milestone 4.3.0.",
         'Merge main in, drop the duplicated guard (astroid 4.4.1 gives every inferred result a name path), push; then approve.',
     ),
-    11621: (
-        "review",
-        "ready",
-        "confirmed",
-        "Python 3.14 FN: <code>break</code>/<code>continue</code> nested deeper inside "
-        "<code>finally</code> was not reported. The author fixed the three problems your tests "
-        "exposed (loop <code>else</code> handling) on 12 October; 43/43 green.",
-        "Review.",
-    ),
     11654: (
         "review",
         "ready",
@@ -306,11 +290,11 @@ V = {
         "Wait for Julfried; #11789 follows it.",
     ),
     11826: (
-        "review",
-        "green",
-        "confirmed",
-        'New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, "List of rules requiring file traversal"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes.',
-        "Review: docs only, answers a recurring question.",
+        'review',
+        'green',
+        'confirmed',
+        'New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, "List of rules requiring file traversal"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules.',
+        'Review the update (docs, can merge any time).',
     ),
     11833: (
         "review",
@@ -411,19 +395,33 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11920: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (5 December), docs only (14/-19) by fonsecajohn for issue 5922 (no other PR): the plugin how-to <code>load_configuration</code> example called the removed <code>get_checker()</code> (NameError) and set the unread <code>black_list</code>; now sets <code>good_names</code> and <code>ignore</code> on <code>linter.config</code>. Diff read 5 December: one .rst file, ASCII only. Runs held.',
+        'Approve the run, then merge (docs).',
+    ),
+    11919: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (5 December), 213 lines by Asimmirzac for issue 9662 (no other PR): <code>_node_guarded_by_same_test</code> now accepts a use inside an <code>and</code>-ed condition implying the <code>if</code> guard that defined the name, if no name of the guard is reassigned in between. Follows the approach discussed on the issue. Removes false positives. Diff read 5 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, check the primer, review (FP; 4.2.0 only through b1, else 4.3.0).',
+    ),
+    11918: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (5 December), 250 lines by Asimmirzac for issue 8658 (no other PR): <code>possibly-used-before-assignment</code> for a name defined only by a walrus in a non-leading operand of <code>or</code>/<code>and</code>, which short-circuit can skip. New messages on existing code: wants a primer look. Same author as astroid 3512. Diff read 5 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, check the primer, review (4.3.0).',
+    ),
     11917: (
         'approve',
         'held',
         'confirmed',
         'New (5 December), 118/-13 lines by subha5554t for the <code>invalid-name</code> half of issue 8986 (Help wanted, no other PR): <code>visit_functiondef</code> returned early for any method overriding a base method, which also skipped the argument-name checks. Now only the method name is exempt. New messages on existing code: wants a primer look. Diff read 5 December: no CI or config files, no risky calls, ASCII only. Runs held.',
         'Approve the run, check the primer, review (4.3.0).',
-    ),
-    11916: (
-        'approve',
-        'held',
-        'confirmed',
-        'New (5 December), 8 lines by LiShuochen for issue 7338 (Bug, Needs PR, no other PR): <code>_query_cpu()</code> read the default cgroup v1 <code>cpu.shares</code> (1024) as a one-CPU limit, so <code>--jobs=0</code> used one process on every cgroup v1 host. The default is now ignored; side effect: a container with 1024 shares and no quota uses all CPUs. Diff read 5 December: no CI or config files, no risky calls, ASCII only. Runs held.',
-        'Approve the run, then review (small bug fix, 4.2.0 final if green).',
     ),
     11915: (
         'review',
@@ -452,20 +450,6 @@ V = {
         'confirmed',
         'New (1 December), 56 lines by Arjun220905 for issue 3879 (FP): <code>no-member</code> on <code>Sub()._Base__x</code>, a name mangled by the base class. New <code>_has_mangled_attribute</code> walks the class and its ancestors, matching the class that declared the name; replaces the old owner-name check (which also returned True = emit early on NotFoundError). Watch: <code>cls.ancestors()</code> on every private-looking <code>no-member</code> candidate; uses <code>owner._proxied</code>. Diff read 2 December: no CI or config files, no risky calls, ASCII only. Runs approved 3 December: green.',
         'Review, merge before the 4.2.0 final if clean.',
-    ),
-    11905: (
-        'merge',
-        'green',
-        'confirmed',
-        "Trusted (grayjk), 24 lines for grayjk's issue 11904 (FN, filed 1 December): <code>unnecessary-lambda</code> ignored positional-only lambda parameters (<code>lambda x, /: print(x)</code>). Adds <code>posonlyargs</code>; also drops two dead <code>or []</code> guards in typecheck.py (astroid always gives a list). Same family as 11898. Diff read 2 December: no CI or config files, no risky calls, ASCII only. Runs approved 3 December: green (CodSpeed walltime is noise).",
-        'Merge (4.2.0 final ride-along).',
-    ),
-    11898: (
-        'merge',
-        'green',
-        'confirmed',
-        "Trusted (grayjk), 14 lines for grayjk's issue 11897 (FN, filed 30 November): <code>invalid-name</code> and <code>disallowed-name</code> never checked positional-only arguments; one line adds <code>node.args.posonlyargs</code> to the name check. Tests in both functional files. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Runs approved 3 December: green (CodSpeed walltime is noise).",
-        'Merge (4.2.0 final ride-along).',
     ),
     11896: (
         'approve',
@@ -537,13 +521,6 @@ V = {
         "New, 50 lines by shashank11yadav (issue author) for 11878 (FP): <code>unexpected-special-method-signature</code> miscounts when <code>self</code> is positional-only (<code>def __exit__(self, /, exc_type, value, tb)</code>). Runs held.",
         "Approve the run, then review.",
     ),
-    11886: (
-        'review',
-        'green',
-        'confirmed',
-        "New, 25 lines by BlackYuriJDU for issue 11884 (FP, filed 28 November): <code>protected-access</code> on <code>mod.Parent._foo(self)</code> when the base is written <code>mod.Parent</code>. Small change in the class checker. This author opened duplicates (11873, 11874); this one has no other PR. 30 November grayjk asked for a <code>mod.Parent</code> test; 1 December the author added one (<code>argparse.ArgumentParser._get_formatter(self)</code> in a subclass, fails before the fix). Runs approved 3 December; 4 December the author pushed 4a789b2cd (test accepts argparse's <code>_get_formatter</code> signature on every Python), diff re-read: clean. Runs approved 4 December: green; primer removes 6 protected-access (ansible, astropy, music21, pandas).",
-        'Review, merge before the 4.2.0 final if clean (FP).',
-    ),
     11888: (
         'approve',
         'held',
@@ -599,13 +576,6 @@ V = {
         "confirmed",
         "New (14 November), 160 lines by Dio77799 for issue 8501 (false positive): <code>import pkg.sub</code> reported unused when the submodule is only reached through another binding of the package (<code>import pkg as alias; alias.sub</code>, <code>from pkg import mid</code>). Before reporting a dotted import, walks every <code>Name</code> in the scope (the module for top-level imports), follows its attribute chain and checks whether a binding of that name is an import of a parent package. Diff read 14 November: only variables.py and tests, no risky calls, ASCII only. Watch: <code>scope.nodes_of_class(nodes.Name)</code> per unused dotted import is a full-module walk with a <code>lookup</code> per matching name, so cost grows with module size times unused dotted imports; check the benchmark/primer timing. 15 November CI at ab8b9a957: green. Primer removes astropy <code>Unused import pyarrow.csv</code> (the fix, true) and an astropy <code>no-member</code> on <code>ndarray.mask</code> that the change cannot touch (noise); pandas L505 noise. 28 November: the author pinged (fixes a CPython <code>concurrent/futures/process.py</code> case).",
         "Review: check the cost of the module walk per dotted import (benchmark job), otherwise small and correct on the primer.",
-    ),
-    11816: (
-        "review",
-        "green",
-        "confirmed",
-        "New (14 November), 115 lines by ychampion for issue 9379 (false negative): a name assigned only in an <code>except</code> whose sibling <code>else</code> does <code>continue</code> is exempt from <code>used-before-assignment</code> inside the loop, but the first in-loop use consumed the name so later uses after the loop were never checked. Now <code>NamesConsumer</code> records the exempting scope and, for a use outside it, restores the name to <code>to_consume</code> for a recheck. Turns the existing <code># https://github.com/pylint-dev/pylint/issues/9379</code> placeholder into an expected message, plus for/while/nested cases. Diff read 14 November: only variables.py and tests, no risky calls, ASCII only. Watch: the restore re-copies <code>node.locals[name]</code>, which could double-report or leak state in other consumers; primer will tell. 15 November CI at 0766cc7e2: green, primer no effect at all.",
-        "Review: primer clean, so the restore-for-recheck does not double-report on real code; read the consumer change.",
     ),
     11814: (
         'author',
@@ -753,13 +723,6 @@ V = {
         "duplicate",
         'Trusted (Redoubts, first merged PR 2021). 126 lines for their issue 11767 (FP): <code>invalid-name</code> on <code>record.FieldName = ...</code> in <code>consumer.py</code> when <code>model.py</code> is in the same <code>-j1</code> run, inline <code>disable</code> ignored. Green, codecov 100%, primer removes real cross-module names (django <code>SQL_KEYWORD</code>, astropy <code>standardID</code>, music21 <code>ps</code>). Same fix as #11691 (b84330808, issue 9666, opened earlier, run still held): both keep only <code>instance_attrs</code> nodes whose <code>root()</code> is the class\'s module; #11691 also covers <code>non-ascii-name</code>. Issue 11767 = 9666. chrikrah approved on 5 November after checking the new tests fail on the base checker. 10 November: Redoubts pushed <code>210f99ec9</code> ("chrikrah rc"), only a changelog sentence saying names assigned outside the defining module are no longer checked; runs held. Runs approved 12 November. 12 November CI at 210f99ec9: green; primer adds two astropy <code>too-many-ancestors</code> count changes (23 to 22, 28 to 27) that this naming change cannot cause (astropy file-order noise) plus the expected removed cross-module names.',
         "Pick one: merge this (trusted, green) and ask it to add non-ascii-name, crediting #11691; or approve #11691's run and close this. Close 11767 as a duplicate of 9666 either way. The new commit's runs are held (changelog-only change, read).",
-    ),
-    11766: (
-        "review",
-        "green",
-        "confirmed",
-        "New, 36 lines by YashG1836 for issue 11765 (FN): <code>glob.glob0</code> / <code>glob.glob1</code> sat in <code>DEPRECATED_CLASSES</code> with a module prefix, and <code>typing._UnionGenericAlias</code> had a stray leading dot, so none could ever match. Moves the glob pair to <code>DEPRECATED_METHODS</code> 3.13 and drops the dot. Confirmed in the source. Not run locally. chrikrah approved on 5 November: both new tests fail on the base table, and it merges cleanly with #11764 in either order. 8 November: 46 green, primer only astropy noise.",
-        "Review: #11764 (same deprecation table) is merged, so only this one is left.",
     ),
     11736: (
         "decide",
@@ -1365,13 +1328,6 @@ V = {
         "confirmed",
         "One red check. Reviewed once by a maintainer, no follow-up from the author since August.",
         "Ping.",
-    ),
-    11171: (
-        'author',
-        'blocked',
-        'confirmed',
-        "Typing.NamedTuple members on <code>self</code> (issue 4070, pylint 7891 family). You took it over 20 November; the fix relies on astroid #3476, now in astroid 4.4.0, but the PR's CI still installs 4.3.x until #11817 merges. #11817 sweep (30 November) confirmed 4070 is fixed with 4.4.0 and left it to this PR.",
-        'Right after #11817: merge main in, re-run CI, merge (4.2.0 if before the cut).',
     ),
     11241: (
         "approve",
@@ -2088,16 +2044,6 @@ RELEASE = {
     "gate_open": True,
     "gate": [
         (
-            "https://github.com/pylint-dev/pylint/pull/11171",
-            "#11171",
-            "yours",
-            "Fix typing.NamedTuple generated member inference (taken over)",
-            "Merge main in (merges cleanly), re-run CI, merge.",
-            "the last gate item: #11903 (regression) and #11675 (crash) merged 3 December. The "
-            "astroid fix it needs (#3476) is on main with 4.4.1; red only because the branch "
-            "predates the bump. Closes 4070. Drop it from the gate if CI shows more than the old base.",
-        ),
-        (
             "https://github.com/Pierre-Sassoulas/pylint/tree/backport-11903-to-maintenance/4.1.x",
             "backport #11903",
             "4.1.x",
@@ -2105,19 +2051,29 @@ RELEASE = {
             "Branch backport-11903-to-maintenance/4.1.x is on your fork (clean cherry-pick -x, "
             "expand_modules tests pass): open the PR against maintenance/4.1.x.",
             "every pull_request_target workflow (Backport, skip-news labeler) in pylint and astroid "
-            "has hit startup_failure since 3 December 21:20 with unchanged files: an org or "
-            "GitHub-side setting. The bot never made the backport.",
+            "has hit startup_failure since 3 December 21:20 (still on 5 December 22:15) with "
+            "unchanged files: an org or GitHub-side setting. The bot never made the backport.",
+        ),
+        (
+            "https://github.com/pylint-dev/pylint/milestone/137",
+            "pylint 4.2.0b1",
+            "beta",
+            "Release pylint 4.2.0b1",
+            "The gate is done: #11171 merged 5 December. Three behaviour changes merged after b0 "
+            "(#11621 break/continue-in-finally nested, #11766 deprecation entries, #11816 "
+            "used-before-assignment after else: continue), so cut b1 now; #11689 goes in first "
+            "only if another maintainer approves it today.",
+            "new messages after b0 deserve a beta before the final.",
         ),
         (
             "https://github.com/pylint-dev/pylint/milestone/137",
             "pylint 4.2.0",
             "release",
             "Release pylint 4.2.0 (final)",
-            "4.2.0b0 is tagged (2 December). After #11171: optional 4.2.0b1 if a behaviour "
-            "change went in (11689, 11816, 11766, 11621, 11859), else the final straight away "
-            "(tbump, release PR, tag, GitHub release, merge-back). Move what is not merged to "
-            "4.2.1 (fixes) or 4.3.0 (features).",
-            "after b0 the final takes fixes only; behaviour changes need a beta first.",
+            "A few days after b1 if no regression is reported: fixes only in between (tbump, "
+            "release PR, tag, GitHub release, merge-back). Move what is not merged to 4.2.1 "
+            "(fixes) or 4.3.0 (features).",
+            "after b1 the final takes fixes only.",
         ),
     ],
     "astroid_notes": {},
@@ -2126,7 +2082,7 @@ RELEASE = {
     "own": {
         11689: (
             "Default py-version to the project's requires-python",
-            "Merge only if another maintainer approves before a 4.2.0b1 (it changes a default), else move to 4.3.0. "
+            "Merge only if another maintainer approves before b1 (it changes a default), else move to 4.3.0. 5 December you pushed 5fa5f9676 (default described only in the option docs). "
             "Rebased 2 December; the primer now lints each package with its own requires-python.",
             "yours, review requested since 18 October; only codecov/patch red. Must not hold the release.",
         ),

@@ -2331,7 +2331,7 @@
    "milestone": "",
    "size": 201,
    "created": "2026-12-04",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -2339,7 +2339,10 @@
      "ref": "pylint-dev/astroid#3513",
      "title": "Builtin container inference drops alternative return values from direct calls",
      "state": "open",
-     "labels": [],
+     "labels": [
+      "Bug 🪳",
+      "inference"
+     ],
      "reactions": 0,
      "pr": false
     },

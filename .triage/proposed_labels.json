@@ -1,4 +1,27 @@
 {
  "astroid": {},
- "pylint": {}
+ "pylint": {
+  "11918": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋",
+    "C: used-before-assignment",
+    "Control flow"
+   ]
+  },
+  "11919": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟",
+    "C: used-before-assignment",
+    "Control flow"
+   ]
+  },
+  "11920": {
+   "kind": "pr",
+   "labels": [
+    "Documentation :green_book:"
+   ]
+  }
+ }
 }
