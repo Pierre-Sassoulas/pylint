@@ -22,6 +22,7 @@ import astroid.modutils
 from astroid import bases, extract_node, nodes, objects, util
 
 from pylint.checkers import BaseChecker, utils
+from pylint.checkers._condition_implication import node_guarded_by_implied_condition
 from pylint.checkers.utils import (
     in_type_checking_block,
     is_module_ignored,
@@ -982,6 +983,8 @@ scope_type : {self.scope_type}
 
             outer_if = all_if[-1]
             if NamesConsumer._node_guarded_by_same_test(node, outer_if, other_node):
+                continue
+            if node_guarded_by_implied_condition(node, outer_if, other_node):
                 continue
 
             # Name defined in the if/else control flow

@@ -1,0 +1,9 @@
+possibly-used-before-assignment:14:14:14:19:range_not_implied:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:48:14:48:19:elif_not_implied:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:80:14:80:19:reassigned:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:88:14:88:19:reassigned_in_body:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:95:14:95:19:walrus_reassign:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:118:14:118:19:calls:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:151:14:151:19:two_names_compared:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:165:14:165:19:float_gap:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:180:14:180:19:attribute_reassigned:Possibly using variable 'value' before assignment:CONTROL_FLOW
