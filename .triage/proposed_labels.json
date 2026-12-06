@@ -1,19 +1,4 @@
 {
- "astroid": {
-  "3516": {
-   "kind": "pr",
-   "labels": [
-    "Bug 🪳",
-    "Brain 🧠"
-   ]
-  }
- },
- "pylint": {
-  "11920": {
-   "kind": "pr",
-   "labels": [
-    "Skip news :mute:"
-   ]
-  }
- }
+ "astroid": {},
+ "pylint": {}
 }

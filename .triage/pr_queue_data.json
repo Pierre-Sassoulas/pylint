@@ -5967,7 +5967,8 @@
    "created": "2026-12-05",
    "updated": "2026-12-05",
    "labels": [
-    "Documentation :green_book:"
+    "Documentation :green_book:",
+    "Skip news :mute:"
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",

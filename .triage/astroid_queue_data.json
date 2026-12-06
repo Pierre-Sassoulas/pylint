@@ -2394,7 +2394,10 @@
    "a": "pranjalbhatia710",
    "t": "Add ``__getitem__`` to the numpy ``generic`` brain",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 32,
