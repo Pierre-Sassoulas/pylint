@@ -5868,7 +5868,9 @@
    "files": 9,
    "created": "2026-12-06",
    "updated": "2026-12-06",
-   "labels": [],
+   "labels": [
+    "Enhancement ✨"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
