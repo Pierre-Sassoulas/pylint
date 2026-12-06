@@ -33,6 +33,12 @@ Check it locally on the tests you touched:
 Each new or changed line in the diff should be absent from the ``Missing`` column, and no
 branch involving it should be listed as partial.
 
+If Codecov reports a line that is not a statement, like the ``)`` that closes a call, the
+report is shifted, not wrong about your tests. CI runs the tests on the merge of your
+branch into ``main``, but Codecov reads the line numbers of your branch. When ``main``
+changed the same file above your change, every line below moves. Rebase your branch on
+``main`` and push it again, and the report matches your change.
+
 .. _writing_unittests:
 
 Unittest tests

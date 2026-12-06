@@ -421,3 +421,17 @@ When you replace a ``hasattr`` check with ``isinstance``:
   base — or the proxied node may legitimately lack the attribute (a ``BoundMethod`` can
   wrap a ``Lambda``, which has no ``.decorators``) — keep ``hasattr``. That is honest
   duck-typing, not a grammar check, and ``isinstance`` cannot express it safely.
+
+``safe_infer`` can return ``Uninferable``
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+``pylint.checkers.utils.safe_infer`` returns ``None`` when inference fails or gives
+several different results. When the only result is ``Uninferable``, it returns
+``Uninferable`` itself, which is not ``None``. Check for both before you use the value:
+
+.. code-block:: python
+
+    def visit_call(self, node: nodes.Call) -> None:
+        inferred = utils.safe_infer(node.func)
+        if inferred is None or isinstance(inferred, util.UninferableBase):
+            return
