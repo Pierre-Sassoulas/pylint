@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-06",
+ "snapshot": "2026-12-07",
  "prs": [
   {
    "n": 2965,
@@ -1629,7 +1629,7 @@
    "milestone": "",
    "size": 90,
    "created": "2026-10-27",
-   "updated": "2026-11-24",
+   "updated": "2026-12-06",
    "ci": "green",
    "cifail": 0,
    "links": [
@@ -1660,7 +1660,7 @@
    "milestone": "",
    "size": 154,
    "created": "2026-10-27",
-   "updated": "2026-10-28",
+   "updated": "2026-12-06",
    "ci": "green",
    "cifail": 0,
    "links": []
@@ -1677,9 +1677,9 @@
    "milestone": "",
    "size": 23,
    "created": "2026-10-28",
-   "updated": "2026-10-28",
-   "ci": "failing",
-   "cifail": 7,
+   "updated": "2026-12-06",
+   "ci": "green",
+   "cifail": 0,
    "links": []
   },
   {
@@ -2388,6 +2388,40 @@
      "pr": false
     }
    ]
+  },
+  {
+   "n": 3517,
+   "a": "Pierre-Sassoulas",
+   "t": "Infer ``NamedExpr`` to its assigned value",
+   "draft": false,
+   "labels": [
+    "Enhancement ✨"
+   ],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "4.5.0",
+   "size": 45,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "ci": "failing",
+   "cifail": 8,
+   "links": []
+  },
+  {
+   "n": 3518,
+   "a": "Pierre-Sassoulas",
+   "t": "Infer list comprehensions as ``list`` instances",
+   "draft": false,
+   "labels": [
+    "Enhancement ✨"
+   ],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "4.5.0",
+   "size": 67,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "ci": "failing",
+   "cifail": 7,
+   "links": []
   }
  ]
 }

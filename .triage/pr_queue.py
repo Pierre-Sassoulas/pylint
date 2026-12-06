@@ -264,11 +264,11 @@ V = {
         "Wait for Julfried; #11789 follows it.",
     ),
     11826: (
-        'review',
-        'running',
+        'merge',
+        'green',
         'confirmed',
-        'New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, "List of rules requiring file traversal"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December.',
-        'Merge when green (docs).',
+        'New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, "List of rules requiring file traversal"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green.',
+        'Merge (docs, 4.2.0 final).',
     ),
     11833: (
         "review",
@@ -364,10 +364,10 @@ V = {
     # ---- approve the workflow run ----------------------------------------
     11923: (
         'review',
-        'running',
+        'green',
         'feature',
-        'New (6 December), 94 lines by hereiszepedro (author of astroid 3515) for issue 8263 (Enhancement, Needs PR, no other PR): new <code>asyncio-dangling-task</code> (W1521) in the stdlib checker when the result of <code>asyncio.create_task</code>/<code>ensure_future</code> is not stored (the event loop keeps only weak references, so the task can be garbage-collected mid-run). Includes message docs. Diff read 6 December: no CI or config files, no risky calls, ASCII only. Runs approved 6 December. New check: 4.3.0.',
-        'When green: check the primer, review (4.3.0).',
+        'New (6 December), 94 lines by hereiszepedro (author of astroid 3515) for issue 8263 (Enhancement, Needs PR, no other PR): new <code>asyncio-dangling-task</code> (W1521) in the stdlib checker when the result of <code>asyncio.create_task</code>/<code>ensure_future</code> is not stored (the event loop keeps only weak references, so the task can be garbage-collected mid-run). Includes message docs. Diff read 6 December: no CI or config files, no risky calls, ASCII only. Runs approved 6 December: green (CodSpeed is noise); primer: no effect, so no false positive on the 40+ projects, but also no true positive. New check: 4.3.0.',
+        'Review (new check, 4.3.0).',
     ),
     11918: (
         'author',
@@ -1991,22 +1991,12 @@ RELEASE = {
     "gate": [
         (
             "https://github.com/pylint-dev/pylint/milestone/137",
-            "pylint 4.2.0b1",
-            "beta",
-            "Release pylint 4.2.0b1",
-            "The gate is done: #11171 merged 5 December; 6 December 11914, 11901, 11852, 11867, 11919, 11576 (FP fixes), 11624 (pragma state) and 11920 (docs) merged too. Three behaviour changes merged after b0 "
-            "(#11621 break/continue-in-finally nested, #11766 deprecation entries, #11816 "
-            "used-before-assignment after else: continue), so cut b1 now; #11689 goes in first "
-            "only if DanielNoord (asked 6 December) approves it.",
-            "new messages after b0 deserve a beta before the final.",
-        ),
-        (
-            "https://github.com/pylint-dev/pylint/milestone/137",
             "pylint 4.2.0",
             "release",
             "Release pylint 4.2.0 (final)",
-            "A few days after b1 if no regression is reported: fixes only in between (tbump, "
-            "release PR, tag, GitHub release, merge-back). Move what is not merged to 4.2.1 "
+            "b1 tagged and released 6 December (22:11), with #11926 (regression test); #11689 moved to 4.3.0. "
+            "Cut the final around 9-10 December if no regression is reported against b0/b1: fixes and docs only "
+            "in between (tbump, release PR, tag, GitHub release, merge-back). Move what is not merged to 4.2.1 "
             "(fixes) or 4.3.0 (features).",
             "after b1 the final takes fixes only.",
         ),
@@ -2015,12 +2005,6 @@ RELEASE = {
     "astroid_commands": [],
     # Your own PRs in the milestone that are not the gate: n -> (title, action, why).
     "own": {
-        11689: (
-            "Default py-version to the project's requires-python",
-            "Merge only if another maintainer approves before b1 (it changes a default), else move to 4.3.0. 6 December you asked DanielNoord for a review. 5 December you pushed 5fa5f9676; primer +264 messages (unspecified-encoding etc. now on for projects whose requires-python allows it: astropy 141, ansible 64, sentry 39): a visible default change, worth a beta. "
-            "Rebased 2 December; the primer now lints each package with its own requires-python.",
-            "yours, review requested since 18 October; only codecov/patch red. Must not hold the release.",
-        ),
     },
 }
 RELEASE_RIDE_ALONG = 10
