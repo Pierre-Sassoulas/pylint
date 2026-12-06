@@ -319,13 +319,16 @@ class BasicChecker(_BasicChecker):
         structs = (nodes.Dict, nodes.Tuple, nodes.Set, nodes.List)
 
         # These nodes are excepted, since they are not constant
-        # values, requiring a computation to happen.
+        # values, requiring a computation to happen. An assignment
+        # expression is excepted too: the test cannot be removed without
+        # removing the assignment.
         except_nodes = (
             nodes.Call,
             nodes.BinOp,
             nodes.BoolOp,
             nodes.UnaryOp,
             nodes.Subscript,
+            nodes.NamedExpr,
         )
         inferred = None
         emit = isinstance(test, (nodes.Const, *structs, *const_nodes))

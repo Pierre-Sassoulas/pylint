@@ -1985,12 +1985,15 @@ class RefactoringChecker(checkers.BaseTokenChecker):
 
         2) False values in OR expressions are only relevant if all values are
            false, and the reverse for AND
+
+        Values that use a name or assign one with ``:=`` are kept, since
+        removing an assignment expression would remove the assignment.
         """
         simplified_values: list[nodes.NodeNG] = []
 
         for subnode in values:
             inferred_bool = None
-            if not next(subnode.nodes_of_class(nodes.Name), False):
+            if not next(subnode.nodes_of_class((nodes.Name, nodes.NamedExpr)), False):
                 inferred = utils.safe_infer(subnode)
                 if inferred:
                     inferred_bool = inferred.bool_value()

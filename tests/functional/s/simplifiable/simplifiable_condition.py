@@ -39,3 +39,9 @@ bool(func(CONSTANT or True))
 BOARD = {}
 if "wking" and "bking" in BOARD.values():  # [simplifiable-condition]
     pass
+
+# An assignment expression cannot be removed without removing the assignment
+if (apple := "red") and BOARD:
+    print(apple)
+if (banana := 0) or BOARD:
+    print(banana)

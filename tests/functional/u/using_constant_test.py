@@ -246,3 +246,14 @@ def exit_code_is_not_constant(value):
         if exc.code:
             return exc.code
     return None
+
+
+# An assignment expression cannot be removed without removing the assignment
+def pick_cherry():
+    return "red"
+
+
+if (cherry := pick_cherry):
+    print(cherry())
+if (grape := "green"):
+    print(grape)
