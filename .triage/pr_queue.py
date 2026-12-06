@@ -128,13 +128,6 @@ V = {
         "New, 117 lines by mvanhorn for issue 7934 (FP, 1 reaction): <code>missing-function-docstring</code> on methods overriding a subscripted generic base (<code>Base[T]</code>) when astroid cannot infer the subscript. Uses the shared ancestor helper. Green; primer removes 63 (sentry 50, poetry-core 8, home-assistant 4, psycopg 1).",
         "Review: high primer impact.",
     ),
-    11867: (
-        "review",
-        "green",
-        "confirmed",
-        "New, 86 lines by shan3520 for issue 5480 (FP): <code>undefined-loop-variable</code> for names in a function signature. chrikrah approved 24 November: the new test fails without the change. Green, primer no effect.",
-        "Merge.",
-    ),
     11663: (
         "author",
         "astroid",
@@ -380,13 +373,6 @@ V = {
         "New (18 November), docs only by VanshajPoonia: new section in the plugins how-to on giving a reporter plugin options (register an option-only checker, read <code>self.linter.config</code>), linked from the output docs. Diff read 18 November: no CI or config files, no risky calls, ASCII only. Runs held (3 checks).  19 November: runs approved at 957ad9963 (6), CI running. 19 November: all green except Changelog Entry Check: the approved run carries the opened-event payload, before Skip news was added. Docs only.",
         "Review the docs; re-run or ignore the changelog check (Skip news is set).",
     ),
-    11852: (
-        'review',
-        'green',
-        'confirmed',
-        "New (19 November), 74 lines by SnakeO (first PR) for issue 3502 (Bug, Needs PR, open since 2020; no other PR): <code>attribute-defined-outside-init</code> is skipped for a class when a base, or an ancestor's base, cannot be inferred (<code>_has_uninferable_base</code>, uses <code>infer_all</code>). Avoids <code>has_known_bases</code> on purpose, since every <code>Enum</code> subclass fails it; tested with an <code>Enum</code> case that still warns. Diff read 19 November: no CI or config files, no risky calls, ASCII only. The helper is called inside the per-attribute loop (could be hoisted). 20 November: runs released, all green; primer removes <code>attribute-defined-outside-init</code> on astropy; CodSpeed +76% is walltime noise. 3 December: the author pinged for a review; still green and merges cleanly.",
-        'Review; hoisting the helper out of the per-attribute loop is optional. 4.2.0 if merged before final (FP fix).',
-    ),
     11851: (
         "approve",
         "held",
@@ -397,31 +383,31 @@ V = {
     # ---- approve the workflow run ----------------------------------------
     11920: (
         'review',
-        'running',
+        'green',
         'confirmed',
-        'New (5 December), docs only (14/-19) by fonsecajohn for issue 5922 (no other PR): the plugin how-to <code>load_configuration</code> example called the removed <code>get_checker()</code> (NameError) and set the unread <code>black_list</code>; now sets <code>good_names</code> and <code>ignore</code> on <code>linter.config</code>. Diff read 5 December: one .rst file, ASCII only. Runs approved 5 December.',
-        'Merge when green (docs).',
+        'New (5 December), docs only (14/-19) by fonsecajohn for issue 5922 (no other PR): the plugin how-to <code>load_configuration</code> example called the removed <code>get_checker()</code> (NameError) and set the unread <code>black_list</code>; now sets <code>good_names</code> and <code>ignore</code> on <code>linter.config</code>. Diff read 5 December: one .rst file, ASCII only. Runs approved 5 December: everything green except the changelog check (docs only, no fragment).',
+        'Add Skip news, then merge (docs).',
     ),
     11919: (
         'review',
-        'running',
+        'green',
         'confirmed',
-        'New (5 December), 213 lines by Asimmirzac for issue 9662 (no other PR): <code>_node_guarded_by_same_test</code> now accepts a use inside an <code>and</code>-ed condition implying the <code>if</code> guard that defined the name, if no name of the guard is reassigned in between. Follows the approach discussed on the issue. Removes false positives. Diff read 5 December: no CI or config files, no risky calls, ASCII only. Runs approved 5 December.',
-        'Check the primer when green, then review (FP; b1 if quick, else 4.3.0).',
+        'New (5 December), 213 lines by Asimmirzac for issue 9662 (no other PR): <code>_node_guarded_by_same_test</code> now accepts a use inside an <code>and</code>-ed condition implying the <code>if</code> guard that defined the name, if no name of the guard is reassigned in between. Follows the approach discussed on the issue. Removes false positives. Diff read 5 December: no CI or config files, no risky calls, ASCII only. Runs approved 5 December: green (CodSpeed noise). Primer removes 11 <code>possibly-used-before-assignment</code> (astropy 3, home-assistant 3, django 2, ansible, pandas, psycopg), adds none.',
+        'Review; FP fix with a clean primer: b1 if reviewed before the cut, else 4.3.0.',
     ),
     11918: (
         'review',
-        'running',
+        'green',
         'confirmed',
-        'New (5 December), 250 lines by Asimmirzac for issue 8658 (no other PR): <code>possibly-used-before-assignment</code> for a name defined only by a walrus in a non-leading operand of <code>or</code>/<code>and</code>, which short-circuit can skip. New messages on existing code: wants a primer look. Same author as astroid 3512. Diff read 5 December: no CI or config files, no risky calls, ASCII only. Runs approved 5 December.',
-        'Check the primer when green, then review (4.3.0).',
+        'New (5 December), 250 lines by Asimmirzac for issue 8658 (no other PR): <code>possibly-used-before-assignment</code> for a name defined only by a walrus in a non-leading operand of <code>or</code>/<code>and</code>, which short-circuit can skip. New messages on existing code: wants a primer look. Same author as astroid 3512. Diff read 5 December: no CI or config files, no risky calls, ASCII only. Runs approved 5 December: green (CodSpeed noise). Primer +3 <code>possibly-used-before-assignment</code> on home-assistant (<code>group</code>, <code>new_uid_base</code>, <code>new_unique_id</code>): check they are real.',
+        'Check the 3 home-assistant hits, review (4.3.0).',
     ),
     11917: (
-        'review',
-        'running',
+        'author',
+        'red',
         'confirmed',
-        'New (5 December), 118/-13 lines by subha5554t for the <code>invalid-name</code> half of issue 8986 (Help wanted, no other PR): <code>visit_functiondef</code> returned early for any method overriding a base method, which also skipped the argument-name checks. Now only the method name is exempt. New messages on existing code: wants a primer look. Diff read 5 December: no CI or config files, no risky calls, ASCII only. Runs approved 5 December.',
-        'Check the primer when green, then review (4.3.0).',
+        "New (5 December), 118/-13 lines by subha5554t for the <code>invalid-name</code> half of issue 8986 (Help wanted, no other PR): <code>visit_functiondef</code> returned early for any method overriding a base method, which also skipped the argument-name checks. Now only the method name is exempt. New messages on existing code: wants a primer look. Diff read 5 December: no CI or config files, no risky calls, ASCII only. Runs approved 5 December: the <code>pylint</code> self-lint job is red. Primer: +25 <code>invalid-name</code> on overriding methods' arguments (astropy 11, music21 12, home-assistant 2; e.g. <code>ID</code>, <code>DBMS</code>), names often forced by the base signature.",
+        'Wait for the author (self-lint). Then decide whether arguments forced by the overridden signature should be exempt (4.3.0).',
     ),
     11915: (
         'review',
@@ -430,26 +416,12 @@ V = {
         'New (4 December), 130 lines by amritkang165 for issue 3506 (labelled Enhancement, Needs PR): <code>used-before-assignment</code> now reports comprehension conditions or iterables that read a target bound by a later <code>for</code> clause (<code>[x for x in data if y for y in data]</code>). New messages on existing code: wants a primer look. Diff read 4 December: no CI or config files, no risky calls, ASCII only. Runs approved 4 December: green, primer no effect (no new messages on the primer projects).',
         'Review (4.3.0: new messages).',
     ),
-    11914: (
-        'review',
-        'green',
-        'confirmed',
-        'New (4 December), 95 lines by aozmekik for issue 5285 (FP, Needs PR, no other PR): <code>signature-mutators</code> only silenced the typecheck call checks; <code>_check_signature</code> now also skips <code>arguments-differ</code>/<code>arguments-renamed</code>/<code>signature-differs</code> when either method has a signature-mutating decorator. Functional test with an rc file. Diff read 4 December: no CI or config files, no risky calls, ASCII only. Runs approved 4 December: green, primer no effect.',
-        'Review (FP, 4.2.0 final if quick).',
-    ),
     11912: (
         'author',
         'question',
         'crash',
         'New (4 December), 36 lines by ppcvote, follow-up of #11672 (issue 9277): the standalone <code>symilar</code> command prints with plain <code>print()</code>, so it still crashes with UnicodeEncodeError when stdout cannot encode a duplicated line (cp950 Windows). Now writes with backslash/replace like the reporter. Diff read 4 December: no CI or config files, no risky calls, ASCII only. Runs approved 4 December. 5 December Vamsi031977 (reviewer) asked: when stdout has no <code>encoding</code>, the re-encode is skipped and <code>print</code> can still raise; fall back to UTF-8 and test an encoding-less stdout. Valid point.',
         "Wait for the author's answer to the encoding-less stdout case.",
-    ),
-    11901: (
-        'review',
-        'green',
-        'confirmed',
-        'New (1 December), 56 lines by Arjun220905 for issue 3879 (FP): <code>no-member</code> on <code>Sub()._Base__x</code>, a name mangled by the base class. New <code>_has_mangled_attribute</code> walks the class and its ancestors, matching the class that declared the name; replaces the old owner-name check (which also returned True = emit early on NotFoundError). Watch: <code>cls.ancestors()</code> on every private-looking <code>no-member</code> candidate; uses <code>owner._proxied</code>. Diff read 2 December: no CI or config files, no risky calls, ASCII only. Runs approved 3 December: green.',
-        'Review, merge before the 4.2.0 final if clean.',
     ),
     11896: (
         'approve',
@@ -2048,7 +2020,7 @@ RELEASE = {
             "pylint 4.2.0b1",
             "beta",
             "Release pylint 4.2.0b1",
-            "The gate is done: #11171 merged 5 December. Three behaviour changes merged after b0 "
+            "The gate is done: #11171 merged 5 December; 6 December 11914, 11901, 11852, 11867 (FP fixes) merged too. Three behaviour changes merged after b0 "
             "(#11621 break/continue-in-finally nested, #11766 deprecation entries, #11816 "
             "used-before-assignment after else: continue), so cut b1 now; #11689 goes in first "
             "only if another maintainer approves it today.",
@@ -2071,7 +2043,7 @@ RELEASE = {
     "own": {
         11689: (
             "Default py-version to the project's requires-python",
-            "Merge only if another maintainer approves before b1 (it changes a default), else move to 4.3.0. 5 December you pushed 5fa5f9676 (default described only in the option docs). "
+            "Merge only if another maintainer approves before b1 (it changes a default), else move to 4.3.0. 5 December you pushed 5fa5f9676; primer +264 messages (unspecified-encoding etc. now on for projects whose requires-python allows it: astropy 141, ansible 64, sentry 39): a visible default change, worth a beta. "
             "Rebased 2 December; the primer now lints each package with its own requires-python.",
             "yours, review requested since 18 October; only codecov/patch red. Must not hold the release.",
         ),

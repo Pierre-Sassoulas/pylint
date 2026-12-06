@@ -18319,1222 +18319,6 @@
   ],
   "commit": "cfb3b48e7"
  },
- "11852": {
-  "date": "2026-11-20",
-  "added": 0,
-  "removed": 195,
-  "changed": 0,
-  "projects": {
-   "astropy": {
-    "added": 0,
-    "removed": 62,
-    "changed": 0
-   },
-   "django": {
-    "added": 0,
-    "removed": 9,
-    "changed": 0
-   },
-   "home-assistant": {
-    "added": 0,
-    "removed": 54,
-    "changed": 0
-   },
-   "pandas": {
-    "added": 0,
-    "removed": 5,
-    "changed": 0
-   },
-   "pygame": {
-    "added": 0,
-    "removed": 3,
-    "changed": 0
-   },
-   "pytest": {
-    "added": 0,
-    "removed": 19,
-    "changed": 0
-   },
-   "sentry": {
-    "added": 0,
-    "removed": 43,
-    "changed": 0
-   }
-  },
-  "items": [
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_cls_args' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'cls_kwargs' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'cls' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'cls' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'cls' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'cls' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'cls' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'cls' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'cls' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'cls' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'cls' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'cls' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'cls' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "no-member",
-    "*Instance of 'ndarray' has no 'mask' member*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_col_weakrefs' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_col_weakrefs' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_col_weakrefs' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_col_weakrefs' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_converted' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_converted' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_converted' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_heapoffset' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_heapoffset' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_heapoffset' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_heapsize' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_heapsize' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_heapsize' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_heapsize' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_tbsize' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_tbsize' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_tbsize' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_nfields' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_nfields' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_nfields' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_gap' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_gap' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_gap' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_uint' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_uint' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_uint' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'parnames' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'parnames' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'x0' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'y0' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'z0' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'indices' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_groups' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_unit' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'swallow' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'swallow' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'overlay_coords' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'xy' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'ha' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'va' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_existing_bboxes' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'ticks_locs' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'representation_type' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'representation_type' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'wcs' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'wcs' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'sip' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'sip' defined outside __init__*"
-   ],
-   [
-    "django",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'MinX' defined outside __init__*"
-   ],
-   [
-    "django",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'MinX' defined outside __init__*"
-   ],
-   [
-    "django",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'MinY' defined outside __init__*"
-   ],
-   [
-    "django",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'MinY' defined outside __init__*"
-   ],
-   [
-    "django",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'MaxX' defined outside __init__*"
-   ],
-   [
-    "django",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'MaxX' defined outside __init__*"
-   ],
-   [
-    "django",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'MaxY' defined outside __init__*"
-   ],
-   [
-    "django",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'MaxY' defined outside __init__*"
-   ],
-   [
-    "django",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'tzinfo_factory' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'last_update_success' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'authentication' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_attr_options' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_port_name' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_client_loop' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_session_id' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_session_id_expires' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_session_id_expires' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'data' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'data' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'last_update_success' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_last_service_info' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'data' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'last_update_success' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_in_callback_mutex' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_callback_mutex' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_msgtime_mutex' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_out_message_mutex' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_in_message_mutex' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_reconnect_delay_mutex' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_mid_generate_mutex' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'data' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'entity_data' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'entity_data' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'entity_data' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_device' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'data' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'last_update_success' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_came_online_once' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'last_update_success' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_came_online_once' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'last_update_success' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_closing' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_last_valid_update' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_last_valid_update' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'update_interval' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'last_update_success' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'last_update_success' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'authentication' defined outside __init__*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'aclose' defined outside __init__*"
-   ],
-   [
-    "pandas",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_interleaved_dtype' defined outside __init__*"
-   ],
-   [
-    "pandas",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_interleaved_dtype' defined outside __init__*"
-   ],
-   [
-    "pandas",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_interleaved_dtype' defined outside __init__*"
-   ],
-   [
-    "pandas",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_interleaved_dtype' defined outside __init__*"
-   ],
-   [
-    "pandas",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_interleaved_dtype' defined outside __init__*"
-   ],
-   [
-    "pygame",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'antialiased' defined outside __init__*"
-   ],
-   [
-    "pygame",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'antialiased' defined outside __init__*"
-   ],
-   [
-    "pygame",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'underline' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'excinfo' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "pytest",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_fail_reason' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'args' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'args' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'kwargs' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'kwargs' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'request' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'headers' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'response' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'response' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_created' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'with_adoption_stages' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'instance' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'pk' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_for_write' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_result_cache' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'connection' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'values' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '__skip_caching' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '__skip_caching' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '__plaintext_token' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '__plaintext_token' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '__plaintext_refresh_token' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '__plaintext_refresh_token' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'pk' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_default_owner' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'pk' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'expires_at' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'pk' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'id' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_for_write' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'pk' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'instance' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'partial' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'parent_pipeline' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute '_flusher' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'mock_post' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'event_dict' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'organization_slug' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'project_id_or_slug' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'partial' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'instance' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'request' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'default_context' defined outside __init__*"
-   ],
-   [
-    "sentry",
-    "removed",
-    "attribute-defined-outside-init",
-    "*Attribute 'organization' defined outside __init__*"
-   ]
-  ],
-  "commit": "b2a8d21c8"
- },
  "11863": {
   "date": "2026-12-03",
   "added": 0,
@@ -19543,15 +18327,6 @@
   "projects": {},
   "items": [],
   "commit": "27d2cd20e"
- },
- "11867": {
-  "date": "2026-11-30",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "141e93e12"
  },
  "11870": {
   "date": "2026-11-24",
@@ -22038,39 +20813,6 @@
   ],
   "commit": "9caddc59f"
  },
- "11901": {
-  "date": "2026-12-03",
-  "added": 0,
-  "removed": 2,
-  "changed": 0,
-  "projects": {
-   "home-assistant": {
-    "added": 0,
-    "removed": 1,
-    "changed": 0
-   },
-   "pygame": {
-    "added": 0,
-    "removed": 1,
-    "changed": 0
-   }
-  },
-  "items": [
-   [
-    "home-assistant",
-    "removed",
-    "no-member",
-    "*Instance of 'EvoDataUpdateCoordinator' has no '_DataUpdateCoordinator__wrap_async_setup' member*"
-   ],
-   [
-    "pygame",
-    "removed",
-    "no-member",
-    "*Instance of 'WeakSprite' has no '_Sprite__g' member*"
-   ]
-  ],
-  "commit": "6bbffd138"
- },
  "11912": {
   "date": "2026-12-04",
   "added": 0,
@@ -22089,15 +20831,6 @@
   "items": [],
   "commit": "7c4c605b1"
  },
- "11914": {
-  "date": "2026-12-04",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "9a1f1ae20"
- },
  "11915": {
   "date": "2026-12-04",
   "added": 0,
@@ -22106,5 +20839,322 @@
   "projects": {},
   "items": [],
   "commit": "7f2d3dfae"
+ },
+ "11917": {
+  "date": "2026-12-05",
+  "added": 25,
+  "removed": 0,
+  "changed": 0,
+  "projects": {
+   "astropy": {
+    "added": 11,
+    "removed": 0,
+    "changed": 0
+   },
+   "home-assistant": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "music21": {
+    "added": 12,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "astropy",
+    "added",
+    "invalid-name",
+    "*Argument name \"DBMS\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "astropy",
+    "added",
+    "invalid-name",
+    "*Argument name \"ID\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "astropy",
+    "added",
+    "invalid-name",
+    "*Argument name \"ID\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "astropy",
+    "added",
+    "invalid-name",
+    "*Argument name \"ID\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "astropy",
+    "added",
+    "invalid-name",
+    "*Argument name \"ID\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "astropy",
+    "added",
+    "invalid-name",
+    "*Argument name \"ID\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "astropy",
+    "added",
+    "invalid-name",
+    "*Argument name \"N_k\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "astropy",
+    "added",
+    "invalid-name",
+    "*Argument name \"T_k\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "astropy",
+    "added",
+    "invalid-name",
+    "*Argument name \"T_k\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "astropy",
+    "added",
+    "invalid-name",
+    "*Argument name \"N_k\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "astropy",
+    "added",
+    "invalid-name",
+    "*Argument name \"Q\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "invalid-name",
+    "*Argument name \"parentDevice\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "invalid-name",
+    "*Argument name \"LOGGER\" doesn't conform to snake_case naming style*"
+   ],
+   [
+    "music21",
+    "added",
+    "invalid-name",
+    "*Argument name \"y\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
+   ],
+   [
+    "music21",
+    "added",
+    "invalid-name",
+    "*Argument name \"fx\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
+   ],
+   [
+    "music21",
+    "added",
+    "invalid-name",
+    "*Argument name \"p\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
+   ],
+   [
+    "music21",
+    "added",
+    "invalid-name",
+    "*Argument name \"p\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
+   ],
+   [
+    "music21",
+    "added",
+    "invalid-name",
+    "*Argument name \"p\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
+   ],
+   [
+    "music21",
+    "added",
+    "invalid-name",
+    "*Argument name \"p\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
+   ],
+   [
+    "music21",
+    "added",
+    "invalid-name",
+    "*Argument name \"e\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
+   ],
+   [
+    "music21",
+    "added",
+    "invalid-name",
+    "*Argument name \"x\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
+   ],
+   [
+    "music21",
+    "added",
+    "invalid-name",
+    "*Argument name \"y\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
+   ],
+   [
+    "music21",
+    "added",
+    "invalid-name",
+    "*Argument name \"n\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
+   ],
+   [
+    "music21",
+    "added",
+    "invalid-name",
+    "*Argument name \"n2\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
+   ],
+   [
+    "music21",
+    "added",
+    "invalid-name",
+    "*Argument name \"n3\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
+   ]
+  ],
+  "commit": "9d4f02302"
+ },
+ "11918": {
+  "date": "2026-12-05",
+  "added": 3,
+  "removed": 0,
+  "changed": 0,
+  "projects": {
+   "home-assistant": {
+    "added": 3,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "home-assistant",
+    "added",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'group' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'new_uid_base' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'new_unique_id' before assignment*"
+   ]
+  ],
+  "commit": "d80f7dc7d"
+ },
+ "11919": {
+  "date": "2026-12-05",
+  "added": 0,
+  "removed": 11,
+  "changed": 0,
+  "projects": {
+   "ansible": {
+    "added": 0,
+    "removed": 1,
+    "changed": 0
+   },
+   "astropy": {
+    "added": 0,
+    "removed": 3,
+    "changed": 0
+   },
+   "django": {
+    "added": 0,
+    "removed": 2,
+    "changed": 0
+   },
+   "home-assistant": {
+    "added": 0,
+    "removed": 3,
+    "changed": 0
+   },
+   "pandas": {
+    "added": 0,
+    "removed": 1,
+    "changed": 0
+   },
+   "psycopg": {
+    "added": 0,
+    "removed": 1,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "ansible",
+    "removed",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'role_name' before assignment*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'vla_shape' before assignment*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'bzero64' before assignment*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'data_refcount' before assignment*"
+   ],
+   [
+    "django",
+    "removed",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'collected_sql_before' before assignment*"
+   ],
+   [
+    "django",
+    "removed",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'collected_sql_before' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'attrs_snapshot' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'un' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'pw' before assignment*"
+   ],
+   [
+    "pandas",
+    "removed",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'values_multi' before assignment*"
+   ],
+   [
+    "psycopg",
+    "removed",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'wait_c' before assignment*"
+   ]
+  ],
+  "commit": "e7f29cd14"
  }
 }
