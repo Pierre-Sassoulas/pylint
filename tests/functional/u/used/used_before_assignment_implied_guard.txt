@@ -12,3 +12,4 @@ possibly-used-before-assignment:163:14:163:19:numbers_are_not_compared:Possibly 
 possibly-used-before-assignment:177:14:177:19:call_in_an_alternative:Possibly using variable 'value' before assignment:CONTROL_FLOW
 possibly-used-before-assignment:215:14:215:19:enclosing_guard_changed_before_definition:Possibly using variable 'value' before assignment:CONTROL_FLOW
 possibly-used-before-assignment:229:14:229:19:shadowed_builtin:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:258:14:258:19:subscript_reassigned:Possibly using variable 'value' before assignment:CONTROL_FLOW
