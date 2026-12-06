@@ -264,11 +264,11 @@ V = {
         "Wait for Julfried; #11789 follows it.",
     ),
     11826: (
-        'approve',
-        'held',
+        'review',
+        'running',
         'confirmed',
-        'New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, "List of rules requiring file traversal"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held.',
-        'Approve the run, then merge (docs).',
+        'New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, "List of rules requiring file traversal"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December.',
+        'Merge when green (docs).',
     ),
     11833: (
         "review",
@@ -363,11 +363,11 @@ V = {
     ),
     # ---- approve the workflow run ----------------------------------------
     11923: (
-        'approve',
-        'held',
+        'review',
+        'running',
         'feature',
-        'New (6 December), 94 lines by hereiszepedro (author of astroid 3515) for issue 8263 (Enhancement, Needs PR, no other PR): new <code>asyncio-dangling-task</code> (W1521) in the stdlib checker when the result of <code>asyncio.create_task</code>/<code>ensure_future</code> is not stored (the event loop keeps only weak references, so the task can be garbage-collected mid-run). Includes message docs. Diff read 6 December: no CI or config files, no risky calls, ASCII only. Runs held. New check: 4.3.0.',
-        'Approve the run, check the primer, review (4.3.0).',
+        'New (6 December), 94 lines by hereiszepedro (author of astroid 3515) for issue 8263 (Enhancement, Needs PR, no other PR): new <code>asyncio-dangling-task</code> (W1521) in the stdlib checker when the result of <code>asyncio.create_task</code>/<code>ensure_future</code> is not stored (the event loop keeps only weak references, so the task can be garbage-collected mid-run). Includes message docs. Diff read 6 December: no CI or config files, no risky calls, ASCII only. Runs approved 6 December. New check: 4.3.0.',
+        'When green: check the primer, review (4.3.0).',
     ),
     11918: (
         'author',
