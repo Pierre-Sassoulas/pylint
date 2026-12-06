@@ -227,3 +227,32 @@ def shadowed_builtin(obj, isinstance):  # pylint: disable=redefined-builtin
         value = 1
     if isinstance(obj, dict):
         print(value)  # [possibly-used-before-assignment]
+
+
+def isinstance_tuple(obj):
+    if isinstance(obj, (int, str)):
+        value = 1
+    if isinstance(obj, int):
+        print(value)
+
+
+def none_is_falsy(obj):
+    if not obj:
+        value = 1
+    if obj is None:
+        print(value)
+
+
+def by_cases(a, b, c):
+    if a:
+        value = 1
+    if (a and b) or (a and c):
+        print(value)
+
+
+def subscript_reassigned(data):
+    if data["ready"]:
+        value = 1
+    data["ready"] = False
+    if data["ready"]:
+        print(value)  # [possibly-used-before-assignment]
