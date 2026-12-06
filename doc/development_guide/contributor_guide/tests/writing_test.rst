@@ -33,6 +33,12 @@ Check it locally on the tests you touched:
 Each new or changed line in the diff should be absent from the ``Missing`` column, and no
 branch involving it should be listed as partial.
 
+If Codecov reports a line that is not a statement, like the ``)`` that closes a call, the
+report is shifted, not wrong about your tests. CI runs the tests on the merge of your
+branch into ``main``, but Codecov reads the line numbers of your branch. When ``main``
+changed the same file above your change, every line below moves. Rebase your branch on
+``main`` and push it again, and the report matches your change.
+
 .. _writing_unittests:
 
 Unittest tests
@@ -125,6 +131,14 @@ Some additional notes:
 - For some sub-directories, such as ``test/functional/u``, there are additional sub-directories (``test/functional/u/use``).
   Please check if your test file should be placed in any of these directories. It should be placed there
   if the sub-directory name matches the word before the first underscore of your test file name.
+
+- Name things in tests like the code around them: ``Parent`` and ``Child``, ``arg1``,
+  ``func``. Names from everyday life are for the documentation examples only (see
+  :ref:`writing_documentation_examples`). When a test uses inheritance, the child must
+  really be a kind of its parent.
+- Some test files use Windows line endings on purpose, and git does not normalize line
+  endings under ``tests/functional`` (see ``.gitattributes``). Keep the line endings of the
+  file you edit.
 
 The folder structure is enforced when running the test suite, so you might be directed to put the file
 in a different sub-directory.

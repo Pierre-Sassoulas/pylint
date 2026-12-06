@@ -242,6 +242,27 @@ Now we can debug our checker!
     This is because pylint loads plugins specified on command
     line before loading any configuration from other sources.
 
+.. _reproducing_a_crash:
+
+Reproducing a crash
+^^^^^^^^^^^^^^^^^^^
+
+Pylint does not run a checker whose messages are all disabled. With
+``--disable=all --enable=<another message>``, the checker that crashes never runs, and
+the file looks clean. Reproduce a crash with the default configuration instead, and
+ignore the configuration of the current directory::
+
+  $ pylint --rcfile=/dev/null crash.py
+
+A crash is reported as ``astroid-error`` (``F0002``). The exit code alone does not prove
+a crash, since every message category sets a bit in it.
+
+When a checker raises an exception, pylint stops walking the module: no other ``visit_``
+or ``leave_`` method runs for it, not even ``leave_module``. Pylint reports the crash and
+continues with the next file, using the same checker instance. Reset the state a checker
+keeps for one module in ``visit_module``, so that a crash cannot leak it into the next
+file.
+
 Defining a Message
 ------------------
 
@@ -281,6 +302,16 @@ The message is then formatted using the ``args`` parameter from ``add_message`` 
   and it can be used wherever the message id can be used.
 
 * The ``message-help`` is used when calling ``pylint --help-msg``.
+
+* The symbol names what is wrong, not what triggers the check. For example,
+  ``nonsensical-float-arg`` says what is wrong, ``non-finite-argument`` only says what
+  was passed. Choose a name that leaves room for the cases the check will cover later,
+  and agree on it in the issue before you write the tests and the documentation: a
+  rename touches all of them.
+
+* Only use ASCII characters in the displayed message and the help. Pylint prints them
+  with ``--list-msgs`` and ``--full-documentation``, and a character the Windows console
+  encoding cannot represent breaks these commands and their tests.
 
 Optionally message can contain optional extra options:
 
@@ -421,3 +452,17 @@ When you replace a ``hasattr`` check with ``isinstance``:
   base — or the proxied node may legitimately lack the attribute (a ``BoundMethod`` can
   wrap a ``Lambda``, which has no ``.decorators``) — keep ``hasattr``. That is honest
   duck-typing, not a grammar check, and ``isinstance`` cannot express it safely.
+
+``safe_infer`` can return ``Uninferable``
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+``pylint.checkers.utils.safe_infer`` returns ``None`` when inference fails or gives
+several different results. When the only result is ``Uninferable``, it returns
+``Uninferable`` itself, which is not ``None``. Check for both before you use the value:
+
+.. code-block:: python
+
+    def visit_call(self, node: nodes.Call) -> None:
+        inferred = utils.safe_infer(node.func)
+        if inferred is None or isinstance(inferred, util.UninferableBase):
+            return
