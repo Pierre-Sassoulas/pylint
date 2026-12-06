@@ -224,25 +224,6 @@ V = {
         "Issue 9641 (FP): <code>used-before-assignment</code> for a walrus bound in one decorator and used in a later stacked decorator. 7 November: a commit covering the decorator fallback branches and a merge of main. Now all green including <code>codecov/patch</code>; primer no effect. 10 November: agustin18 asked you directly for another look (tests in, main merged, 43 checks green).",
         "Re-review now: the author asked you by name and everything is green.",
     ),
-    11624: (
-        "review",
-        "ready",
-        "confirmed",
-        "New, 33 lines by kdelay for issue 3945 (bug): a <code># pylint: disable</code> pragma that is "
-        "not the first statement of its block re-enabled every earlier line of the block, overriding "
-        "<code>--disable</code> on the command line. 48/48 green.",
-        "Review; backport candidate.",
-    ),
-    11576: (
-        "review",
-        "approach",
-        "confirmed",
-        "Green, 153 lines for issue 10602, reworked 24 October (complexity split, full coverage). "
-        "Works around astroid's <code>ClassDef.ancestors()</code> skipping a subscripted generic base "
-        "(<code>GenericModel[int]</code>) inside pylint. The primer removes home-assistant "
-        "<code>too-few-public-methods</code> false positives.",
-        "Decide whether the fix belongs in astroid's <code>ancestors()</code> instead, then review.",
-    ),
     11545: (
         "review",
         "CI running",
@@ -381,26 +362,19 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
-    11920: (
-        'review',
-        'green',
-        'confirmed',
-        'New (5 December), docs only (14/-19) by fonsecajohn for issue 5922 (no other PR): the plugin how-to <code>load_configuration</code> example called the removed <code>get_checker()</code> (NameError) and set the unread <code>black_list</code>; now sets <code>good_names</code> and <code>ignore</code> on <code>linter.config</code>. Diff read 5 December: one .rst file, ASCII only. Runs approved 5 December: everything green except the changelog check (docs only, no fragment).',
-        'Add Skip news, then merge (docs).',
-    ),
-    11919: (
-        'review',
-        'green',
-        'confirmed',
-        'New (5 December), 213 lines by Asimmirzac for issue 9662 (no other PR): <code>_node_guarded_by_same_test</code> now accepts a use inside an <code>and</code>-ed condition implying the <code>if</code> guard that defined the name, if no name of the guard is reassigned in between. Follows the approach discussed on the issue. Removes false positives. Diff read 5 December: no CI or config files, no risky calls, ASCII only. Runs approved 5 December: green (CodSpeed noise). Primer removes 11 <code>possibly-used-before-assignment</code> (astropy 3, home-assistant 3, django 2, ansible, pandas, psycopg), adds none.',
-        'Review; FP fix with a clean primer: b1 if reviewed before the cut, else 4.3.0.',
+    11923: (
+        'approve',
+        'held',
+        'feature',
+        'New (6 December), 94 lines by hereiszepedro (author of astroid 3515) for issue 8263 (Enhancement, Needs PR, no other PR): new <code>asyncio-dangling-task</code> (W1521) in the stdlib checker when the result of <code>asyncio.create_task</code>/<code>ensure_future</code> is not stored (the event loop keeps only weak references, so the task can be garbage-collected mid-run). Includes message docs. Diff read 6 December: no CI or config files, no risky calls, ASCII only. Runs held. New check: 4.3.0.',
+        'Approve the run, check the primer, review (4.3.0).',
     ),
     11918: (
-        'review',
-        'green',
+        'author',
+        'changes',
         'confirmed',
-        'New (5 December), 250 lines by Asimmirzac for issue 8658 (no other PR): <code>possibly-used-before-assignment</code> for a name defined only by a walrus in a non-leading operand of <code>or</code>/<code>and</code>, which short-circuit can skip. New messages on existing code: wants a primer look. Same author as astroid 3512. Diff read 5 December: no CI or config files, no risky calls, ASCII only. Runs approved 5 December: green (CodSpeed noise). Primer +3 <code>possibly-used-before-assignment</code> on home-assistant (<code>group</code>, <code>new_uid_base</code>, <code>new_unique_id</code>): check they are real.',
-        'Check the 3 home-assistant hits, review (4.3.0).',
+        'New (5 December), 250 lines by Asimmirzac for issue 8658 (no other PR): <code>possibly-used-before-assignment</code> for a name defined only by a walrus in a non-leading operand of <code>or</code>/<code>and</code>, which short-circuit can skip. New messages on existing code: wants a primer look. Same author as astroid 3512. Diff read 5 December: no CI or config files, no risky calls, ASCII only. Runs approved 5 December: green (CodSpeed noise). Primer +3 <code>possibly-used-before-assignment</code> on home-assistant (<code>group</code>, <code>new_uid_base</code>, <code>new_unique_id</code>): check they are real. 6 December you requested changes: the 3 home-assistant primer hits are false positives; you pushed a2484c028 with functional tests that show them.',
+        'Wait for the author to make your new tests pass (4.3.0).',
     ),
     11917: (
         'author',
@@ -2020,10 +1994,10 @@ RELEASE = {
             "pylint 4.2.0b1",
             "beta",
             "Release pylint 4.2.0b1",
-            "The gate is done: #11171 merged 5 December; 6 December 11914, 11901, 11852, 11867 (FP fixes) merged too. Three behaviour changes merged after b0 "
+            "The gate is done: #11171 merged 5 December; 6 December 11914, 11901, 11852, 11867, 11919, 11576 (FP fixes), 11624 (pragma state) and 11920 (docs) merged too. Three behaviour changes merged after b0 "
             "(#11621 break/continue-in-finally nested, #11766 deprecation entries, #11816 "
             "used-before-assignment after else: continue), so cut b1 now; #11689 goes in first "
-            "only if another maintainer approves it today.",
+            "only if DanielNoord (asked 6 December) approves it.",
             "new messages after b0 deserve a beta before the final.",
         ),
         (
@@ -2043,7 +2017,7 @@ RELEASE = {
     "own": {
         11689: (
             "Default py-version to the project's requires-python",
-            "Merge only if another maintainer approves before b1 (it changes a default), else move to 4.3.0. 5 December you pushed 5fa5f9676; primer +264 messages (unspecified-encoding etc. now on for projects whose requires-python allows it: astropy 141, ansible 64, sentry 39): a visible default change, worth a beta. "
+            "Merge only if another maintainer approves before b1 (it changes a default), else move to 4.3.0. 6 December you asked DanielNoord for a review. 5 December you pushed 5fa5f9676; primer +264 messages (unspecified-encoding etc. now on for projects whose requires-python allows it: astropy 141, ansible 64, sentry 39): a visible default change, worth a beta. "
             "Rebased 2 December; the primer now lints each package with its own requires-python.",
             "yours, review requested since 18 October; only codecov/patch red. Must not hold the release.",
         ),

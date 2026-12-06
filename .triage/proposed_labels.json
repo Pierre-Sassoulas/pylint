@@ -1,4 +1,11 @@
 {
  "astroid": {},
- "pylint": {}
+ "pylint": {
+  "11923": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨"
+   ]
+  }
+ }
 }

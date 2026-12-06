@@ -2388,37 +2388,6 @@
      "pr": false
     }
    ]
-  },
-  {
-   "n": 3516,
-   "a": "pranjalbhatia710",
-   "t": "Add ``__getitem__`` to the numpy ``generic`` brain",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "Brain 🧠"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "",
-   "size": 32,
-   "created": "2026-12-06",
-   "updated": "2026-12-06",
-   "ci": "awaiting-approval",
-   "cifail": 0,
-   "links": [
-    {
-     "ref": "pylint-dev/pylint#9590",
-     "title": "Incorrect 'unsubscriptable-object' reported",
-     "state": "open",
-     "labels": [
-      "False Positive 🦟",
-      "Lib specific 💅",
-      "Needs PR"
-     ],
-     "reactions": 0,
-     "pr": false
-    }
-   ]
   }
  ]
 }
