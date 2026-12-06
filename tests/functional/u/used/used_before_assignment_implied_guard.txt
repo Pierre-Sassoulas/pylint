@@ -1,0 +1,14 @@
+possibly-used-before-assignment:43:14:43:19:elif_branch_not_implied:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:52:14:52:19:equal_values_are_not_different:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:79:14:79:19:reassigned_between:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:87:14:87:19:reassigned_in_body:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:94:14:94:19:reassigned_by_walrus:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:117:14:117:19:nested_guards_not_implied:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:125:14:125:19:nested_guards_same_test:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:132:14:132:19:calls_may_differ:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:140:14:140:19:loop_between:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:155:14:155:19:attribute_reassigned:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:163:14:163:19:numbers_are_not_compared:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:177:14:177:19:call_in_an_alternative:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:215:14:215:19:enclosing_guard_changed_before_definition:Possibly using variable 'value' before assignment:CONTROL_FLOW
+possibly-used-before-assignment:229:14:229:19:shadowed_builtin:Possibly using variable 'value' before assignment:CONTROL_FLOW
