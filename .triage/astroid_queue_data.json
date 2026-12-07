@@ -2428,7 +2428,10 @@
    "a": "dirtyvanity",
    "t": "Infer every value a `with` statement's context manager can be",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 204,
@@ -2456,7 +2459,9 @@
    "a": "dirtyvanity",
    "t": "Add a brain for the enums the socket module creates with `_convert_()`",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 101,
