@@ -86,6 +86,13 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    11935: (
+        'review',
+        'green',
+        'crash',
+        'New (7 December), 25 lines by BlackYuriJDU (author of merged 11886) for fuzzing crash issue 11929: <code>unnecessary-dict-index-lookup</code> read <code>.name</code> on the first target of <code>for x.attr, v in d.items()</code> (an <code>AssignAttr</code>). Adds an <code>isinstance(..., nodes.AssignName)</code> guard and a dedicated regression test. Same one-line fix as 11933, opened 2 hours later, but this one has a proper regression file, a <code>Closes</code> fragment and green CI. Diff read 7 December: no CI or config files, no risky calls, ASCII only.',
+        'Review and merge (crash, 4.2.0 final); then close 11933 as a duplicate.',
+    ),
     11907: (
         'review',
         'green',
@@ -362,6 +369,34 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11928: (
+        'approve',
+        'held',
+        'decision',
+        'New (7 December), 62 lines by FullStraing for issue 11304 (labelled Needs decision, no other PR): no <code>consider-using-enumerate</code> when the indexed element is only the target of an augmented assignment (<code>values[i] *= factor</code>), since enumerate would not avoid the index. Also exempts chained targets (<code>values[i][0] *= 2</code>), where <code>for v in values: v[0] *= 2</code> works, so that half is arguably a new false negative. The issue still needs your decision first. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Decide issue 11304 (I lean yes for <code>values[i] op= x</code>, no for the chained case), then approve the run (4.3.0).',
+    ),
+    11931: (
+        'approve',
+        'held',
+        'confirmed',
+        "New (7 December), 58 lines by gracexnn for issue 9207 (Bug, FP, Import system, no other PR): a project file named <code>signal.py</code> or <code>http.py</code> got <code>unused-import enum</code> because astroid's module extenders inject imports into its locals. Imports not in the module body are now matched against the real imports of the file (walks the module once per such name). Test in <code>test_pylinter.py</code>, since it needs the file name. Related: astroid 3520 adds a <code>socket</code> extender, which would cause the same false positive for a local <code>socket.py</code>. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs held.",
+        'Approve the run, check the primer, review (FP, 4.3.0: touches unused-import for everyone).',
+    ),
+    11930: (
+        'approve',
+        'held',
+        'confirmed',
+        "New (7 December), 35 lines by gracexnn for issue 10761 (FP, Lib specific, no other PR): <code>is_terminating_func</code> returned True if any inferred target was annotated <code>NoReturn</code>; now every inferred target must be (pyglet's GL loader returns either the native function or a <code>NoReturn</code> fallback). Side effect: an Uninferable among the targets now disables <code>unreachable</code> there (fewer messages). Reproduced with pyglet by the author. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs held.",
+        'Approve the run, check the primer, review (FP; 4.2.0 final if the primer is clean, else 4.3.0).',
+    ),
+    11934: (
+        'approve',
+        'held',
+        'crash',
+        "New (7 December), 13 lines by qq2514568380 for fuzzing crash issue 11932 (<code>for GenericAlias.__getitem__ in _</code> then <code>for i in ChainMap</code>): astroid's metaclass attribute lookup raises <code>InferenceError</code> inside <code>_supports_protocol_method</code>; the PR treats it as 'method present'. Reasonable guard, but the test mocks a <code>ClassDef</code> instead of using the reproducer as a functional test, and the author ran no tests. The real bug is in astroid (<code>ClassDef.getattr</code> should not leak <code>InferenceError</code>). Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs held.",
+        'Approve the run; ask for a functional test with the reproducer instead of the mock (crash, 4.2.0 final if quick).',
+    ),
     11923: (
         'review',
         'green',
@@ -1343,6 +1378,13 @@ V = {
         "Ask for a rebase onto #11011, keeping only the package-root fix.",
     ),
     # ---- decide first -----------------------------------------------------
+    11933: (
+        'decide',
+        'duplicate',
+        'dup',
+        'New (7 December), 8 lines by qq2514568380 for issue 11929: the same one-line guard as 11935, opened first (05:45 vs 08:09), but the author ran no tests, the fragment has no <code>Closes</code> line and the case is added to an existing fixture. Same author opened 11934 three minutes later. Diff read 7 December: clean. Runs held.',
+        'Close as a duplicate of 11935 (green, better test), thanking the author.',
+    ),
     11778: (
         "decide",
         "dup pair",

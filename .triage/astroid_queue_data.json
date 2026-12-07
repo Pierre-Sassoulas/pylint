@@ -2422,6 +2422,62 @@
    "ci": "failing",
    "cifail": 7,
    "links": []
+  },
+  {
+   "n": 3519,
+   "a": "dirtyvanity",
+   "t": "Infer every value a `with` statement's context manager can be",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 204,
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#10316",
+     "title": "Wave_write object from wave library confused with Wave_read object #603",
+     "state": "open",
+     "labels": [
+      "False Positive 🦟",
+      "Lib specific 💅",
+      "Needs PR"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3520,
+   "a": "dirtyvanity",
+   "t": "Add a brain for the enums the socket module creates with `_convert_()`",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 101,
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#9850",
+     "title": "AddressFamily and SocketKind are not visible in module socket",
+     "state": "open",
+     "labels": [
+      "Bug :beetle:",
+      "Needs astroid Brain 🧠",
+      "False Positive 🦟"
+     ],
+     "reactions": 3,
+     "pr": false
+    }
+   ]
   }
  ]
 }

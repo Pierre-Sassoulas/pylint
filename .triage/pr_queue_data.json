@@ -1,7 +1,7 @@
 {
  "snapshot": "2026-12-07",
  "owner": "Pierre-Sassoulas",
- "open_total": 207,
+ "open_total": 213,
  "open_own": 23,
  "prs": [
   {
@@ -203,7 +203,7 @@
    "size": 120,
    "files": 15,
    "created": "2024-09-25",
-   "updated": "2026-11-14",
+   "updated": "2026-12-07",
    "labels": [
     "Needs review 🔍",
     "Import system",
@@ -5234,7 +5234,7 @@
    "size": 97,
    "files": 3,
    "created": "2026-11-24",
-   "updated": "2026-11-29",
+   "updated": "2026-12-07",
    "labels": [
     "Bug :beetle:",
     "Optional Checkers"
@@ -5255,8 +5255,8 @@
     ]
    ],
    "lastcom": [
-    "github-actions",
-    "2026-11-25"
+    "abhinavrastogi2627",
+    "2026-12-07"
    ]
   },
   {
@@ -5889,6 +5889,186 @@
    "lastcom": [
     "codspeed",
     "2026-12-06"
+   ]
+  },
+  {
+   "n": 11928,
+   "a": "FullStraing",
+   "t": "Fix false positive `consider-using-enumerate` for augmented assignment targets",
+   "draft": false,
+   "size": 65,
+   "files": 4,
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     11304,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11930,
+   "a": "gracexnn",
+   "t": "Fix unreachable false positives for dynamically loaded callables",
+   "draft": false,
+   "size": 40,
+   "files": 3,
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     10761,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11931,
+   "a": "gracexnn",
+   "t": "Avoid unused-import warnings for imports injected by Astroid",
+   "draft": false,
+   "size": 61,
+   "files": 3,
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     9207,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11933,
+   "a": "qq2514568380",
+   "t": "Fix dict index lookup check for attribute unpacking targets",
+   "draft": false,
+   "size": 8,
+   "files": 3,
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     11929,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11934,
+   "a": "qq2514568380",
+   "t": "Handle inference failures when checking protocol methods",
+   "draft": false,
+   "size": 13,
+   "files": 3,
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     11932,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11935,
+   "a": "BlackYuriJDU",
+   "t": "Fix a crash in unnecessary-dict-index-lookup for non-name targets",
+   "draft": false,
+   "size": 25,
+   "files": 3,
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "green",
+   "citot": 45,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     11929,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "codspeed",
+    "2026-12-07"
    ]
   }
  ],
@@ -6956,6 +7136,19 @@
   {
    "comments": 1,
    "labels": [
+    "Bug :beetle:",
+    "Import system",
+    "False Positive 🦟"
+   ],
+   "number": 9207,
+   "reactions": 1,
+   "state": "open",
+   "state_reason": null,
+   "title": "W0611: Unused import enum (unused-import) when checking a file called signal.py"
+  },
+  {
+   "comments": 1,
+   "labels": [
     "Needs investigation 🔬",
     "False Positive 🦟"
    ],
@@ -7493,6 +7686,19 @@
    "title": "import-private-name raises for multi-root projects"
   },
   {
+   "comments": 1,
+   "labels": [
+    "Needs investigation 🔬",
+    "False Positive 🦟",
+    "Lib specific 💅"
+   ],
+   "number": 10761,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "False positive for `unreachable` when doing OpenGL (Pyglet.gl) calls"
+  },
+  {
    "comments": 0,
    "labels": [
     "Bug :beetle:",
@@ -7576,6 +7782,17 @@
    "state": "open",
    "state_reason": null,
    "title": "Incorrect/Missing inference for slash-joining `pathlib` paths -> Missing diagnostics"
+  },
+  {
+   "comments": 1,
+   "labels": [
+    "Needs decision :lock:"
+   ],
+   "number": 11304,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "False positive `consider-using-enumerate` when using augmented assignment"
   },
   {
    "comments": 1,
@@ -7781,6 +7998,28 @@
    "state": "open",
    "state_reason": null,
    "title": "unexpected-special-method-signature false positive when `self` is positional-only"
+  },
+  {
+   "comments": 0,
+   "labels": [
+    "Needs triage :inbox_tray:"
+   ],
+   "number": 11929,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "`AttributeError: 'AssignAttr' object has no attribute 'name'` in refactoring checker"
+  },
+  {
+   "comments": 0,
+   "labels": [
+    "Needs triage :inbox_tray:"
+   ],
+   "number": 11932,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "Uncaught `InferenceError: Inference failed for all members of AssignAttr` when checking for protocol support"
   }
  ]
 }
