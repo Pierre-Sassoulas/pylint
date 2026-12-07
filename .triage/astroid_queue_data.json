@@ -1552,7 +1552,7 @@
    "size": 83,
    "created": "2026-10-23",
    "updated": "2026-11-07",
-   "ci": "awaiting-approval",
+   "ci": "green",
    "cifail": 0,
    "links": [
     {
@@ -2480,6 +2480,48 @@
       "False Positive 🦟"
      ],
      "reactions": 3,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3521,
+   "a": "vinilpolepalli",
+   "t": "Only apply the io brain to classes of the `_io` module",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 35,
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3522,
+   "a": "37chengshan",
+   "t": "Infer both BufferedWriter and BufferedReader for TextIOWrapper.buffer",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 68,
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#3728",
+     "title": "False positive no-member with sys.stdin.buffer.peek()",
+     "state": "open",
+     "labels": [
+      "False Positive 🦟",
+      "Needs PR"
+     ],
+     "reactions": 0,
      "pr": false
     }
    ]

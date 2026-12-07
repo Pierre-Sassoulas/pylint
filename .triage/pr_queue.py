@@ -86,13 +86,6 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
-    11935: (
-        'review',
-        'green',
-        'crash',
-        'New (7 December), 25 lines by BlackYuriJDU (author of merged 11886) for fuzzing crash issue 11929: <code>unnecessary-dict-index-lookup</code> read <code>.name</code> on the first target of <code>for x.attr, v in d.items()</code> (an <code>AssignAttr</code>). Adds an <code>isinstance(..., nodes.AssignName)</code> guard and a dedicated regression test. Same one-line fix as 11933, opened 2 hours later, but this one has a proper regression file, a <code>Closes</code> fragment and green CI. Diff read 7 December: no CI or config files, no risky calls, ASCII only.',
-        'Review and merge (crash, 4.2.0 final); then close 11933 as a duplicate.',
-    ),
     11907: (
         'review',
         'green',
@@ -271,11 +264,11 @@ V = {
         "Wait for Julfried; #11789 follows it.",
     ),
     11826: (
-        'merge',
-        'green',
+        'author',
+        'changes',
         'confirmed',
-        'New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, "List of rules requiring file traversal"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green.',
-        'Merge (docs, 4.2.0 final).',
+        'New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, "List of rules requiring file traversal"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the \'pylint features\' page; you asked for a human-written rework that fits the whole documentation.',
+        "Wait for the author's rework.",
     ),
     11833: (
         "review",
@@ -369,6 +362,20 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11938: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (7 December), 26 lines by shashank11yadav (also 11879) for issue 11937 (own report, no other PR): the deprecation table listed <code>unittest.makeSuite</code>/<code>findTestCases</code>/<code>getTestCaseNames</code> but inferred qnames are <code>unittest.loader.*</code>, so <code>deprecated-method</code> never fired. Fixes the qnames, functional test limited to Python 3.11-3.12. New messages (FN): 4.3.0. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, then merge if green (FN, 4.3.0).',
+    ),
+    11940: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (7 December), 37 lines by seths10 (first PR) for issue 11939 (opened the same day by adamtheturtle, no other PR): the <code>private_import</code> extension only counted annotations of regular parameters as type-annotation uses, so a private import annotating a positional-only, keyword-only, <code>*args</code> or <code>**kwargs</code> parameter got <code>import-private-name</code>. Now all five annotation lists are read. Small, obvious FP fix in an optional extension. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, then merge if green (FP, 4.2.0 final).',
+    ),
     11928: (
         'approve',
         'held',
@@ -1378,13 +1385,6 @@ V = {
         "Ask for a rebase onto #11011, keeping only the package-root fix.",
     ),
     # ---- decide first -----------------------------------------------------
-    11933: (
-        'decide',
-        'duplicate',
-        'dup',
-        'New (7 December), 8 lines by qq2514568380 for issue 11929: the same one-line guard as 11935, opened first (05:45 vs 08:09), but the author ran no tests, the fragment has no <code>Closes</code> line and the case is added to an existing fixture. Same author opened 11934 three minutes later. Diff read 7 December: clean. Runs held.',
-        'Close as a duplicate of 11935 (green, better test), thanking the author.',
-    ),
     11778: (
         "decide",
         "dup pair",
@@ -2036,7 +2036,7 @@ RELEASE = {
             "pylint 4.2.0",
             "release",
             "Release pylint 4.2.0 (final)",
-            "b1 tagged and released 6 December (22:11), with #11926 (regression test); #11689 moved to 4.3.0. "
+            "b1 tagged and released 6 December (22:11), with #11926 (regression test); #11689 moved to 4.3.0. 7 December merged: #11935 (crash 11929), #11936 (spelling checker about 2x faster). "
             "Cut the final around 9-10 December if no regression is reported against b0/b1: fixes and docs only "
             "in between (tbump, release PR, tag, GitHub release, merge-back). Move what is not merged to 4.2.1 "
             "(fixes) or 4.3.0 (features).",

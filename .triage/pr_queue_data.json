@@ -21,7 +21,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 0,
    "cifail": 0,
@@ -51,7 +51,7 @@
    ],
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -85,7 +85,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -115,7 +115,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 0,
    "cifail": 0,
@@ -146,7 +146,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 0,
    "cifail": 0,
@@ -174,7 +174,7 @@
    ],
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -211,7 +211,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -244,7 +244,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 0,
    "cifail": 0,
@@ -278,7 +278,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "CHANGES_REQUESTED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -1082,7 +1082,7 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "green",
-   "citot": 51,
+   "citot": 49,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -2971,7 +2971,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -3003,7 +3003,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 43,
    "cifail": 0,
@@ -3036,7 +3036,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 5,
    "cifail": 0,
@@ -3068,7 +3068,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -4438,19 +4438,21 @@
    "size": 56,
    "files": 5,
    "created": "2026-11-14",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "labels": [
     "Documentation :green_book:",
     "Skip news :mute:"
    ],
    "milestone": "",
-   "rd": "REVIEW_REQUIRED",
+   "rd": "CHANGES_REQUESTED",
    "merge": "MERGEABLE",
    "ci": "green",
    "citot": 24,
    "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
+   "nrev": 1,
+   "mrev": [
+    "Pierre-Sassoulas"
+   ],
    "links": [],
    "lastcom": [
     "umrndem",
@@ -5965,8 +5967,8 @@
    "created": "2026-12-07",
    "updated": "2026-12-07",
    "labels": [
-    "False Positive 🦟",
-    "Import system"
+    "Import system",
+    "False Positive 🦟"
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
@@ -5979,38 +5981,6 @@
    "links": [
     [
      9207,
-     "",
-     ""
-    ]
-   ],
-   "lastcom": [
-    "-",
-    "-"
-   ]
-  },
-  {
-   "n": 11933,
-   "a": "qq2514568380",
-   "t": "Fix dict index lookup check for attribute unpacking targets",
-   "draft": false,
-   "size": 8,
-   "files": 3,
-   "created": "2026-12-07",
-   "updated": "2026-12-07",
-   "labels": [
-    "Crash 💥"
-   ],
-   "milestone": "",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
-   "citot": 2,
-   "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
-   "links": [
-    [
-     11929,
      "",
      ""
     ]
@@ -6053,35 +6023,63 @@
    ]
   },
   {
-   "n": 11935,
-   "a": "BlackYuriJDU",
-   "t": "Fix a crash in unnecessary-dict-index-lookup for non-name targets",
+   "n": 11938,
+   "a": "shashank11yadav",
+   "t": "Fix false negative for deprecated unittest loader functions",
    "draft": false,
-   "size": 25,
-   "files": 3,
+   "size": 29,
+   "files": 5,
    "created": "2026-12-07",
    "updated": "2026-12-07",
-   "labels": [
-    "Crash 💥"
-   ],
+   "labels": [],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 45,
+   "ci": "awaiting-approval",
+   "citot": 2,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [
     [
-     11929,
+     11937,
      "",
      ""
     ]
    ],
    "lastcom": [
-    "codspeed",
-    "2026-12-07"
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11940,
+   "a": "seths10",
+   "t": "Fix import-private-name false positive for positional-only annotations",
+   "draft": false,
+   "size": 42,
+   "files": 3,
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     11939,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
    ]
   }
  ],
@@ -8015,24 +8013,32 @@
   {
    "comments": 0,
    "labels": [
-    "Needs triage :inbox_tray:"
-   ],
-   "number": 11929,
-   "reactions": 0,
-   "state": "open",
-   "state_reason": null,
-   "title": "`AttributeError: 'AssignAttr' object has no attribute 'name'` in refactoring checker"
-  },
-  {
-   "comments": 0,
-   "labels": [
-    "Needs triage :inbox_tray:"
+    "Needs triage :inbox_tray:",
+    "Crash 💥"
    ],
    "number": 11932,
    "reactions": 0,
    "state": "open",
    "state_reason": null,
    "title": "Uncaught `InferenceError: Inference failed for all members of AssignAttr` when checking for protocol support"
+  },
+  {
+   "comments": 0,
+   "labels": [],
+   "number": 11937,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "`deprecated-method` is not emitted for `unittest.makeSuite()`"
+  },
+  {
+   "comments": 0,
+   "labels": [],
+   "number": 11939,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "`import-private-name` flags an import used only to annotate a positional-only parameter"
   }
  ]
 }

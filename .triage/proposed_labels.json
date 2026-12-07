@@ -1,4 +1,46 @@
 {
- "astroid": {},
- "pylint": {}
+ "astroid": {
+  "3521": {
+   "kind": "pr",
+   "labels": [
+    "Brain 🧠",
+    "Bug 🪳"
+   ]
+  },
+  "3522": {
+   "kind": "pr",
+   "labels": [
+    "Brain 🧠",
+    "Bug 🪳"
+   ]
+  }
+ },
+ "pylint": {
+  "11937": {
+   "kind": "issue",
+   "labels": [
+    "False Negative 🦋"
+   ]
+  },
+  "11938": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋"
+   ]
+  },
+  "11939": {
+   "kind": "issue",
+   "labels": [
+    "False Positive 🦟",
+    "Optional Checkers"
+   ]
+  },
+  "11940": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟",
+    "Optional Checkers"
+   ]
+  }
+ }
 }
