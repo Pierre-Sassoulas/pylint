@@ -1,40 +1,31 @@
 {
  "astroid": {
-  "3525": {
-   "kind": "issue",
-   "labels": [
-    "Crash 💥",
-    "T: NamedTuple"
-   ]
-  },
-  "3526": {
+  "3527": {
    "kind": "pr",
    "labels": [
-    "Crash 💥",
-    "Brain 🧠",
-    "T: NamedTuple"
+    "Bug 🪳",
+    "inference"
+   ]
+  },
+  "3528": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "inference"
    ]
   }
  },
  "pylint": {
-  "11941": {
-   "kind": "pr",
+  "11944": {
+   "kind": "issue",
    "labels": [
-    "Maintenance",
-    "tests"
+    "Crash 💥"
    ]
   },
-  "11942": {
+  "11945": {
    "kind": "pr",
    "labels": [
-    "False Positive 🦟"
-   ]
-  },
-  "11943": {
-   "kind": "pr",
-   "labels": [
-    "False Positive 🦟",
-    "typing"
+    "Crash 💥"
    ]
   }
  }

@@ -4413,7 +4413,7 @@
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
    "merge": "MERGEABLE",
-   "ci": "green",
+   "ci": "awaiting-approval",
    "citot": 24,
    "cifail": 0,
    "nrev": 1,
@@ -5355,35 +5355,6 @@
    ]
   },
   {
-   "n": 11880,
-   "a": "Amorth",
-   "t": "Fix the \"Duplication\" report always showing zero duplicated lines",
-   "draft": false,
-   "size": 33,
-   "files": 3,
-   "created": "2026-11-27",
-   "updated": "2026-12-08",
-   "labels": [
-    "Bug :beetle:",
-    "duplicate-code"
-   ],
-   "milestone": "4.2.0",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 35,
-   "cifail": 0,
-   "nrev": 1,
-   "mrev": [
-    "Pierre-Sassoulas"
-   ],
-   "links": [],
-   "lastcom": [
-    "codspeed",
-    "2026-12-08"
-   ]
-  },
-  {
    "n": 11881,
    "a": "dualfroz",
    "t": "pyreverse: add --no-sort-members option",
@@ -6045,6 +6016,36 @@
    "links": [
     [
      9908,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "codspeed",
+    "2026-12-08"
+   ]
+  },
+  {
+   "n": 11945,
+   "a": "driftwright",
+   "t": "Fix a crash in no-member when super() is given a PEP 695 TypeVar",
+   "draft": false,
+   "size": 18,
+   "files": 4,
+   "created": "2026-12-08",
+   "updated": "2026-12-08",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 45,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     11944,
      "",
      ""
     ]

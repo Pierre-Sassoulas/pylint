@@ -87,11 +87,11 @@ V = {
     ),
     # ---- review now -------------------------------------------------------
     11907: (
-        'review',
-        'green',
+        'decide',
+        'design',
         'confirmed',
         'New (2 December), docs only by yushao2 for issue 10262 (Question, Needs decision): <code>too-many-statements</code> details now say nested function statements count in the enclosing function, with a bad/good example pair (inner function vs module-level helper). Documents the current behaviour, so it answers the question without deciding to change it. Green.',
-        'Merge if you agree the current counting stays; close 10262 with it.',
+        'Decide issue 10262 (keep counting nested statements?) first; if yes, merge it and close 10262.',
     ),
     11894: (
         'review',
@@ -102,17 +102,17 @@ V = {
     ),
     11891: (
         'review',
-        'green',
+        'yours',
         'confirmed',
-        "Trusted (kasium), 34/-49 lines for kasium's issue 10739 (Needs decision): <code>import-private-name</code>'s <code>same_root_dir</code> checked whether the imported top-level package name appears among the importing file's <em>directory</em> names, so the result depended on the checkout folder name (a clone folder named like the package hid the message). Now compares the top-level package of the two modules. Fragment says false negative: can add messages, never removes a real one. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Green.",
-        'Review; it settles 10739 by making the rule independent of the checkout path: say so on the issue, then merge.',
+        "Trusted (kasium), 34/-49 lines for kasium's issue 10739 (Needs decision): <code>import-private-name</code>'s <code>same_root_dir</code> checked whether the imported top-level package name appears among the importing file's <em>directory</em> names, so the result depended on the checkout folder name (a clone folder named like the package hid the message). Now compares the top-level package of the two modules. Fragment says false negative: can add messages, never removes a real one. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Green. Your review (request changes: it does not fix 10739) is drafted, not posted.",
+        'Post your drafted review.',
     ),
     11871: (
-        "review",
-        "green",
-        "confirmed",
-        "New, 97 lines by abhinavrastogi2627 for issue 9053 (Needs decision): docstyle quote checks do not run on <code>--from-stdin</code>. Spelling findings fixed 25 November; 17 CLI regression cases. Green, primer no effect.",
-        "Review; 9053 is labelled Needs decision, so say whether stdin support is wanted.",
+        'decide',
+        'design',
+        'confirmed',
+        'New, 97 lines by abhinavrastogi2627 for issue 9053 (Needs decision): docstyle quote checks do not run on <code>--from-stdin</code>. Spelling findings fixed 25 November; 17 CLI regression cases. Green, primer no effect.',
+        'Decide issue 9053 (is stdin support wanted for docstyle?) before reviewing; out of the priority list until then.',
     ),
     11870: (
         "review",
@@ -264,11 +264,11 @@ V = {
         "Wait for Julfried; #11789 follows it.",
     ),
     11826: (
-        'author',
-        'changes',
+        'approve',
+        'held',
         'confirmed',
-        'New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, "List of rules requiring file traversal"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the \'pylint features\' page; you asked for a human-written rework that fits the whole documentation.',
-        "Wait for the author's rework.",
+        'New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, "List of rules requiring file traversal"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the \'pylint features\' page; you asked for a human-written rework that fits the whole documentation. 8 December 09:05 the author reworked it: features-page link removed, guidance moved next to the cyclic-import and duplicate-code message details, the run and FAQ pages (+44/-2, 5 .rst files, plus a fragment). Diff read 8 December: docs only, no risky content. Runs held again after the push.',
+        'Approve the run, then re-review the rework (docs, 4.2.0 final if good).',
     ),
     11833: (
         "review",
@@ -362,6 +362,13 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11945: (
+        'approve',
+        'held',
+        'crash',
+        'New (8 December), 18 lines by driftwright (also astroid 3527, 3528) for fuzzing crash issue 11944: <code>super(T, ...)</code> with a PEP 695 <code>type</code>-statement TypeVar gives a <code>Super</code> whose <code>name</code> is an <code>AssignName</code>, so <code>re.match</code> on <code>mixin-class-rgx</code> raised TypeError in <code>no-member</code>. Now only a str name is used. Functional test, min_pyver 3.12. Diff read 8 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, then merge if green (crash, 4.2.0 final).',
+    ),
     11942: (
         'approve',
         'held',
@@ -536,13 +543,6 @@ V = {
         "confirmed",
         "New, 246 lines by saruk-vedant for issue 8460 (Configuration, Good first issue): <code>store_true</code> options ignore <code>false</code> in ini/toml config. Earlier attempts 10903 and 11540 were closed on 4 October; this is the only open one. Config functional tests for true/false/invalid. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held.",
         "Approve the run, then review against the reasons 10903/11540 were closed.",
-    ),
-    11880: (
-        'review',
-        'running',
-        'confirmed',
-        'New, 33 lines by Amorth (no issue): with <code>--reports=y</code> the Duplication table always shows 0 duplicated lines even when R0801 fires. Small fix in <code>symilar.py</code> plus unit test. Diff read 29 November: no CI or config files, no risky calls, ASCII only. 8 December you rebased it and approved (bug from 2.12, #5074); the author pushed again at 08:47, which dismissed your approval. CI running.',
-        'When green, re-approve and merge (bug, 4.2.0 final).',
     ),
     11859: (
         "approve",
@@ -835,8 +835,8 @@ V = {
         'merge',
         'red',
         'confirmed',
-        'New, 200 lines by fly1d for issue 7003 (<em>Regression</em>, Needs PR): arguments after <code>--</code> still went through option handling, so <code>pylint -- -example.py</code> rejected the file and <code>pylint -- --version</code> printed the version. <code>Run</code> now splits at the first <code>--</code> and hands the rest to <code>_config_initialization</code> as <code>positional_args</code>, appended after option parsing (globbing and the <code>files</code> override unchanged). 23 cases in <code>tests/config/test_argument_separator.py</code>. CI green, primer no effect. Not run locally (untrusted code, sandbox refused). 8 December you pushed 3 commits (separator fix kept, unreachable removal, no crash on an empty <code>--enable</code>/<code>--disable</code>); all tests green. Only the <code>pylint</code> pre-commit job is red: R0801 between the Slice guards in <code>async_checker.py</code> and <code>typecheck.py</code>, both already on main. Main passed because the duplicate only shows when the hook puts both files in the same batch: a latent main problem, not this PR.',
-        "Merge for the 4.2.0 final (regression 7003); the R0801 is main's, fix it there by dropping one guard (see 11205).",
+        "New, 200 lines by fly1d for issue 7003 (<em>Regression</em>, Needs PR): arguments after <code>--</code> still went through option handling, so <code>pylint -- -example.py</code> rejected the file and <code>pylint -- --version</code> printed the version. <code>Run</code> now splits at the first <code>--</code> and hands the rest to <code>_config_initialization</code> as <code>positional_args</code>, appended after option parsing (globbing and the <code>files</code> override unchanged). 23 cases in <code>tests/config/test_argument_separator.py</code>. CI green, primer no effect. Not run locally (untrusted code, sandbox refused). 8 December you pushed 3 commits (separator fix kept, unreachable removal, no crash on an empty <code>--enable</code>/<code>--disable</code>); all tests green. Only the <code>pylint</code> pre-commit job is red: R0801 between the Slice guards in <code>async_checker.py</code> and <code>typecheck.py</code>, both already on main. Main passed because the duplicate only shows when the hook puts both files in the same batch: a latent main problem, not this PR. 8 December 10:32 you approved; 10:36 you pushed again. Still only the <code>pylint</code> pre-commit job red, same R0801 between the Slice guards of async_checker.py and typecheck.py (main's latent duplicate).",
+        'Merge (regression 7003, 4.2.0 final); fix the R0801 on main separately.',
     ),
     11743: (
         'author',
@@ -2027,7 +2027,7 @@ RELEASE = {
             "pylint 4.2.0",
             "release",
             "Release pylint 4.2.0 (final)",
-            "b1 tagged and released 6 December (22:11), with #11926 (regression test); #11689 moved to 4.3.0. 7 December merged: #11935 (crash 11929), #11936 (spelling checker about 2x faster). 8 December merged: #11912 (symilar crash), #11934 (crash 11932); #11726 closed. Left for the final: #11744 (regression 7003), #11880 (Duplication report), #11940 (FP). "
+            "b1 tagged and released 6 December (22:11), with #11926 (regression test); #11689 moved to 4.3.0. 7 December merged: #11935 (crash 11929), #11936 (spelling checker about 2x faster). 8 December merged: #11912 (symilar crash), #11934 (crash 11932); #11726 closed. #11880 merged later that day. Left for the final: #11744 (regression 7003, approved), #11945 (crash 11944, runs held), #11940 (FP), #11826 (docs rework). "
             "Cut the final around 9-10 December if no regression is reported against b0/b1: fixes and docs only "
             "in between (tbump, release PR, tag, GitHub release, merge-back). Move what is not merged to 4.2.1 "
             "(fixes) or 4.3.0 (features).",
