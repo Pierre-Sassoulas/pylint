@@ -45,6 +45,7 @@ from pylint.checkers.utils import (
     is_overload_stub,
     is_postponed_evaluation_enabled,
     is_super,
+    missing_context_manager_methods,
     node_ignores_exception,
     only_required_for_messages,
     safe_infer,
@@ -2118,37 +2119,16 @@ accessed. Python regular expressions are accepted.",
                             "not-context-manager", node=node, args=(inferred.name,)
                         )
                 case _:
-                    try:
-                        inferred.getattr("__enter__")
-                        inferred.getattr("__exit__")
-                    except astroid.NotFoundError:
-                        if isinstance(inferred, astroid.Instance):
-                            # If we do not know the bases of this class,
-                            # just skip it.
-                            if not has_known_bases(inferred):
-                                continue
-                            # Just ignore mixin classes.
-                            if (
-                                "not-context-manager"
-                                in self.linter.config.ignored_checks_for_mixins
-                            ):
-                                if inferred.name[-5:].lower() == "mixin":
-                                    continue
-
-                        inferred_name = utils.inferred_display_name(inferred)
+                    inferred_name = missing_context_manager_methods(
+                        inferred,
+                        ("__enter__", "__exit__"),
+                        ignore_mixins="not-context-manager"
+                        in self.linter.config.ignored_checks_for_mixins,
+                        mixin_class_rgx=self._mixin_class_rgx,
+                    )
+                    if inferred_name is not None:
                         self.add_message(
                             "not-context-manager", node=node, args=(inferred_name,)
-                        )
-                    except AttributeError:
-                        # Some inferred results (e.g. a TypeVar bound by a
-                        # `type` statement) are not class-like nodes and have
-                        # no ``getattr``: they can never be context managers,
-                        # so report ``not-context-manager`` with the inferred
-                        # type's name instead of crashing.
-                        self.add_message(
-                            "not-context-manager",
-                            node=node,
-                            args=(inferred.pytype().rsplit(".", 1)[-1],),
                         )
 
     @only_required_for_messages("invalid-unary-operand-type")

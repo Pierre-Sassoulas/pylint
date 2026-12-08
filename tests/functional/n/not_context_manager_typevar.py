@@ -5,3 +5,8 @@ type Alias[T] = int
 
 with T:  # [not-context-manager]
     pass
+
+
+async def use_typevar():
+    async with T:  # [not-async-context-manager]
+        pass

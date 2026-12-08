@@ -1,0 +1,4 @@
+Fix a crash in ``not-async-context-manager`` when a ``TypeVar`` is used in an
+``async with`` statement. The same crash was already fixed for ``with``.
+
+Refs #11510

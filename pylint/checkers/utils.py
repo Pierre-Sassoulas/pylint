@@ -1514,6 +1514,41 @@ def inferred_display_name(inferred: SuccessfulInferenceResult) -> str:
     return name
 
 
+def missing_context_manager_methods(
+    inferred: SuccessfulInferenceResult,
+    methods: tuple[str, str],
+    *,
+    ignore_mixins: bool,
+    mixin_class_rgx: re.Pattern[str],
+) -> str | None:
+    """Return the name to report when ``inferred`` lacks one of ``methods``.
+
+    ``methods`` is the pair of dunders of the protocol being checked, such as
+    ``("__enter__", "__exit__")`` for ``with`` or ``("__aenter__", "__aexit__")``
+    for ``async with``. Return ``None`` when ``inferred`` has both methods, or
+    when pylint cannot tell: an instance of a class with unknown bases, or a
+    mixin that the user asked to ignore.
+    """
+    try:
+        for method in methods:
+            inferred.getattr(method)
+    except astroid.exceptions.NotFoundError:
+        if isinstance(inferred, bases.Instance):
+            # If we do not know the bases of this class, just skip it.
+            if not has_known_bases(inferred):
+                return None
+            if ignore_mixins and mixin_class_rgx.match(inferred.name):
+                return None
+    except AttributeError:
+        # Some inferred results (e.g. a TypeVar bound by a `type` statement)
+        # are not class-like nodes and have no ``getattr``: they can never be
+        # context managers.
+        pass
+    else:
+        return None
+    return inferred_display_name(inferred)
+
+
 def safe_mro(node: nodes.ClassDef | bases.Instance) -> list[nodes.ClassDef]:
     """Return the MRO of ``node``, or an empty list if it does not have one.
 

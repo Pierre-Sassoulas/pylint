@@ -61,31 +61,23 @@ class AsyncChecker(checkers.BaseChecker):
                     # with contextlib.asynccontextmanager.
                     if decorated_with(inferred, self._async_generators):
                         continue
+                    inferred_name = inferred.name
                 case astroid.bases.AsyncGenerator():
                     # Check if we are dealing with a function decorated
                     # with contextlib.asynccontextmanager.
                     if decorated_with(inferred.parent, self._async_generators):
                         continue
+                    inferred_name = inferred.name
                 case _:
-                    try:
-                        inferred.getattr("__aenter__")
-                        inferred.getattr("__aexit__")
-                    except astroid.exceptions.NotFoundError:
-                        if isinstance(inferred, astroid.Instance):
-                            # If we do not know the bases of this class,
-                            # just skip it.
-                            if not checker_utils.has_known_bases(inferred):
-                                continue
-                            # Ignore mixin classes if they match the rgx option.
-                            if (
-                                "not-async-context-manager"
-                                in self.linter.config.ignored_checks_for_mixins
-                                and self._mixin_class_rgx.match(inferred.name)
-                            ):
-                                continue
-                    else:
+                    inferred_name = checker_utils.missing_context_manager_methods(
+                        inferred,
+                        ("__aenter__", "__aexit__"),
+                        ignore_mixins="not-async-context-manager"
+                        in self.linter.config.ignored_checks_for_mixins,
+                        mixin_class_rgx=self._mixin_class_rgx,
+                    )
+                    if inferred_name is None:
                         continue
-            inferred_name = checker_utils.inferred_display_name(inferred)
             self.add_message(
                 "not-async-context-manager", node=node, args=(inferred_name,)
             )

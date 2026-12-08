@@ -1,0 +1,6 @@
+``not-context-manager`` now uses the ``mixin-class-rgx`` option to decide
+which classes are mixins, like ``not-async-context-manager`` and the other
+checks listed in ``ignored-checks-for-mixins``. Before, it only skipped
+classes with a name ending in mixin.
+
+Closes #11953

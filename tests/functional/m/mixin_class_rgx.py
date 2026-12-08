@@ -58,3 +58,28 @@ class NoMemberMixin:
     """Class that does match the option pattern"""
 
 MY_OTHER_CLASS = NoMemberMixin().method()
+
+
+# Tests for not-context-manager
+
+
+class ManagerMixedin:
+    """Class that does not match the option pattern"""
+
+    def __enter__(self):
+        pass
+
+
+class MixinForManager:
+    """Class that does match the option pattern"""
+
+    def __enter__(self):
+        pass
+
+
+def check_not_context_manager():
+    """Function calling the classes for not-context-manager"""
+    with ManagerMixedin():  # [not-context-manager]
+        pass
+    with MixinForManager():
+        pass

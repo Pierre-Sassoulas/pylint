@@ -60,6 +60,10 @@ async def bad_coro():
         pass
     async with slice(None): # [not-async-context-manager]
         pass
+    async with plain_coro: # [not-async-context-manager]
+        pass
+    async with plain_async_generator(): # [not-async-context-manager]
+        pass
 
 
 async def good_coro():
@@ -71,3 +75,11 @@ async def good_coro():
         pass
     async with SecondGoodAsyncManager():
         pass
+
+
+async def plain_coro():
+    pass
+
+
+async def plain_async_generator():
+    yield 42
