@@ -362,19 +362,40 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
-    11938: (
-        'review',
-        'running',
+    11942: (
+        'approve',
+        'held',
+        'feature',
+        'New (8 December), 576 lines by Valexander7 (first PR) for issue 9977 (no other PR): <code>wrong-import-order</code>/<code>ungrouped-imports</code> now follow custom isort sections (e.g. <code>PLATFORMS</code>) when the project config defines them, via <code>isort.place_module</code>. Large change to the imports checker with new config-dependent behaviour. Diff read 8 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, check the primer, review carefully (4.3.0).',
+    ),
+    11941: (
+        'approve',
+        'held',
         'confirmed',
-        'New (7 December), 26 lines by shashank11yadav (also 11879) for issue 11937 (own report, no other PR): the deprecation table listed <code>unittest.makeSuite</code>/<code>findTestCases</code>/<code>getTestCaseNames</code> but inferred qnames are <code>unittest.loader.*</code>, so <code>deprecated-method</code> never fired. Fixes the qnames, functional test limited to Python 3.11-3.12. New messages (FN): 4.3.0. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs approved 8 December.',
-        'When green, review and merge (FN, 4.3.0).',
+        'New (7 December), 5 lines, tests only, by fonsecajohn for issue 9270: <code>dataclass_with_field</code> fails when pydantic is installed (expects <code>import-error</code>); now <code>requires = pydantic</code> like the six tests. Side effect: the test no longer runs in CI without pydantic. Diff read 8 December: test files only. Runs held.',
+        'Approve the run; decide if skipping without pydantic is OK (maintenance, any time).',
+    ),
+    11943: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (8 December), 43 lines by fonsecajohn (author of merged 11920, 11926) for issue 9908 (no other PR): with postponed annotations a string type alias (<code>Alias: TypeAlias = "list[T]"</code>) is inferred as <code>str</code>, so <code>x: Alias[int]</code> got <code>invalid-sequence-index</code>. Now skipped inside annotations when evaluation is postponed. Diff read 8 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, then review (FP, 4.3.0).',
+    ),
+    11938: (
+        'merge',
+        'green',
+        'confirmed',
+        'New (7 December), 26 lines by shashank11yadav (also 11879) for issue 11937 (own report, no other PR): the deprecation table listed <code>unittest.makeSuite</code>/<code>findTestCases</code>/<code>getTestCaseNames</code> but inferred qnames are <code>unittest.loader.*</code>, so <code>deprecated-method</code> never fired. Fixes the qnames, functional test limited to Python 3.11-3.12. New messages (FN): 4.3.0. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs approved 8 December: green, primer no effect.',
+        'Merge (FN, 4.3.0 milestone).',
     ),
     11940: (
-        'review',
-        'running',
+        'merge',
+        'green',
         'confirmed',
-        'New (7 December), 37 lines by seths10 (first PR) for issue 11939 (opened the same day by adamtheturtle, no other PR): the <code>private_import</code> extension only counted annotations of regular parameters as type-annotation uses, so a private import annotating a positional-only, keyword-only, <code>*args</code> or <code>**kwargs</code> parameter got <code>import-private-name</code>. Now all five annotation lists are read. Small, obvious FP fix in an optional extension. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs approved 8 December.',
-        'When green, merge (FP, 4.2.0 final).',
+        'New (7 December), 37 lines by seths10 (first PR) for issue 11939 (opened the same day by adamtheturtle, no other PR): the <code>private_import</code> extension only counted annotations of regular parameters as type-annotation uses, so a private import annotating a positional-only, keyword-only, <code>*args</code> or <code>**kwargs</code> parameter got <code>import-private-name</code>. Now all five annotation lists are read. Small, obvious FP fix in an optional extension. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs approved 8 December: green, primer no effect.',
+        'Merge (FP, 4.2.0 final).',
     ),
     11928: (
         'approve',
@@ -385,24 +406,17 @@ V = {
     ),
     11931: (
         'review',
-        'running',
+        'green',
         'confirmed',
-        "New (7 December), 58 lines by gracexnn for issue 9207 (Bug, FP, Import system, no other PR): a project file named <code>signal.py</code> or <code>http.py</code> got <code>unused-import enum</code> because astroid's module extenders inject imports into its locals. Imports not in the module body are now matched against the real imports of the file (walks the module once per such name). Test in <code>test_pylinter.py</code>, since it needs the file name. Related: astroid 3520 adds a <code>socket</code> extender, which would cause the same false positive for a local <code>socket.py</code>. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs approved 8 December.",
-        'When green, check the primer, review (FP, 4.3.0).',
+        "New (7 December), 58 lines by gracexnn for issue 9207 (Bug, FP, Import system, no other PR): a project file named <code>signal.py</code> or <code>http.py</code> got <code>unused-import enum</code> because astroid's module extenders inject imports into its locals. Imports not in the module body are now matched against the real imports of the file (walks the module once per such name). Test in <code>test_pylinter.py</code>, since it needs the file name. Related: astroid 3520 adds a <code>socket</code> extender, which would cause the same false positive for a local <code>socket.py</code>. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs approved 8 December: green, primer no effect.",
+        'Review (FP, 4.3.0).',
     ),
     11930: (
         'review',
-        'running',
+        'green',
         'confirmed',
-        "New (7 December), 35 lines by gracexnn for issue 10761 (FP, Lib specific, no other PR): <code>is_terminating_func</code> returned True if any inferred target was annotated <code>NoReturn</code>; now every inferred target must be (pyglet's GL loader returns either the native function or a <code>NoReturn</code> fallback). Side effect: an Uninferable among the targets now disables <code>unreachable</code> there (fewer messages). Reproduced with pyglet by the author. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs approved 8 December.",
-        'When green, check the primer, review (FP; 4.2.0 final if the primer is clean, else 4.3.0).',
-    ),
-    11934: (
-        'review',
-        'running',
-        'crash',
-        "New (7 December), 13 lines by qq2514568380 for fuzzing crash issue 11932 (<code>for GenericAlias.__getitem__ in _</code> then <code>for i in ChainMap</code>): astroid's metaclass attribute lookup raises <code>InferenceError</code> inside <code>_supports_protocol_method</code>; the PR treats it as 'method present'. Reasonable guard, but the test mocks a <code>ClassDef</code> instead of using the reproducer as a functional test, and the author ran no tests. The real bug is in astroid (<code>ClassDef.getattr</code> should not leak <code>InferenceError</code>). Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs approved 8 December.",
-        'When green, ask for a functional test with the reproducer instead of the mock (crash, 4.2.0 final if quick).',
+        "New (7 December), 35 lines by gracexnn for issue 10761 (FP, Lib specific, no other PR): <code>is_terminating_func</code> returned True if any inferred target was annotated <code>NoReturn</code>; now every inferred target must be (pyglet's GL loader returns either the native function or a <code>NoReturn</code> fallback). Side effect: an Uninferable among the targets now disables <code>unreachable</code> there (fewer messages). Reproduced with pyglet by the author. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs approved 8 December: green. Primer: 9 <code>unreachable</code> removed (astropy darkenergy.py, psycopg pq_ctypes.py: ctypes-loaded functions), none added.",
+        'Review the 9 removals (FP fix, 4.3.0: it changes when unreachable fires).',
     ),
     11923: (
         'review',
@@ -431,13 +445,6 @@ V = {
         'confirmed',
         'New (4 December), 130 lines by amritkang165 for issue 3506 (labelled Enhancement, Needs PR): <code>used-before-assignment</code> now reports comprehension conditions or iterables that read a target bound by a later <code>for</code> clause (<code>[x for x in data if y for y in data]</code>). New messages on existing code: wants a primer look. Diff read 4 December: no CI or config files, no risky calls, ASCII only. Runs approved 4 December: green, primer no effect (no new messages on the primer projects).',
         'Review (4.3.0: new messages).',
-    ),
-    11912: (
-        'author',
-        'question',
-        'crash',
-        'New (4 December), 36 lines by ppcvote, follow-up of #11672 (issue 9277): the standalone <code>symilar</code> command prints with plain <code>print()</code>, so it still crashes with UnicodeEncodeError when stdout cannot encode a duplicated line (cp950 Windows). Now writes with backslash/replace like the reporter. Diff read 4 December: no CI or config files, no risky calls, ASCII only. Runs approved 4 December. 5 December Vamsi031977 (reviewer) asked: when stdout has no <code>encoding</code>, the re-encode is skipped and <code>print</code> can still raise; fall back to UTF-8 and test an encoding-less stdout. Valid point.',
-        "Wait for the author's answer to the encoding-less stdout case.",
     ),
     11896: (
         'approve',
@@ -531,11 +538,11 @@ V = {
         "Approve the run, then review against the reasons 10903/11540 were closed.",
     ),
     11880: (
-        "approve",
-        "held",
-        "confirmed",
-        "New, 33 lines by Amorth (no issue): with <code>--reports=y</code> the Duplication table always shows 0 duplicated lines even when R0801 fires. Small fix in <code>symilar.py</code> plus unit test. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held.",
-        "Approve the run, then review: small.",
+        'review',
+        'running',
+        'confirmed',
+        'New, 33 lines by Amorth (no issue): with <code>--reports=y</code> the Duplication table always shows 0 duplicated lines even when R0801 fires. Small fix in <code>symilar.py</code> plus unit test. Diff read 29 November: no CI or config files, no risky calls, ASCII only. 8 December you rebased it and approved (bug from 2.12, #5074); the author pushed again at 08:47, which dismissed your approval. CI running.',
+        'When green, re-approve and merge (bug, 4.2.0 final).',
     ),
     11859: (
         "approve",
@@ -825,17 +832,11 @@ V = {
         "Approve the run, then review.",
     ),
     11744: (
-        "review",
-        "ready",
-        "confirmed",
-        "New, 200 lines by fly1d for issue 7003 (<em>Regression</em>, Needs PR): arguments after "
-        "<code>--</code> still went through option handling, so <code>pylint -- -example.py</code> "
-        "rejected the file and <code>pylint -- --version</code> printed the version. <code>Run</code> now "
-        "splits at the first <code>--</code> and hands the rest to <code>_config_initialization</code> as "
-        "<code>positional_args</code>, appended after option parsing (globbing and the <code>files</code> "
-        "override unchanged). 23 cases in <code>tests/config/test_argument_separator.py</code>. CI green, "
-        "primer no effect. Not run locally (untrusted code, sandbox refused).",
-        "Review: regression fix, small core change in <code>run.py</code>.",
+        'merge',
+        'red',
+        'confirmed',
+        'New, 200 lines by fly1d for issue 7003 (<em>Regression</em>, Needs PR): arguments after <code>--</code> still went through option handling, so <code>pylint -- -example.py</code> rejected the file and <code>pylint -- --version</code> printed the version. <code>Run</code> now splits at the first <code>--</code> and hands the rest to <code>_config_initialization</code> as <code>positional_args</code>, appended after option parsing (globbing and the <code>files</code> override unchanged). 23 cases in <code>tests/config/test_argument_separator.py</code>. CI green, primer no effect. Not run locally (untrusted code, sandbox refused). 8 December you pushed 3 commits (separator fix kept, unreachable removal, no crash on an empty <code>--enable</code>/<code>--disable</code>); all tests green. Only the <code>pylint</code> pre-commit job is red: R0801 between the Slice guards in <code>async_checker.py</code> and <code>typecheck.py</code>, both already on main. Main passed because the duplicate only shows when the hook puts both files in the same batch: a latent main problem, not this PR.',
+        "Merge for the 4.2.0 final (regression 7003); the R0801 is main's, fix it there by dropping one guard (see 11205).",
     ),
     11743: (
         'author',
@@ -911,16 +912,6 @@ V = {
         "lambda itself (positionally too, not only via <code>default=</code>), so it escapes the loop "
         "without W0640.",
         "Wait for the author.",
-    ),
-    11726: (
-        "review",
-        "ready",
-        "confirmed",
-        "94 lines by soodoku for issue 9937 (bug): <code>duplicate-code</code> printed the snippet of a "
-        "random copy (set ordered by <code>id()</code>), so the message changed between runs. Fix iterates "
-        "copies sorted, as <code>symilar</code> does. On 27 October the author isolated the "
-        "six-hash-seed subprocess test from the source checkout: all CI jobs green now, primer no effect.",
-        "Review; check the subprocess test is worth its runtime.",
     ),
     11725: (
         "approve",
@@ -2036,7 +2027,7 @@ RELEASE = {
             "pylint 4.2.0",
             "release",
             "Release pylint 4.2.0 (final)",
-            "b1 tagged and released 6 December (22:11), with #11926 (regression test); #11689 moved to 4.3.0. 7 December merged: #11935 (crash 11929), #11936 (spelling checker about 2x faster). "
+            "b1 tagged and released 6 December (22:11), with #11926 (regression test); #11689 moved to 4.3.0. 7 December merged: #11935 (crash 11929), #11936 (spelling checker about 2x faster). 8 December merged: #11912 (symilar crash), #11934 (crash 11932); #11726 closed. Left for the final: #11744 (regression 7003), #11880 (Duplication report), #11940 (FP). "
             "Cut the final around 9-10 December if no regression is reported against b0/b1: fixes and docs only "
             "in between (tbump, release PR, tag, GitHub release, merge-back). Move what is not merged to 4.2.1 "
             "(fixes) or 4.3.0 (features).",

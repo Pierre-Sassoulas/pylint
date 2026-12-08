@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-07",
+ "snapshot": "2026-12-08",
  "prs": [
   {
    "n": 2965,
@@ -17,8 +17,8 @@
    "size": 39,
    "created": "2026-02-16",
    "updated": "2026-10-08",
-   "ci": "failing",
-   "cifail": 14,
+   "ci": "green",
+   "cifail": 0,
    "links": [
     {
      "ref": "pylint-dev/pylint#10848",
@@ -2521,6 +2521,30 @@
       "False Positive 🦟",
       "Needs PR"
      ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3526,
+   "a": "akzarma",
+   "t": "Match namedtuple type-name coercion during inference",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 25,
+   "created": "2026-12-08",
+   "updated": "2026-12-08",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/astroid#3525",
+     "title": "`TypeError: NotImplemented should not be used in a boolean context` in namedtuple brain",
+     "state": "open",
+     "labels": [],
      "reactions": 0,
      "pr": false
     }

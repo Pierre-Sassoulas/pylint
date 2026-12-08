@@ -15162,15 +15162,6 @@
   ],
   "commit": "be56e9bce"
  },
- "11726": {
-  "date": "2026-10-27",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "017ac33a0"
- },
  "11728": {
   "date": "2026-10-23",
   "added": 17,
@@ -15335,13 +15326,13 @@
   "commit": "d90b7cb46"
  },
  "11744": {
-  "date": "2026-10-27",
+  "date": "2026-12-08",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "30341a070"
+  "commit": "3bb970f09"
  },
  "11751": {
   "date": "2026-10-28",
@@ -19206,15 +19197,6 @@
   ],
   "commit": "9caddc59f"
  },
- "11912": {
-  "date": "2026-12-04",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "f966c0e15"
- },
  "11913": {
   "date": "2026-12-05",
   "added": 0,
@@ -19426,5 +19408,116 @@
   "projects": {},
   "items": [],
   "commit": "43dccfd1c"
+ },
+ "11930": {
+  "date": "2026-12-08",
+  "added": 0,
+  "removed": 9,
+  "changed": 0,
+  "projects": {
+   "astropy": {
+    "added": 0,
+    "removed": 2,
+    "changed": 0
+   },
+   "psycopg": {
+    "added": 0,
+    "removed": 7,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "astropy",
+    "removed",
+    "unreachable",
+    "*Unreachable code*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "unreachable",
+    "*Unreachable code*"
+   ],
+   [
+    "psycopg",
+    "removed",
+    "unreachable",
+    "*Unreachable code*"
+   ],
+   [
+    "psycopg",
+    "removed",
+    "unreachable",
+    "*Unreachable code*"
+   ],
+   [
+    "psycopg",
+    "removed",
+    "unreachable",
+    "*Unreachable code*"
+   ],
+   [
+    "psycopg",
+    "removed",
+    "unreachable",
+    "*Unreachable code*"
+   ],
+   [
+    "psycopg",
+    "removed",
+    "unreachable",
+    "*Unreachable code*"
+   ],
+   [
+    "psycopg",
+    "removed",
+    "unreachable",
+    "*Unreachable code*"
+   ],
+   [
+    "psycopg",
+    "removed",
+    "unreachable",
+    "*Unreachable code*"
+   ]
+  ],
+  "commit": "649752889"
+ },
+ "11931": {
+  "date": "2026-12-08",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "7cf000b67"
+ },
+ "11938": {
+  "date": "2026-12-08",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "ae375a491"
+ },
+ "11940": {
+  "date": "2026-12-08",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "33745b057"
+ },
+ "11943": {
+  "date": "2026-12-08",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "4b019fc63"
  }
 }
