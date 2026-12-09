@@ -1,24 +1,4 @@
 {
  "astroid": {},
- "pylint": {
-  "11955": {
-   "kind": "issue",
-   "labels": [
-    "False Positive 🦟",
-    "Needs reproduction :mag:"
-   ]
-  },
-  "11956": {
-   "kind": "pr",
-   "labels": [
-    "Bug :beetle:"
-   ]
-  },
-  "11958": {
-   "kind": "pr",
-   "labels": [
-    "False Positive 🦟"
-   ]
-  }
- }
+ "pylint": {}
 }
