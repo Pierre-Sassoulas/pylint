@@ -1,23 +1,4 @@
 {
  "astroid": {},
- "pylint": {
-  "11945": {
-   "kind": "pr",
-   "labels": [
-    "Crash 💥"
-   ]
-  },
-  "11951": {
-   "kind": "pr",
-   "labels": [
-    "False Positive 🦟"
-   ]
-  },
-  "11953": {
-   "kind": "pr",
-   "labels": [
-    "Enhancement ✨"
-   ]
-  }
- }
+ "pylint": {}
 }
