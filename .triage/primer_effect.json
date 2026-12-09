@@ -3385,13 +3385,13 @@
   "commit": "ae0604257"
  },
  "10953": {
-  "date": "2026-12-04",
+  "date": "2026-12-09",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "f30b26d8f"
+  "commit": "9269920bd"
  },
  "10962": {
   "date": "2026-04-10",
@@ -9262,24 +9262,14 @@
   "commit": "db74b1f75"
  },
  "11458": {
-  "date": "2026-09-24",
-  "added": 5,
-  "removed": 1,
-  "changed": 12,
+  "date": "2026-12-09",
+  "added": 1,
+  "removed": 0,
+  "changed": 0,
   "projects": {
    "ansible": {
     "added": 1,
     "removed": 0,
-    "changed": 0
-   },
-   "astropy": {
-    "added": 3,
-    "removed": 0,
-    "changed": 12
-   },
-   "music21": {
-    "added": 1,
-    "removed": 1,
     "changed": 0
    }
   },
@@ -9289,111 +9279,9 @@
     "added",
     "subprocess-popen-preexec-fn",
     "*Using preexec_fn keyword which may be unsafe in the presence of threads*"
-   ],
-   [
-    "astropy",
-    "changed",
-    "too-many-ancestors",
-    "message: `Too many ancestors (28/7)` → `Too many ancestors (23/7)`"
-   ],
-   [
-    "astropy",
-    "changed",
-    "unused-argument",
-    "confidence: `INFERENCE` → `INFERENCE_FAILURE`"
-   ],
-   [
-    "astropy",
-    "changed",
-    "too-many-ancestors",
-    "message: `Too many ancestors (32/7)` → `Too many ancestors (27/7)`"
-   ],
-   [
-    "astropy",
-    "changed",
-    "too-many-ancestors",
-    "message: `Too many ancestors (23/7)` → `Too many ancestors (24/7)`"
-   ],
-   [
-    "astropy",
-    "changed",
-    "unused-argument",
-    "confidence: `INFERENCE_FAILURE` → `INFERENCE`"
-   ],
-   [
-    "astropy",
-    "changed",
-    "invalid-name",
-    "confidence: `INFERENCE_FAILURE` → `INFERENCE`"
-   ],
-   [
-    "astropy",
-    "changed",
-    "too-many-ancestors",
-    "message: `Too many ancestors (27/7)` → `Too many ancestors (29/7)`"
-   ],
-   [
-    "astropy",
-    "changed",
-    "too-many-ancestors",
-    "message: `Too many ancestors (24/7)` → `Too many ancestors (23/7)`"
-   ],
-   [
-    "astropy",
-    "changed",
-    "too-many-ancestors",
-    "message: `Too many ancestors (28/7)` → `Too many ancestors (27/7)`"
-   ],
-   [
-    "astropy",
-    "changed",
-    "too-many-ancestors",
-    "message: `Too many ancestors (21/7)` → `Too many ancestors (26/7)`"
-   ],
-   [
-    "astropy",
-    "changed",
-    "unused-argument",
-    "confidence: `INFERENCE` → `INFERENCE_FAILURE`"
-   ],
-   [
-    "astropy",
-    "changed",
-    "too-many-ancestors",
-    "message: `Too many ancestors (29/7)` → `Too many ancestors (28/7)`"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Instance of 'ndarray' has no 'mask' member*"
-   ],
-   [
-    "astropy",
-    "added",
-    "attribute-defined-outside-init",
-    "*Attribute 'lineno' defined outside __init__*"
-   ],
-   [
-    "astropy",
-    "added",
-    "attribute-defined-outside-init",
-    "*Attribute 'lexpos' defined outside __init__*"
-   ],
-   [
-    "music21",
-    "added",
-    "invalid-name",
-    "*Attribute name \"id\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
-   ],
-   [
-    "music21",
-    "removed",
-    "invalid-name",
-    "*Attribute name \"id\" doesn't conform to '[a-z_][A-Za-z0-9_]{2,30}$' pattern*"
    ]
   ],
-  "commit": "4f61a8db0"
+  "commit": "7c7230b9e"
  },
  "11461": {
   "date": "2026-10-09",
@@ -16395,28 +16283,6 @@
   ],
   "commit": "943a55857"
  },
- "11821": {
-  "date": "2026-11-14",
-  "added": 0,
-  "removed": 1,
-  "changed": 0,
-  "projects": {
-   "astropy": {
-    "added": 0,
-    "removed": 1,
-    "changed": 0
-   }
-  },
-  "items": [
-   [
-    "astropy",
-    "removed",
-    "no-member",
-    "*Instance of 'ndarray' has no 'mask' member*"
-   ]
-  ],
-  "commit": "a9b57ff41"
- },
  "11823": {
   "date": "2026-11-14",
   "added": 7,
@@ -16520,13 +16386,13 @@
   "commit": "ab8b9a957"
  },
  "11832": {
-  "date": "2026-12-03",
+  "date": "2026-12-09",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "2c15976dd"
+  "commit": "276c11a4f"
  },
  "11835": {
   "date": "2026-11-17",
@@ -16693,15 +16559,6 @@
    ]
   ],
   "commit": "cfb3b48e7"
- },
- "11863": {
-  "date": "2026-12-03",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "27d2cd20e"
  },
  "11870": {
   "date": "2026-11-24",
@@ -19493,24 +19350,6 @@
   "items": [],
   "commit": "4b019fc63"
  },
- "11945": {
-  "date": "2026-12-09",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "9683644ed"
- },
- "11947": {
-  "date": "2026-12-09",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "884c3a188"
- },
  "11949": {
   "date": "2026-12-09",
   "added": 3,
@@ -19552,6 +19391,91 @@
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "5eba2c644"
+  "commit": "8677ba396"
+ },
+ "11958": {
+  "date": "2026-12-09",
+  "added": 0,
+  "removed": 9,
+  "changed": 0,
+  "projects": {
+   "astropy": {
+    "added": 0,
+    "removed": 6,
+    "changed": 0
+   },
+   "pandas": {
+    "added": 0,
+    "removed": 1,
+    "changed": 0
+   },
+   "pytest": {
+    "added": 0,
+    "removed": 1,
+    "changed": 0
+   },
+   "sentry": {
+    "added": 0,
+    "removed": 1,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "astropy",
+    "removed",
+    "unbalanced-tuple-unpacking",
+    "*Possible unbalanced tuple unpacking with sequence defined at line 275: left side has 4 labels, right side has 0 values*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "unbalanced-tuple-unpacking",
+    "*Possible unbalanced tuple unpacking with sequence defined at line 410 of astropy.wcs.wcsapi.high_level_api: left side has 1 label, right side has 0 values*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "unbalanced-tuple-unpacking",
+    "*Possible unbalanced tuple unpacking with sequence defined at line 410 of astropy.wcs.wcsapi.high_level_api: left side has 2 labels, right side has 0 values*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "unbalanced-tuple-unpacking",
+    "*Possible unbalanced tuple unpacking with sequence defined at line 410 of astropy.wcs.wcsapi.high_level_api: left side has 2 labels, right side has 0 values*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "unbalanced-tuple-unpacking",
+    "*Possible unbalanced tuple unpacking with sequence defined at line 321 of astropy.wcs.wcsapi.high_level_api: left side has 1 label, right side has 0 values*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "unbalanced-tuple-unpacking",
+    "*Possible unbalanced tuple unpacking with sequence defined at line 410 of astropy.wcs.wcsapi.high_level_api: left side has 1 label, right side has 0 values*"
+   ],
+   [
+    "pandas",
+    "removed",
+    "unbalanced-tuple-unpacking",
+    "*Possible unbalanced tuple unpacking with sequence defined at line 1505: left side has 6 labels, right side has 0 values*"
+   ],
+   [
+    "pytest",
+    "removed",
+    "unbalanced-tuple-unpacking",
+    "*Possible unbalanced tuple unpacking with sequence defined at line 682: left side has 5 labels, right side has 0 values*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "unbalanced-tuple-unpacking",
+    "*Possible unbalanced tuple unpacking with sequence defined at line 1459: left side has 1 label, right side has 0 values*"
+   ]
+  ],
+  "commit": "8b80771d5"
  }
 }
