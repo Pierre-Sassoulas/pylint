@@ -262,11 +262,11 @@ V = {
         "Wait for Julfried; #11789 follows it.",
     ),
     11826: (
-        'approve',
-        'held',
+        'review',
+        'running',
         'confirmed',
-        'New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, "List of rules requiring file traversal"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the \'pylint features\' page; you asked for a human-written rework that fits the whole documentation. 8 December 09:05 the author reworked it: features-page link removed, guidance moved next to the cyclic-import and duplicate-code message details, the run and FAQ pages (+44/-2, 5 .rst files, plus a fragment). Diff read 8 December: docs only, no risky content. Runs held again after the push.',
-        'Approve the run, then re-review the rework (docs, 4.2.0 final if good).',
+        'New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, "List of rules requiring file traversal"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the \'pylint features\' page; you asked for a human-written rework that fits the whole documentation. 8 December 09:05 the author reworked it: features-page link removed, guidance moved next to the cyclic-import and duplicate-code message details, the run and FAQ pages (+44/-2, 5 .rst files, plus a fragment). Diff read 8 December: docs only, no risky content. Runs held again after the push. Runs approved 9 December.',
+        'Review once green (docs, 4.2.0 final).',
     ),
     11833: (
         "review",
@@ -361,11 +361,11 @@ V = {
     ),
     # ---- approve the workflow run ----------------------------------------
     11950: (
-        'approve',
-        'held',
+        'review',
+        'running',
         'confirmed',
-        'New (9 December), 23/-10 lines by afiffathin31 (first PR), refs issue 9215: help text, option reference and the docparams guide now say <code>no-docstring-rgx</code> also skips the docparams checks (the default <code>^_</code> hides <code>__init__</code>). Docs plus an option help string. Diff read 9 December: no risky content. Runs held.',
-        'Approve the run, then review (docs, 4.2.0 final if quick).',
+        'New (9 December), 23/-10 lines by afiffathin31 (first PR), refs issue 9215: help text, option reference and the docparams guide now say <code>no-docstring-rgx</code> also skips the docparams checks (the default <code>^_</code> hides <code>__init__</code>). Docs plus an option help string. Diff read 9 December: no risky content. Runs held. Runs approved 9 December.',
+        'Review once green (docs, 4.2.0 final).',
     ),
     11949: (
         'approve',
@@ -382,18 +382,18 @@ V = {
         'Approve the run, check the primer, review (FP, 4.3.0).',
     ),
     11947: (
-        'approve',
-        'held',
+        'merge',
+        'running',
         'crash',
-        'New (8 December), 21 lines by gyanu2507 (first PR) for fuzzing crash issue 11946 (<code>object.x, _ = foo</code> then <code>object._a</code> in a class body): <code>_is_attribute_property</code> caught only <code>NotFoundError</code> from <code>klass.getattr()</code>; the metaclass lookup raises <code>InferenceError</code>, which crashed <code>protected-access</code>. Now returns False, like the uninferable case below it. Same shape as merged 11934. Regression test with the reproducer. Diff read 9 December: no CI or config files, no risky calls, ASCII only. Runs held.',
-        'Approve the run, then merge if green (crash, 4.2.0 final).',
+        'New (8 December), 21 lines by gyanu2507 (first PR) for fuzzing crash issue 11946 (<code>object.x, _ = foo</code> then <code>object._a</code> in a class body): <code>_is_attribute_property</code> caught only <code>NotFoundError</code> from <code>klass.getattr()</code>; the metaclass lookup raises <code>InferenceError</code>, which crashed <code>protected-access</code>. Now returns False, like the uninferable case below it. Same shape as merged 11934. Regression test with the reproducer. Diff read 9 December: no CI or config files, no risky calls, ASCII only. Runs held. Runs approved 9 December.',
+        'Merge when green (crash, 4.2.0 final).',
     ),
     11945: (
-        'approve',
-        'held',
+        'merge',
+        'running',
         'crash',
-        'New (8 December), 18 lines by driftwright (also astroid 3527, 3528) for fuzzing crash issue 11944: <code>super(T, ...)</code> with a PEP 695 <code>type</code>-statement TypeVar gives a <code>Super</code> whose <code>name</code> is an <code>AssignName</code>, so <code>re.match</code> on <code>mixin-class-rgx</code> raised TypeError in <code>no-member</code>. Now only a str name is used. Functional test, min_pyver 3.12. Diff read 8 December: no CI or config files, no risky calls, ASCII only. Runs held.',
-        'Approve the run, then merge if green (crash, 4.2.0 final).',
+        'New (8 December), 18 lines by driftwright (also astroid 3527, 3528) for fuzzing crash issue 11944: <code>super(T, ...)</code> with a PEP 695 <code>type</code>-statement TypeVar gives a <code>Super</code> whose <code>name</code> is an <code>AssignName</code>, so <code>re.match</code> on <code>mixin-class-rgx</code> raised TypeError in <code>no-member</code>. Now only a str name is used. Functional test, min_pyver 3.12. Diff read 8 December: no CI or config files, no risky calls, ASCII only. Runs held. Runs approved 9 December.',
+        'Merge when green (crash, 4.2.0 final).',
     ),
     11942: (
         'approve',
