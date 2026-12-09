@@ -1,6 +1,7 @@
 Fix a crash in ``not-async-context-manager`` when a ``TypeVar`` is used in an
 ``async with`` statement, as was already done for ``with``. ``raising-bad-type``
 now names a raised ``TypeVar`` as ``TypeVar`` instead of printing the internal
-node that defines it.
+node that defines it, and ``not-context-manager`` names a method such as
+``"apple".upper`` by its name instead of ``instancemethod``.
 
 Refs #11510

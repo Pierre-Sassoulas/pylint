@@ -136,3 +136,6 @@ with not_context_manager(): # [not-context-manager]
 
 with slice(None): # [not-context-manager]
     pass
+
+with "apple".upper: # [not-context-manager]
+    pass

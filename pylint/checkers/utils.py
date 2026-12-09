@@ -1493,23 +1493,14 @@ def has_known_bases(
 def inferred_display_name(inferred: SuccessfulInferenceResult) -> str:
     """Return a name for ``inferred`` that is safe to show in a message.
 
-    Only read ``name`` from nodes known to define it as a string. Builtin values
-    such as ``Const`` or ``List`` are instances, so they have the name of their
-    class. Other inferred results either have no ``name`` or one that is not a
-    string (e.g. a ``TypeVar`` bound by a ``type`` statement has an
-    ``AssignName``), so fall back to the inferred type's name.
+    Only read ``name`` from nodes known to define it as a string: scopes such
+    as classes, functions and modules, slices, and proxies such as instances
+    or bound methods, which take the name of what they stand for. Other
+    inferred results either have no ``name`` or one that is not a string (e.g.
+    a ``TypeVar`` bound by a ``type`` statement has an ``AssignName``), so fall
+    back to the inferred type's name.
     """
-    if isinstance(
-        inferred,
-        (
-            nodes.ClassDef,
-            nodes.FunctionDef,
-            nodes.Lambda,
-            nodes.Module,
-            nodes.Slice,
-            bases.BaseInstance,
-        ),
-    ):
+    if isinstance(inferred, (nodes.LocalsDictNodeNG, nodes.Slice, bases.Proxy)):
         name: str = inferred.name
     else:
         name = inferred.pytype().rsplit(".", 1)[-1]
