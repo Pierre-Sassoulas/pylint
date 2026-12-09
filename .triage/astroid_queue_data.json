@@ -2119,9 +2119,9 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 85,
+   "size": 88,
    "created": "2026-11-25",
-   "updated": "2026-11-29",
+   "updated": "2026-12-09",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [

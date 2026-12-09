@@ -202,10 +202,10 @@ V = {
     ),
     11205: (
         'review',
-        'yours',
+        'rebase',
         'confirmed',
-        "Issue 7572 (enhancement, Good first issue): pyreverse <code>--theme</code> option for dark-mode diagrams. 2 December you pushed your follow-ups (6388fd163): Mermaid frontmatter at the current indent, default dot output byte-identical to before, and a revert of the author's shared <code>get_inferred_name</code> helper. Only the <code>pylint</code> job is red: R0801 similar lines, the duplicated Slice-name guard in async_checker/typecheck. #11817 (astroid 4.4.1) merged 2 December and closed 11609, so the guard is no longer needed. Milestone 4.3.0.",
-        'Merge main in, drop the duplicated guard (astroid 4.4.1 gives every inferred result a name path), push; then approve.',
+        "Issue 7572 (enhancement, Good first issue): pyreverse <code>--theme</code> option for dark-mode diagrams. 2 December you pushed your follow-ups (6388fd163): Mermaid frontmatter at the current indent, default dot output byte-identical to before, and a revert of the author's shared <code>get_inferred_name</code> helper. Only the <code>pylint</code> job is red: R0801 similar lines, the duplicated Slice-name guard in async_checker/typecheck. #11817 (astroid 4.4.1) merged 2 December and closed 11609, so the guard is no longer needed. Milestone 4.3.0. 9 December main merged #11952 (shared context-manager name fallback), which removes the duplicated Slice guard: the latent R0801 is gone on main.",
+        'Rebase on main (R0801 fixed there), then merge.',
     ),
     11654: (
         "review",
@@ -263,10 +263,10 @@ V = {
     ),
     11826: (
         'review',
-        'running',
+        'green',
         'confirmed',
-        'New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, "List of rules requiring file traversal"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the \'pylint features\' page; you asked for a human-written rework that fits the whole documentation. 8 December 09:05 the author reworked it: features-page link removed, guidance moved next to the cyclic-import and duplicate-code message details, the run and FAQ pages (+44/-2, 5 .rst files, plus a fragment). Diff read 8 December: docs only, no risky content. Runs held again after the push. Runs approved 9 December.',
-        'Review once green (docs, 4.2.0 final).',
+        'New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, "List of rules requiring file traversal"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the \'pylint features\' page; you asked for a human-written rework that fits the whole documentation. 8 December 09:05 the author reworked it: features-page link removed, guidance moved next to the cyclic-import and duplicate-code message details, the run and FAQ pages (+44/-2, 5 .rst files, plus a fragment). Diff read 8 December: docs only, no risky content. Runs held again after the push. Runs approved 9 December. Green 9 December.',
+        'Review, merge (docs, 4.2.0 final).',
     ),
     11833: (
         "review",
@@ -360,12 +360,26 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11953: (
+        'approve',
+        'held',
+        'feature',
+        'New (9 December), +111/-17 by s-pace for issue 9873: new <code>implicit-reimport</code> (W0417) for <code>import a</code> in the same block as <code>import a.b</code> (which already binds <code>a</code>). Removes 9 such imports in pylint itself (touches async_checker, typecheck, variables, pylinter, ...), disables it in tests importing on purpose. Arguable: <code>import a</code> next to <code>import a.b</code> is often written on purpose for clarity; style message, wants a primer look and a naming/category opinion. Diff read 9 December: <code>urllib</code> only in the functional test, no CI or config files, ASCII only. Runs held. New check: 4.3.0.',
+        'Approve the run, check the primer, review (4.3.0).',
+    ),
+    11951: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (9 December), +64/-26 by NieZhuZhu for issue 7853 (FP): <code>assignment-from-none</code>/<code>assignment-from-no-return</code> were decided on the first inferred call target; with a conditional picking between a function returning None and one returning a value, it warned. Now checks every inferred target and warns only when all agree. Removes false positives. Diff read 9 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, review (FP, 4.3.0).',
+    ),
     11950: (
         'review',
-        'running',
+        'green',
         'confirmed',
-        'New (9 December), 23/-10 lines by afiffathin31 (first PR), refs issue 9215: help text, option reference and the docparams guide now say <code>no-docstring-rgx</code> also skips the docparams checks (the default <code>^_</code> hides <code>__init__</code>). Docs plus an option help string. Diff read 9 December: no risky content. Runs held. Runs approved 9 December.',
-        'Review once green (docs, 4.2.0 final).',
+        'New (9 December), 23/-10 lines by afiffathin31 (first PR), refs issue 9215: help text, option reference and the docparams guide now say <code>no-docstring-rgx</code> also skips the docparams checks (the default <code>^_</code> hides <code>__init__</code>). Docs plus an option help string. Diff read 9 December: no risky content. Runs held. Runs approved 9 December. Green 9 December.',
+        'Review, merge (docs, 4.2.0 final if quick).',
     ),
     11949: (
         'approve',
@@ -382,18 +396,18 @@ V = {
         'Approve the run, check the primer, review (FP, 4.3.0).',
     ),
     11947: (
-        'merge',
-        'running',
+        'author',
+        'red',
         'crash',
-        'New (8 December), 21 lines by gyanu2507 (first PR) for fuzzing crash issue 11946 (<code>object.x, _ = foo</code> then <code>object._a</code> in a class body): <code>_is_attribute_property</code> caught only <code>NotFoundError</code> from <code>klass.getattr()</code>; the metaclass lookup raises <code>InferenceError</code>, which crashed <code>protected-access</code>. Now returns False, like the uninferable case below it. Same shape as merged 11934. Regression test with the reproducer. Diff read 9 December: no CI or config files, no risky calls, ASCII only. Runs held. Runs approved 9 December.',
-        'Merge when green (crash, 4.2.0 final).',
+        "New (8 December), 21 lines by gyanu2507 (first PR) for fuzzing crash issue 11946 (<code>object.x, _ = foo</code> then <code>object._a</code> in a class body): <code>_is_attribute_property</code> caught only <code>NotFoundError</code> from <code>klass.getattr()</code>; the metaclass lookup raises <code>InferenceError</code>, which crashed <code>protected-access</code>. Now returns False, like the uninferable case below it. Same shape as merged 11934. Regression test with the reproducer. Diff read 9 December: no CI or config files, no risky calls, ASCII only. Runs held. Runs approved 9 December. 9 December runs approved: <code>string_formatting</code> fails on every Python (line 135 <code>missing-format-attribute</code> gone). Cause is the new test, not the fix: <code>object.x, _ = foo</code> adds an attribute to the shared builtins <code>object</code> ClassDef in astroid's cache, so later tests see <code>int.x</code>. The test must not mutate a builtin (use a local class with a metaclass, or a module-level name).",
+        'Post the test-pollution comment; merge when green (crash, 4.2.0 final if fixed in time).',
     ),
     11945: (
         'merge',
-        'running',
+        'green',
         'crash',
-        'New (8 December), 18 lines by driftwright (also astroid 3527, 3528) for fuzzing crash issue 11944: <code>super(T, ...)</code> with a PEP 695 <code>type</code>-statement TypeVar gives a <code>Super</code> whose <code>name</code> is an <code>AssignName</code>, so <code>re.match</code> on <code>mixin-class-rgx</code> raised TypeError in <code>no-member</code>. Now only a str name is used. Functional test, min_pyver 3.12. Diff read 8 December: no CI or config files, no risky calls, ASCII only. Runs held. Runs approved 9 December.',
-        'Merge when green (crash, 4.2.0 final).',
+        'New (8 December), 18 lines by driftwright (also astroid 3527, 3528) for fuzzing crash issue 11944: <code>super(T, ...)</code> with a PEP 695 <code>type</code>-statement TypeVar gives a <code>Super</code> whose <code>name</code> is an <code>AssignName</code>, so <code>re.match</code> on <code>mixin-class-rgx</code> raised TypeError in <code>no-member</code>. Now only a str name is used. Functional test, min_pyver 3.12. Diff read 8 December: no CI or config files, no risky calls, ASCII only. Runs held. Runs approved 9 December. 9 December runs approved: all green except CodSpeed walltime (-1.14%, noise); primer no effect.',
+        'Merge (crash, 4.2.0 final).',
     ),
     11942: (
         'approve',
@@ -422,13 +436,6 @@ V = {
         'confirmed',
         'New (7 December), 26 lines by shashank11yadav (also 11879) for issue 11937 (own report, no other PR): the deprecation table listed <code>unittest.makeSuite</code>/<code>findTestCases</code>/<code>getTestCaseNames</code> but inferred qnames are <code>unittest.loader.*</code>, so <code>deprecated-method</code> never fired. Fixes the qnames, functional test limited to Python 3.11-3.12. New messages (FN): 4.3.0. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs approved 8 December: green, primer no effect.',
         'Merge (FN, 4.3.0 milestone).',
-    ),
-    11940: (
-        'merge',
-        'green',
-        'confirmed',
-        'New (7 December), 37 lines by seths10 (first PR) for issue 11939 (opened the same day by adamtheturtle, no other PR): the <code>private_import</code> extension only counted annotations of regular parameters as type-annotation uses, so a private import annotating a positional-only, keyword-only, <code>*args</code> or <code>**kwargs</code> parameter got <code>import-private-name</code>. Now all five annotation lists are read. Small, obvious FP fix in an optional extension. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs approved 8 December: green, primer no effect.',
-        'Merge (FP, 4.2.0 final).',
     ),
     11928: (
         'approve',
@@ -856,13 +863,6 @@ V = {
         "only <code>frame.body</code> was scanned. Now <code>nodes_of_class(nodes.Nonlocal)</code> skipping "
         "nested functions, lambdas and classes. Not run locally.",
         "Approve the run, then review.",
-    ),
-    11744: (
-        'merge',
-        'red',
-        'confirmed',
-        "New, 200 lines by fly1d for issue 7003 (<em>Regression</em>, Needs PR): arguments after <code>--</code> still went through option handling, so <code>pylint -- -example.py</code> rejected the file and <code>pylint -- --version</code> printed the version. <code>Run</code> now splits at the first <code>--</code> and hands the rest to <code>_config_initialization</code> as <code>positional_args</code>, appended after option parsing (globbing and the <code>files</code> override unchanged). 23 cases in <code>tests/config/test_argument_separator.py</code>. CI green, primer no effect. Not run locally (untrusted code, sandbox refused). 8 December you pushed 3 commits (separator fix kept, unreachable removal, no crash on an empty <code>--enable</code>/<code>--disable</code>); all tests green. Only the <code>pylint</code> pre-commit job is red: R0801 between the Slice guards in <code>async_checker.py</code> and <code>typecheck.py</code>, both already on main. Main passed because the duplicate only shows when the hook puts both files in the same batch: a latent main problem, not this PR. 8 December 10:32 you approved; 10:36 you pushed again. Still only the <code>pylint</code> pre-commit job red, same R0801 between the Slice guards of async_checker.py and typecheck.py (main's latent duplicate).",
-        'Merge (regression 7003, 4.2.0 final); fix the R0801 on main separately.',
     ),
     11743: (
         'author',
@@ -2053,8 +2053,7 @@ RELEASE = {
             "pylint 4.2.0",
             "release",
             "Release pylint 4.2.0 (final)",
-            "b1 tagged and released 6 December (22:11), with #11926 (regression test); #11689 moved to 4.3.0. 7 December merged: #11935 (crash 11929), #11936 (spelling checker about 2x faster). 8 December merged: #11912 (symilar crash), #11934 (crash 11932); #11726 closed. #11880 merged later that day. Left for the final (9 December): #11744 (regression 7003, approved), #11945 (crash 11944) and #11947 (crash 11946) with runs held, #11940 (FP, green), #11826 (docs rework, runs held). "
-            "Cut the final around 9-10 December if no regression is reported against b0/b1: fixes and docs only "
+            "b1 tagged and released 6 December (22:11), with #11926 (regression test); #11689 moved to 4.3.0. 7 December merged: #11935 (crash 11929), #11936 (spelling checker about 2x faster). 8 December merged: #11912 (symilar crash), #11934 (crash 11932); #11726 closed. #11880 merged later that day. 9 December merged: #11940 (FP), #11744 (regression 7003), #11952 (R0801 guard dedupe), #11954 (import cycle order). Left for the final: #11945 (crash 11944, green), #11947 (crash 11946, red from a test polluting builtins <code>object</code>), #11826 and #11950 (docs, green). Cut the final around 9-10 December if no regression is reported against b0/b1: fixes and docs only "
             "in between (tbump, release PR, tag, GitHub release, merge-back). Move what is not merged to 4.2.1 "
             "(fixes) or 4.3.0 (features).",
             "after b1 the final takes fixes only.",
