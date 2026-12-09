@@ -1493,10 +1493,11 @@ def has_known_bases(
 def inferred_display_name(inferred: SuccessfulInferenceResult) -> str:
     """Return a name for ``inferred`` that is safe to show in a message.
 
-    Only read ``name`` from nodes known to define it; any other inferred result
-    (e.g. a ``Slice`` from ``slice(...)``) has no ``name``, so fall back to the
-    inferred type's name to keep the message informative without risking an
-    ``AttributeError``.
+    Only read ``name`` from nodes known to define it as a string. Builtin values
+    such as ``Const`` or ``List`` are instances, so they have the name of their
+    class. Other inferred results either have no ``name`` or one that is not a
+    string (e.g. a ``TypeVar`` bound by a ``type`` statement has an
+    ``AssignName``), so fall back to the inferred type's name.
     """
     if isinstance(
         inferred,
@@ -1505,6 +1506,7 @@ def inferred_display_name(inferred: SuccessfulInferenceResult) -> str:
             nodes.FunctionDef,
             nodes.Lambda,
             nodes.Module,
+            nodes.Slice,
             bases.BaseInstance,
         ),
     ):

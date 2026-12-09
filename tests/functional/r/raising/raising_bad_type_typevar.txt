@@ -1,0 +1,1 @@
+raising-bad-type:5:4:5:11:raise_typevar:Raising TypeVar while only classes or instances are allowed:INFERENCE
