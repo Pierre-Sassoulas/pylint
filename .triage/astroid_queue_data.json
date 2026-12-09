@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-08",
+ "snapshot": "2026-12-09",
  "prs": [
   {
    "n": 2965,
@@ -2545,6 +2545,59 @@
      "title": "`TypeError: NotImplemented should not be used in a boolean context` in namedtuple brain",
      "state": "open",
      "labels": [],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3527,
+   "a": "driftwright",
+   "t": "Infer builtin in-place operators to the instance itself",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 55,
+   "created": "2026-12-08",
+   "updated": "2026-12-08",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#10031",
+     "title": "False-positive E1101 (no-member) inheriting from `set[int]`",
+     "state": "open",
+     "labels": [
+      "False Positive 🦟",
+      "Needs PR"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3528,
+   "a": "driftwright",
+   "t": "Keep the instance when the value passed to a builtin __new__ cannot be inferred",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 26,
+   "created": "2026-12-08",
+   "updated": "2026-12-08",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#8876",
+     "title": "False positive `E1101` when inheriting from tuple and using sorted function inside __new__ dunder",
+     "state": "open",
+     "labels": [
+      "False Positive 🦟"
+     ],
      "reactions": 0,
      "pr": false
     }

@@ -178,13 +178,11 @@ V = {
         "Review; ask for isinstance and a narrower condition.",
     ),
     11660: (
-        "review",
-        "ready",
-        "confirmed",
-        "281 lines by agustin18 for issue 9642 (FN): <code>possibly-used-before-assignment</code> "
-        "missed a name defined only in a loop body that may never run. Pushed 18 October: full "
-        "patch coverage now, 43/43 green, primer clean.",
-        "Review.",
+        'review',
+        'ready',
+        'confirmed',
+        '281 lines by agustin18 for issue 9642 (FN): <code>possibly-used-before-assignment</code> missed a name defined only in a loop body that may never run. Pushed 18 October: full patch coverage now, 43/43 green, primer clean. 9 December the author pushed again (02:12): still green, primer no effect.',
+        'Review.',
     ),
     11461: (
         "review",
@@ -362,6 +360,34 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11950: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (9 December), 23/-10 lines by afiffathin31 (first PR), refs issue 9215: help text, option reference and the docparams guide now say <code>no-docstring-rgx</code> also skips the docparams checks (the default <code>^_</code> hides <code>__init__</code>). Docs plus an option help string. Diff read 9 December: no risky content. Runs held.',
+        'Approve the run, then review (docs, 4.2.0 final if quick).',
+    ),
+    11949: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (9 December), 48 lines by fonsecajohn (merged 11920, 11926; also 11941, 11943) for issue 8213: <code>isinstance(0, list[int])</code> raises TypeError at runtime but astroid infers <code>list[int]</code> to the plain class, so <code>isinstance-second-argument-not-valid-type</code> stayed silent; a subscript whose value infers to a class is now invalid. New messages: check the primer. Diff read 9 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, check the primer, review (FN, 4.3.0).',
+    ),
+    11948: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (8 December), 64/-32 lines by fitzss (first PR) for issue 9118: with <code>logging-format-style=new</code>, a <code>%</code>-style message (or <code>{}</code> under <code>old</code>) parses to zero placeholders, so <code>logging-too-many-args</code> fired. When the configured style finds none, the other style is tried. Trade-off: a real mismatch in a mixed codebase may now go unreported. Diff read 9 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, check the primer, review (FP, 4.3.0).',
+    ),
+    11947: (
+        'approve',
+        'held',
+        'crash',
+        'New (8 December), 21 lines by gyanu2507 (first PR) for fuzzing crash issue 11946 (<code>object.x, _ = foo</code> then <code>object._a</code> in a class body): <code>_is_attribute_property</code> caught only <code>NotFoundError</code> from <code>klass.getattr()</code>; the metaclass lookup raises <code>InferenceError</code>, which crashed <code>protected-access</code>. Now returns False, like the uninferable case below it. Same shape as merged 11934. Regression test with the reproducer. Diff read 9 December: no CI or config files, no risky calls, ASCII only. Runs held.',
+        'Approve the run, then merge if green (crash, 4.2.0 final).',
+    ),
     11945: (
         'approve',
         'held',
@@ -2027,7 +2053,7 @@ RELEASE = {
             "pylint 4.2.0",
             "release",
             "Release pylint 4.2.0 (final)",
-            "b1 tagged and released 6 December (22:11), with #11926 (regression test); #11689 moved to 4.3.0. 7 December merged: #11935 (crash 11929), #11936 (spelling checker about 2x faster). 8 December merged: #11912 (symilar crash), #11934 (crash 11932); #11726 closed. #11880 merged later that day. Left for the final: #11744 (regression 7003, approved), #11945 (crash 11944, runs held), #11940 (FP), #11826 (docs rework). "
+            "b1 tagged and released 6 December (22:11), with #11926 (regression test); #11689 moved to 4.3.0. 7 December merged: #11935 (crash 11929), #11936 (spelling checker about 2x faster). 8 December merged: #11912 (symilar crash), #11934 (crash 11932); #11726 closed. #11880 merged later that day. Left for the final (9 December): #11744 (regression 7003, approved), #11945 (crash 11944) and #11947 (crash 11946) with runs held, #11940 (FP, green), #11826 (docs rework, runs held). "
             "Cut the final around 9-10 December if no regression is reported against b0/b1: fixes and docs only "
             "in between (tbump, release PR, tag, GitHub release, merge-back). Move what is not merged to 4.2.1 "
             "(fixes) or 4.3.0 (features).",

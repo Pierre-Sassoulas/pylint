@@ -11932,13 +11932,13 @@
   "commit": "d15461d96"
  },
  "11660": {
-  "date": "2026-10-18",
+  "date": "2026-12-09",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "42a441736"
+  "commit": "b56f4131e"
  },
  "11661": {
   "date": "2026-11-09",
@@ -15332,7 +15332,7 @@
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "3bb970f09"
+  "commit": "be122c18e"
  },
  "11751": {
   "date": "2026-10-28",
@@ -19198,13 +19198,13 @@
   "commit": "9caddc59f"
  },
  "11913": {
-  "date": "2026-12-05",
+  "date": "2026-12-08",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "7c4c605b1"
+  "commit": "31dbececb"
  },
  "11915": {
   "date": "2026-12-04",
@@ -19519,5 +19519,39 @@
   "projects": {},
   "items": [],
   "commit": "4b019fc63"
+ },
+ "11949": {
+  "date": "2026-12-09",
+  "added": 3,
+  "removed": 0,
+  "changed": 0,
+  "projects": {
+   "home-assistant": {
+    "added": 3,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "home-assistant",
+    "added",
+    "isinstance-second-argument-not-valid-type",
+    "*Second argument of isinstance is not a type*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "isinstance-second-argument-not-valid-type",
+    "*Second argument of isinstance is not a type*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "isinstance-second-argument-not-valid-type",
+    "*Second argument of isinstance is not a type*"
+   ]
+  ],
+  "commit": "cc4676b9d"
  }
 }
