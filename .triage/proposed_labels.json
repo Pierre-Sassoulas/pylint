@@ -1,32 +1,4 @@
 {
- "astroid": {
-  "3531": {
-   "kind": "pr",
-   "labels": [
-    "Bug 🪳",
-    "inference"
-   ]
-  },
-  "3532": {
-   "kind": "pr",
-   "labels": [
-    "Bug 🪳",
-    "inference"
-   ]
-  }
- },
- "pylint": {
-  "11942": {
-   "kind": "pr",
-   "labels": [
-    "False Positive 🦟"
-   ]
-  },
-  "11960": {
-   "kind": "pr",
-   "labels": [
-    "False Negative 🦋"
-   ]
-  }
- }
+ "astroid": {},
+ "pylint": {}
 }
