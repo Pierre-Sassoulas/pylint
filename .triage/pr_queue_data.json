@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-09",
+ "snapshot": "2026-12-10",
  "owner": "Pierre-Sassoulas",
  "open_total": 211,
  "open_own": 20,
@@ -587,7 +587,7 @@
    "size": 870,
    "files": 22,
    "created": "2026-04-02",
-   "updated": "2026-12-06",
+   "updated": "2026-12-09",
    "labels": [
     "Maintenance",
     "Skip news :mute:"
@@ -595,15 +595,15 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 36,
+   "ci": "green",
+   "citot": 45,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [],
    "lastcom": [
-    "codspeed",
-    "2026-12-04"
+    "github-actions",
+    "2026-12-09"
    ]
   },
   {
@@ -2842,7 +2842,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 47,
    "cifail": 0,
@@ -2939,7 +2939,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "not-run",
    "citot": 4,
    "cifail": 0,
@@ -2971,7 +2971,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -3003,7 +3003,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 43,
    "cifail": 0,
@@ -4165,7 +4165,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 4,
    "cifail": 0,
    "nrev": 0,
@@ -5852,10 +5852,10 @@
    "a": "Valexander7",
    "t": "Respect custom isort sections in import checks",
    "draft": true,
-   "size": 579,
+   "size": 581,
    "files": 3,
    "created": "2026-12-08",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "labels": [],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
@@ -5873,8 +5873,8 @@
     ]
    ],
    "lastcom": [
-    "-",
-    "-"
+    "github-actions",
+    "2026-12-10"
    ]
   },
   {
@@ -5915,16 +5915,16 @@
    "size": 96,
    "files": 6,
    "created": "2026-12-08",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "labels": [
     "False Positive 🦟"
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
-   "citot": 2,
-   "cifail": 0,
+   "ci": "failing",
+   "citot": 40,
+   "cifail": 8,
    "nrev": 0,
    "mrev": [],
    "links": [
@@ -5935,8 +5935,8 @@
     ]
    ],
    "lastcom": [
-    "-",
-    "-"
+    "github-actions",
+    "2026-12-10"
    ]
   },
   {
@@ -5972,34 +5972,6 @@
    ]
   },
   {
-   "n": 11950,
-   "a": "afiffathin31",
-   "t": "Clarify how no-docstring-rgx affects docparams",
-   "draft": false,
-   "size": 31,
-   "files": 5,
-   "created": "2026-12-09",
-   "updated": "2026-12-09",
-   "labels": [
-    "Documentation :green_book:"
-   ],
-   "milestone": "",
-   "rd": "APPROVED",
-   "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 41,
-   "cifail": 0,
-   "nrev": 1,
-   "mrev": [
-    "Pierre-Sassoulas"
-   ],
-   "links": [],
-   "lastcom": [
-    "github-actions",
-    "2026-12-09"
-   ]
-  },
-  {
    "n": 11951,
    "a": "NieZhuZhu",
    "t": "Check all inferred call targets before warning about assignment from None",
@@ -6007,15 +5979,15 @@
    "size": 90,
    "files": 4,
    "created": "2026-12-09",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "labels": [
     "False Positive 🦟"
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
-   "citot": 2,
+   "ci": "green",
+   "citot": 31,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6027,8 +5999,8 @@
     ]
    ],
    "lastcom": [
-    "-",
-    "-"
+    "github-actions",
+    "2026-12-10"
    ]
   },
   {
@@ -6039,16 +6011,16 @@
    "size": 128,
    "files": 23,
    "created": "2026-12-09",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "labels": [
     "Enhancement ✨"
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
-   "citot": 2,
-   "cifail": 0,
+   "ci": "failing",
+   "citot": 48,
+   "cifail": 3,
    "nrev": 0,
    "mrev": [],
    "links": [
@@ -6059,8 +6031,8 @@
     ]
    ],
    "lastcom": [
-    "-",
-    "-"
+    "github-actions",
+    "2026-12-10"
    ]
   },
   {
@@ -6071,20 +6043,22 @@
    "size": 56,
    "files": 4,
    "created": "2026-12-09",
-   "updated": "2026-12-09",
-   "labels": [],
+   "updated": "2026-12-10",
+   "labels": [
+    "Bug :beetle:"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
-   "citot": 2,
-   "cifail": 0,
+   "ci": "failing",
+   "citot": 49,
+   "cifail": 1,
    "nrev": 0,
    "mrev": [],
    "links": [],
    "lastcom": [
-    "-",
-    "-"
+    "github-actions",
+    "2026-12-10"
    ]
   },
   {
@@ -6096,12 +6070,14 @@
    "files": 6,
    "created": "2026-12-09",
    "updated": "2026-12-09",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 47,
+   "ci": "green",
+   "citot": 49,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6113,8 +6089,38 @@
     ]
    ],
    "lastcom": [
-    "codecov",
+    "github-actions",
     "2026-12-09"
+   ]
+  },
+  {
+   "n": 11960,
+   "a": "ychampion",
+   "t": "[used-before-assignment] Recheck names consumed in try blocks when used in except/finally",
+   "draft": false,
+   "size": 233,
+   "files": 6,
+   "created": "2026-12-10",
+   "updated": "2026-12-10",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "green",
+   "citot": 48,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     9941,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "codspeed",
+    "2026-12-10"
    ]
   }
  ],
@@ -7590,6 +7596,18 @@
    "state": "open",
    "state_reason": null,
    "title": "Spurious W3301: min(value, min(iterable)) does not do the same thing as min(value, iterable)"
+  },
+  {
+   "comments": 1,
+   "labels": [
+    "False Negative 🦋",
+    "C: used-before-assignment"
+   ],
+   "number": 9941,
+   "reactions": 1,
+   "state": "open",
+   "state_reason": null,
+   "title": "False negative used-before-assignment when the variable is used again in try/except"
   },
   {
    "comments": 1,

@@ -19341,6 +19341,58 @@
   "items": [],
   "commit": "ae375a491"
  },
+ "11942": {
+  "date": "2026-12-10",
+  "added": 3,
+  "removed": 3,
+  "changed": 0,
+  "projects": {
+   "pandas": {
+    "added": 3,
+    "removed": 3,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "pandas",
+    "added",
+    "wrong-import-order",
+    "*first party import \"pandas.core.frame.DataFrame\" should be placed before post_core imports \"pandas.io.formats.format.set_eng_float_format\", \"pandas.tseries.offsets.DateOffset\"*"
+   ],
+   [
+    "pandas",
+    "added",
+    "wrong-import-order",
+    "*pre_core import \"pandas.compat.numpy.function\" should be placed before dtypes imports \"pandas.core.dtypes.astype.astype_is_view\", \"pandas.core.dtypes.base.ExtensionDtype\", \"pandas.core.dtypes.cast.co"
+   ],
+   [
+    "pandas",
+    "added",
+    "wrong-import-order",
+    "*pre_core import \"pandas._libs.tslibs.dtypes.OFFSET_TO_PERIOD_FREQSTR\" should be placed before dtypes imports \"pandas.core.dtypes.common.is_scalar\", \"pandas.core.dtypes.dtypes.ArrowDtype\", \"pandas.cor"
+   ],
+   [
+    "pandas",
+    "removed",
+    "ungrouped-imports",
+    "*Imports from package pandas are not grouped*"
+   ],
+   [
+    "pandas",
+    "removed",
+    "ungrouped-imports",
+    "*Imports from package pandas are not grouped*"
+   ],
+   [
+    "pandas",
+    "removed",
+    "ungrouped-imports",
+    "*Imports from package pandas are not grouped*"
+   ]
+  ],
+  "commit": "f620ab9df"
+ },
  "11943": {
   "date": "2026-12-08",
   "added": 0,
@@ -19349,6 +19401,28 @@
   "projects": {},
   "items": [],
   "commit": "4b019fc63"
+ },
+ "11948": {
+  "date": "2026-12-10",
+  "added": 0,
+  "removed": 1,
+  "changed": 0,
+  "projects": {
+   "sentry": {
+    "added": 0,
+    "removed": 1,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "sentry",
+    "removed",
+    "logging-too-many-args",
+    "*Too many arguments for logging format string*"
+   ]
+  ],
+  "commit": "1ba1516ff"
  },
  "11949": {
   "date": "2026-12-09",
@@ -19384,14 +19458,445 @@
   ],
   "commit": "cc4676b9d"
  },
- "11950": {
-  "date": "2026-12-09",
+ "11951": {
+  "date": "2026-12-10",
+  "added": 0,
+  "removed": 1,
+  "changed": 0,
+  "projects": {
+   "sentry": {
+    "added": 0,
+    "removed": 1,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "sentry",
+    "removed",
+    "assignment-from-none",
+    "*Assigning result of a function call, where the function returns None*"
+   ]
+  ],
+  "commit": "466e49fa2"
+ },
+ "11953": {
+  "date": "2026-12-10",
+  "added": 58,
+  "removed": 0,
+  "changed": 0,
+  "projects": {
+   "ansible": {
+    "added": 18,
+    "removed": 0,
+    "changed": 0
+   },
+   "astroid": {
+    "added": 3,
+    "removed": 0,
+    "changed": 0
+   },
+   "astropy": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "coverage": {
+    "added": 12,
+    "removed": 0,
+    "changed": 0
+   },
+   "django": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "home-assistant": {
+    "added": 8,
+    "removed": 0,
+    "changed": 0
+   },
+   "psycopg": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "pygame": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "pytest": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "sentry": {
+    "added": 7,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'json' is superfluous, 'json.encoder' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'jinja2' is superfluous, 'jinja2.utils' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'dnf' is superfluous, 'dnf.const' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'importlib' is superfluous, 'importlib.util' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'apt' is superfluous, 'apt.debfile' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'ctypes' is superfluous, 'ctypes.util' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "ansible",
+    "added",
+    "implicit-reimport",
+    "*Import 'passlib' is superfluous, 'passlib.hash' already binds it*"
+   ],
+   [
+    "astroid",
+    "added",
+    "implicit-reimport",
+    "*Import 'collections' is superfluous, 'collections.abc' already binds it*"
+   ],
+   [
+    "astroid",
+    "added",
+    "implicit-reimport",
+    "*Import 'importlib' is superfluous, 'importlib.machinery' already binds it*"
+   ],
+   [
+    "astroid",
+    "added",
+    "implicit-reimport",
+    "*Import 'importlib' is superfluous, 'importlib.machinery' already binds it*"
+   ],
+   [
+    "astropy",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "astropy",
+    "added",
+    "implicit-reimport",
+    "*Import 'pyarrow' is superfluous, 'pyarrow.csv' already binds it*"
+   ],
+   [
+    "coverage",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "coverage",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "coverage",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "coverage",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "coverage",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "coverage",
+    "added",
+    "implicit-reimport",
+    "*Import 'importlib' is superfluous, 'importlib.util' already binds it*"
+   ],
+   [
+    "coverage",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "coverage",
+    "added",
+    "implicit-reimport",
+    "*Import 'multiprocessing' is superfluous, 'multiprocessing.process' already binds it*"
+   ],
+   [
+    "coverage",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "coverage",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "coverage",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "coverage",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "django",
+    "added",
+    "implicit-reimport",
+    "*Import 'unittest' is superfluous, 'unittest.suite' already binds it*"
+   ],
+   [
+    "django",
+    "added",
+    "implicit-reimport",
+    "*Import 'logging' is superfluous, 'logging.config' already binds it*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "implicit-reimport",
+    "*Import 'aiohttp' is superfluous, 'aiohttp.client_exceptions' already binds it*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "implicit-reimport",
+    "*Import 'onvif_parsers' is superfluous, 'onvif_parsers.util' already binds it*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "implicit-reimport",
+    "*Import 'av' is superfluous, 'av.container' already binds it*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "implicit-reimport",
+    "*Import 'av' is superfluous, 'av.audio' already binds it*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "implicit-reimport",
+    "*Import 'PyTado' is superfluous, 'PyTado.exceptions' already binds it*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "implicit-reimport",
+    "*Import 'zhaquirks' is superfluous, 'zhaquirks.legacy' already binds it*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "implicit-reimport",
+    "*Import 'astral' is superfluous, 'astral.location' already binds it*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "implicit-reimport",
+    "*Import 'logging' is superfluous, 'logging.handlers' already binds it*"
+   ],
+   [
+    "psycopg",
+    "added",
+    "implicit-reimport",
+    "*Import 'ctypes' is superfluous, 'ctypes.util' already binds it*"
+   ],
+   [
+    "psycopg",
+    "added",
+    "implicit-reimport",
+    "*Import 'ctypes' is superfluous, 'ctypes.util' already binds it*"
+   ],
+   [
+    "pygame",
+    "added",
+    "implicit-reimport",
+    "*Import 'pygame' is superfluous, 'pygame.locals' already binds it*"
+   ],
+   [
+    "pygame",
+    "added",
+    "implicit-reimport",
+    "*Import 'pygame' is superfluous, 'pygame.transform' already binds it*"
+   ],
+   [
+    "pytest",
+    "added",
+    "implicit-reimport",
+    "*Import 'importlib' is superfluous, 'importlib.metadata' already binds it*"
+   ],
+   [
+    "pytest",
+    "added",
+    "implicit-reimport",
+    "*Import 'importlib' is superfluous, 'importlib.util' already binds it*"
+   ],
+   [
+    "sentry",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "sentry",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "sentry",
+    "added",
+    "implicit-reimport",
+    "*Import 'os' is superfluous, 'os.path' already binds it*"
+   ],
+   [
+    "sentry",
+    "added",
+    "implicit-reimport",
+    "*Import 'multiprocessing' is superfluous, 'multiprocessing.context' already binds it*"
+   ],
+   [
+    "sentry",
+    "added",
+    "implicit-reimport",
+    "*Import 'sentry_sdk' is superfluous, 'sentry_sdk.scope' already binds it*"
+   ],
+   [
+    "sentry",
+    "added",
+    "implicit-reimport",
+    "*Import 'sentry_sdk' is superfluous, 'sentry_sdk.scope' already binds it*"
+   ],
+   [
+    "sentry",
+    "added",
+    "implicit-reimport",
+    "*Import 'sentry_sdk' is superfluous, 'sentry_sdk.scope' already binds it*"
+   ]
+  ],
+  "commit": "0c0cafe0c"
+ },
+ "11956": {
+  "date": "2026-12-10",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "8677ba396"
+  "commit": "8e6034ee6"
  },
  "11958": {
   "date": "2026-12-09",
@@ -19477,5 +19982,287 @@
    ]
   ],
   "commit": "8b80771d5"
+ },
+ "11960": {
+  "date": "2026-12-10",
+  "added": 41,
+  "removed": 0,
+  "changed": 0,
+  "projects": {
+   "ansible": {
+    "added": 4,
+    "removed": 0,
+    "changed": 0
+   },
+   "astropy": {
+    "added": 6,
+    "removed": 0,
+    "changed": 0
+   },
+   "django": {
+    "added": 5,
+    "removed": 0,
+    "changed": 0
+   },
+   "home-assistant": {
+    "added": 16,
+    "removed": 0,
+    "changed": 0
+   },
+   "sentry": {
+    "added": 10,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "ansible",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'sf' before assignment*"
+   ],
+   [
+    "ansible",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'stdout' before assignment*"
+   ],
+   [
+    "ansible",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'protocol' before assignment*"
+   ],
+   [
+    "ansible",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'found_file' before assignment*"
+   ],
+   [
+    "astropy",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'frame_attr_name' before assignment*"
+   ],
+   [
+    "astropy",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'hub' before assignment*"
+   ],
+   [
+    "astropy",
+    "added",
+    "used-before-assignment",
+    "*Using variable 't_scale2' before assignment*"
+   ],
+   [
+    "astropy",
+    "added",
+    "used-before-assignment",
+    "*Using variable 't2_scale2' before assignment*"
+   ],
+   [
+    "astropy",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'as_quantity' before assignment*"
+   ],
+   [
+    "astropy",
+    "added",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'fileobj_new' before assignment*"
+   ],
+   [
+    "django",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'pk' before assignment*"
+   ],
+   [
+    "django",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'c' before assignment*"
+   ],
+   [
+    "django",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'name' before assignment*"
+   ],
+   [
+    "django",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'bit' before assignment*"
+   ],
+   [
+    "django",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'extracted' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'image_reference' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "possibly-used-before-assignment",
+    "*Possibly using variable 'image_reference' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'temperature' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'rec' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'url' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'playlist_name' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'library_name' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'split' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'rendered_query' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'client' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'value' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'data' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'dict_repr' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'dict_repr' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'dict_repr' before assignment*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'idx' before assignment*"
+   ],
+   [
+    "sentry",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'user' before assignment*"
+   ],
+   [
+    "sentry",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'data_export' before assignment*"
+   ],
+   [
+    "sentry",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'associated_event_id' before assignment*"
+   ],
+   [
+    "sentry",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'feedback_context' before assignment*"
+   ],
+   [
+    "sentry",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'tags' before assignment*"
+   ],
+   [
+    "sentry",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'content_type' before assignment*"
+   ],
+   [
+    "sentry",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'model_list' before assignment*"
+   ],
+   [
+    "sentry",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'models_attempted' before assignment*"
+   ],
+   [
+    "sentry",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'models_legitimately_filtered' before assignment*"
+   ],
+   [
+    "sentry",
+    "added",
+    "used-before-assignment",
+    "*Using variable 'circuit_breaker' before assignment*"
+   ]
+  ],
+  "commit": "5dcf2ec69"
  }
 }

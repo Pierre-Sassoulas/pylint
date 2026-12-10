@@ -2602,6 +2602,59 @@
      "pr": false
     }
    ]
+  },
+  {
+   "n": 3531,
+   "a": "Valexander7",
+   "t": "Look up eager method annotations in the class body",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 276,
+   "created": "2026-12-10",
+   "updated": "2026-12-10",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#8659",
+     "title": "False negative for function annotation mistakenly targeting property instead of imported module",
+     "state": "open",
+     "labels": [
+      "False Negative 🦋",
+      "Needs PR"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3532,
+   "a": "Valexander7",
+   "t": "Infer async with targets from __aenter__",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 56,
+   "created": "2026-12-10",
+   "updated": "2026-12-10",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/astroid#1256",
+     "title": "Unable to infer ``contextlib.AsyncExitStack``",
+     "state": "open",
+     "labels": [
+      "Enhancement ✨"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
   }
  ]
 }
