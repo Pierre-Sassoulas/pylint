@@ -20264,5 +20264,671 @@
    ]
   ],
   "commit": "5dcf2ec69"
+ },
+ "11961": {
+  "date": "2026-12-10",
+  "added": 0,
+  "removed": 106,
+  "changed": 0,
+  "projects": {
+   "astropy": {
+    "added": 0,
+    "removed": 1,
+    "changed": 0
+   },
+   "home-assistant": {
+    "added": 0,
+    "removed": 105,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "astropy",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'cls._deprecated_units' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.options' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.preset_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value zones is used in an iterating context*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.options' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.available_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.event_types' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.event_types' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.preset_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.preset_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.preset_modes or []' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.options' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.options' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.options' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.options' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.source_list' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value self.options is used in an iterating context*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.event_types' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.preset_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value hs_color is used in an iterating context*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value hs_color is used in an iterating context*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value xy_color is used in an iterating context*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value xy_color is used in an iterating context*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value rgb_color is used in an iterating context*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value rgb_color is used in an iterating context*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value rgbw_color is used in an iterating context*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value rgbww_color is used in an iterating context*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.effect_list' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value self.hs_color is used in an iterating context*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value self.hvac_modes is used in an iterating context*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.event_types' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.preset_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.available_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.available_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.options' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.options' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.fan_speed_list' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value self.context_callbacks is used in an iterating context*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.source_list' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'options' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.event_types' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.hvac_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'entry.dataset' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'entry.dataset' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.event_types' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.event_types' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.event_types' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_features' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.options' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.available_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.available_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.available_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'self.supported_color_modes' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'options' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "unsupported-membership-test",
+    "*Value 'options' doesn't support membership test*"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "not-a-mapping",
+    "*Non-mapping value self.translation_placeholders is used in a mapping context*"
+   ]
+  ],
+  "commit": "3fc6e4b4e"
+ },
+ "11963": {
+  "date": "2026-12-10",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "dc60db897"
  }
 }

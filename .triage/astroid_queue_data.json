@@ -2608,14 +2608,17 @@
    "a": "Valexander7",
    "t": "Look up eager method annotations in the class body",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 276,
+   "size": 277,
    "created": "2026-12-10",
    "updated": "2026-12-10",
-   "ci": "awaiting-approval",
-   "cifail": 0,
+   "ci": "failing",
+   "cifail": 8,
    "links": [
     {
      "ref": "pylint-dev/pylint#8659",
@@ -2631,30 +2634,19 @@
    ]
   },
   {
-   "n": 3532,
-   "a": "Valexander7",
-   "t": "Infer async with targets from __aenter__",
+   "n": 3533,
+   "a": "vinilpolepalli",
+   "t": "Don't infer a user-defined `namedtuple()` function as `collections.namedtuple`",
    "draft": false,
    "labels": [],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 56,
+   "size": 45,
    "created": "2026-12-10",
    "updated": "2026-12-10",
    "ci": "awaiting-approval",
    "cifail": 0,
-   "links": [
-    {
-     "ref": "pylint-dev/astroid#1256",
-     "title": "Unable to infer ``contextlib.AsyncExitStack``",
-     "state": "open",
-     "labels": [
-      "Enhancement ✨"
-     ],
-     "reactions": 0,
-     "pr": false
-    }
-   ]
+   "links": []
   }
  ]
 }

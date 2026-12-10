@@ -86,6 +86,20 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    11961: (
+        'review',
+        'green',
+        'fp',
+        'New (10 December), +119 by driftwright, closes 10144 (pydantic <code>model_fields</code>): a method wrapped by a decorator returning a descriptor (class with <code>__get__</code>) is no longer inferred as the function, so <code>not-an-iterable</code>/<code>unsupported-membership-test</code> stop. CI green (macOS cancelled, so coverage skipped). Primer: removes <code>unsupported-membership-test</code> FPs in astropy and home-assistant, adds none.',
+        'Review (FP, 4.3.0; rerun macOS for coverage).',
+    ),
+    11963: (
+        'review',
+        'green',
+        'maintenance',
+        'New (10 December), +10/-22 by pylaterreur, closes 11092: astroid &gt;= 4.4.1 is now the minimum, so removes the namespace-package retry in <code>_modpath_from_file</code> (its TODO waited for astroid 3445) and unpins the PyPy job from 7.3.20 (astroid 3083 fixed the 7.3.22 crash). Touches <code>.github/workflows/tests.yaml</code> (one line, python-version only). CI green incl. PyPy latest (CodSpeed noise), primer no effect.',
+        'Review (maintenance, 4.3.0).',
+    ),
     11907: (
         "decide",
         "design",
@@ -360,12 +374,19 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
-    11960: (
+    11962: (
         'approve',
         'held',
+        'fp',
+        "New (10 December), +70/-5 by cansentay, closes 5794: names in a nested class's keyword arguments (<code>class Template(Base, nested=[Label])</code>) are looked up in the enclosing class body, like bases, so <code>undefined-variable</code>/<code>used-before-assignment</code> false positives stop; old <code>match nodes.Keyword(parent=ClassDef)</code> only covered direct names. Tests cover lambda, method and shadowing. Diff read 10 December: no CI or config files, no risky calls, ASCII only. Runs held (readthedocs red, likely fragment).",
+        'Approve the run, check the primer, review (FP, 4.3.0).',
+    ),
+    11960: (
+        'review',
+        'green',
         'confirmed',
-        'New (10 December), +231/-2 by ychampion for issue 9941 (FN): a name assigned in a <code>try</code> and also used inside that <code>try</code> was marked consumed, so a later use in the <code>except</code>/<code>finally</code> skipped the try-block uncertainty check and <code>used-before-assignment</code> was missed. Tracks the enclosing <code>Try</code> on the consumer and re-checks. New messages on existing code: wants a primer look. Diff read 10 December: no CI or config files, no risky calls, ASCII only. Runs held.',
-        'Approve the run, check the primer, review (FN, 4.3.0).',
+        'New (10 December), +231/-2 by ychampion for issue 9941 (FN): a name assigned in a <code>try</code> and also used inside that <code>try</code> was marked consumed, so a later use in the <code>except</code>/<code>finally</code> skipped the try-block uncertainty check and <code>used-before-assignment</code> was missed. Tracks the enclosing <code>Try</code> on the consumer and re-checks. New messages on existing code: wants a primer look. Diff read 10 December: no CI or config files, no risky calls, ASCII only. Runs held. CI green 10 December (approved). Primer: 12 new <code>used-before-assignment</code> (ansible 4, astropy 6, django 1). Spot-checked ansible <code>connection.py:197</code> (<code>sf</code> unbound if <code>socket()</code> raises), astropy <code>quantity.py:1800</code> (<code>as_quantity</code> unbound if <code>Quantity()</code> raises), django <code>base.py:389</code> (<code>pk</code> unbound if the iterator raises first): all true.',
+        'Review (FN, 4.3.0): true hits, but 12 new errors on primer, so changelog should say it.',
     ),
     11956: (
         'author',
@@ -410,11 +431,11 @@ V = {
         'Wait for the author (test broken by the fallback; also the trade-off).',
     ),
     11942: (
-        'approve',
-        'held',
+        'review',
+        'green',
         'feature',
-        "New (8 December), 576 lines by Valexander7 (first PR) for issue 9977 (no other PR): <code>wrong-import-order</code>/<code>ungrouped-imports</code> now follow custom isort sections (e.g. <code>PLATFORMS</code>) when the project config defines them, via <code>isort.place_module</code>. Large change to the imports checker with new config-dependent behaviour. Diff read 8 December: no CI or config files, no risky calls, ASCII only. Runs held. Runs approved 10 December. Pushed again 10 December 01:32, so runs held again. The previous run's primer: new <code>wrong-import-order</code> messages in pandas (its custom isort sections).",
-        'Approve the new run after reading the new commit, check the pandas primer hits.',
+        "New (8 December), 576 lines by Valexander7 (first PR) for issue 9977 (no other PR): <code>wrong-import-order</code>/<code>ungrouped-imports</code> now follow custom isort sections (e.g. <code>PLATFORMS</code>) when the project config defines them, via <code>isort.place_module</code>. Large change to the imports checker with new config-dependent behaviour. Diff read 8 December: no CI or config files, no risky calls, ASCII only. Runs held. Runs approved 10 December. Pushed again 10 December 01:32, so runs held again. The previous run's primer: new <code>wrong-import-order</code> messages in pandas (its custom isort sections). New head 93ab1ef14 ran green 10 December (approved). Primer (last posted for f620ab9): 3 new <code>wrong-import-order</code> in pandas, all from pandas' own isort sections (pre_core, dtypes, post_core), so the PR now honours them; 3 <code>ungrouped-imports</code> removed.",
+        "Review (FP, 4.3.0): check the pandas hits match pandas' isort config.",
     ),
     11941: (
         "approve",
@@ -431,11 +452,11 @@ V = {
         'Wait for the author to fix pre-commit (FP, 4.3.0).',
     ),
     11938: (
-        "merge",
-        "green",
-        "confirmed",
-        "New (7 December), 26 lines by shashank11yadav (also 11879) for issue 11937 (own report, no other PR): the deprecation table listed <code>unittest.makeSuite</code>/<code>findTestCases</code>/<code>getTestCaseNames</code> but inferred qnames are <code>unittest.loader.*</code>, so <code>deprecated-method</code> never fired. Fixes the qnames, functional test limited to Python 3.11-3.12. New messages (FN): 4.3.0. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs approved 8 December: green, primer no effect.",
-        "Merge (FN, 4.3.0 milestone).",
+        'author',
+        'question',
+        'confirmed',
+        'New (7 December), 26 lines by shashank11yadav (also 11879) for issue 11937 (own report, no other PR): the deprecation table listed <code>unittest.makeSuite</code>/<code>findTestCases</code>/<code>getTestCaseNames</code> but inferred qnames are <code>unittest.loader.*</code>, so <code>deprecated-method</code> never fired. Fixes the qnames, functional test limited to Python 3.11-3.12. New messages (FN): 4.3.0. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs approved 8 December: green, primer no effect. 10 December 07:42 you asked on <code>stdlib.py:290</code>: is this interpreter dependent or was it always wrong? Waiting on the answer.',
+        "Wait for the author's answer, then merge (FN, 4.3.0).",
     ),
     11928: (
         "approve",

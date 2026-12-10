@@ -1,4 +1,32 @@
 {
- "astroid": {},
- "pylint": {}
+ "astroid": {
+  "3533": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠",
+    "T: NamedTuple"
+   ]
+  }
+ },
+ "pylint": {
+  "11961": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "11962": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "11963": {
+   "kind": "pr",
+   "labels": [
+    "Maintenance"
+   ]
+  }
+ }
 }

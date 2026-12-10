@@ -1,7 +1,7 @@
 {
  "snapshot": "2026-12-10",
  "owner": "Pierre-Sassoulas",
- "open_total": 211,
+ "open_total": 214,
  "open_own": 20,
  "prs": [
   {
@@ -21,7 +21,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "CONFLICTING",
    "ci": "not-run",
    "citot": 0,
    "cifail": 0,
@@ -51,7 +51,7 @@
    ],
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
-   "merge": "UNKNOWN",
+   "merge": "CONFLICTING",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -85,7 +85,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "CONFLICTING",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -115,7 +115,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "not-run",
    "citot": 0,
    "cifail": 0,
@@ -146,7 +146,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "CONFLICTING",
    "ci": "not-run",
    "citot": 0,
    "cifail": 0,
@@ -174,7 +174,7 @@
    ],
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
-   "merge": "UNKNOWN",
+   "merge": "CONFLICTING",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -211,7 +211,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "CONFLICTING",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -244,7 +244,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "CONFLICTING",
    "ci": "not-run",
    "citot": 0,
    "cifail": 0,
@@ -278,7 +278,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "CHANGES_REQUESTED",
-   "merge": "UNKNOWN",
+   "merge": "CONFLICTING",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -3036,7 +3036,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "not-run",
    "citot": 5,
    "cifail": 0,
@@ -5795,16 +5795,20 @@
    "size": 29,
    "files": 5,
    "created": "2026-12-07",
-   "updated": "2026-12-08",
-   "labels": [],
-   "milestone": "",
+   "updated": "2026-12-10",
+   "labels": [
+    "False Negative 🦋"
+   ],
+   "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "green",
-   "citot": 45,
+   "citot": 47,
    "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
+   "nrev": 1,
+   "mrev": [
+    "Pierre-Sassoulas"
+   ],
    "links": [
     [
      11937,
@@ -5856,12 +5860,14 @@
    "files": 3,
    "created": "2026-12-08",
    "updated": "2026-12-10",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 2,
+   "citot": 3,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -5976,7 +5982,7 @@
    "a": "NieZhuZhu",
    "t": "Check all inferred call targets before warning about assignment from None",
    "draft": false,
-   "size": 90,
+   "size": 102,
    "files": 4,
    "created": "2026-12-09",
    "updated": "2026-12-10",
@@ -5986,8 +5992,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 31,
+   "ci": "awaiting-approval",
+   "citot": 2,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6102,6 +6108,98 @@
    "files": 6,
    "created": "2026-12-10",
    "updated": "2026-12-10",
+   "labels": [
+    "False Negative 🦋"
+   ],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "green",
+   "citot": 50,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     9941,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "codspeed",
+    "2026-12-10"
+   ]
+  },
+  {
+   "n": 11961,
+   "a": "driftwright",
+   "t": "Fix not-an-iterable false positives for attributes wrapped by a descriptor decorator",
+   "draft": false,
+   "size": 119,
+   "files": 5,
+   "created": "2026-12-10",
+   "updated": "2026-12-10",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "green",
+   "citot": 41,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     10144,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "github-actions",
+    "2026-12-10"
+   ]
+  },
+  {
+   "n": 11962,
+   "a": "cansentay",
+   "t": "Fix undefined-variable false positive for names in class keyword arguments",
+   "draft": false,
+   "size": 75,
+   "files": 4,
+   "created": "2026-12-10",
+   "updated": "2026-12-10",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     5794,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11963,
+   "a": "pylaterreur",
+   "t": "Remove workarounds for astroid bugs fixed before astroid 4.4.1",
+   "draft": false,
+   "size": 32,
+   "files": 3,
+   "created": "2026-12-10",
+   "updated": "2026-12-10",
    "labels": [],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
@@ -6113,7 +6211,7 @@
    "mrev": [],
    "links": [
     [
-     9941,
+     11092,
      "",
      ""
     ]
@@ -6483,6 +6581,18 @@
    "state": "open",
    "state_reason": null,
    "title": "False negative `used-before-assignment` after name defined and used in except"
+  },
+  {
+   "comments": 1,
+   "labels": [
+    "False Positive 🦟",
+    "C: undefined-variable"
+   ],
+   "number": 5794,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "False positive ``undefined-variable`` when using class reference of sibling class"
   },
   {
    "comments": 0,
@@ -7723,6 +7833,19 @@
    "title": "Class 'str' has no '__value__' member on PEP 695 TypeAliasType"
   },
   {
+   "comments": 2,
+   "labels": [
+    "False Positive 🦟",
+    "Lib specific 💅",
+    "Needs PR"
+   ],
+   "number": 10144,
+   "reactions": 2,
+   "state": "open",
+   "state_reason": null,
+   "title": "False positive for E1133(not-an-iterable) with pydantic `model_fields` class method"
+  },
+  {
    "comments": 0,
    "labels": [
     "Enhancement ✨",
@@ -7886,6 +8009,18 @@
    "state": "open",
    "state_reason": null,
    "title": "test_functional.py --update-functional-output deletes files for other Python versions"
+  },
+  {
+   "comments": 5,
+   "labels": [
+    "Needs reproduction :mag:",
+    "Crash 💥"
+   ],
+   "number": 11092,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": "reopened",
+   "title": "Astroid crashes on PyPy 3.11: TypeError expected str, got getset_descriptor object"
   },
   {
    "comments": 1,
@@ -8140,12 +8275,23 @@
   },
   {
    "comments": 0,
-   "labels": [],
+   "labels": [
+    "False Negative 🦋"
+   ],
    "number": 11937,
    "reactions": 0,
    "state": "open",
    "state_reason": null,
    "title": "`deprecated-method` is not emitted for `unittest.makeSuite()`"
+  },
+  {
+   "comments": 0,
+   "labels": [],
+   "number": 11964,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "Crash in attribute-defined-outside-init when a metaclass unpacks an unresolvable name into `setUp`"
   }
  ]
 }
