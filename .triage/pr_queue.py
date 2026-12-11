@@ -1306,6 +1306,13 @@ V = {
         "Retrigger. The size needs a primer run before review.",
     ),
     # ---- author's move ----------------------------------------------------
+    11976: (
+        'author',
+        'red',
+        'confirmed',
+        'New (11 December), +20/-3 by qianeric-backup, no issue: an invalid yes/no option value (<code>--reports=maybe</code>) printed a tuple with a stray <code>None</code> and the accepted values in a <code>PYTHONHASHSEED</code>-dependent order; now plain message, tuples instead of sets. Diff read 11 December: config and tests only, ASCII only. CI ran: all green except Changelog Entry Check (no fragment).',
+        'Wait for the author to add a bugfix fragment, then review (bug, small).',
+    ),
     11885: (
         "author",
         "changes",
