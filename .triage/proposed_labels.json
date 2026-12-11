@@ -1,12 +1,4 @@
 {
  "astroid": {},
- "pylint": {
-  "11976": {
-   "kind": "pr",
-   "labels": [
-    "Bug :beetle:",
-    "Configuration"
-   ]
-  }
- }
+ "pylint": {}
 }

@@ -6416,12 +6416,15 @@
    "files": 2,
    "created": "2026-12-11",
    "updated": "2026-12-11",
-   "labels": [],
+   "labels": [
+    "Bug :beetle:",
+    "Configuration"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "failing",
-   "citot": 48,
+   "ci": "running",
+   "citot": 52,
    "cifail": 1,
    "nrev": 0,
    "mrev": [],
