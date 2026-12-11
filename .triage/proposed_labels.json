@@ -27,6 +27,56 @@
    "labels": [
     "Maintenance"
    ]
+  },
+  "11964": {
+   "kind": "issue",
+   "labels": [
+    "Crash 💥"
+   ]
+  },
+  "11965": {
+   "kind": "pr",
+   "labels": [
+    "Crash 💥"
+   ]
+  },
+  "11966": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨"
+   ]
+  },
+  "11968": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟",
+    "C: used-before-assignment"
+   ]
+  },
+  "11969": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "11970": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "11971": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨"
+   ]
+  },
+  "11975": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋",
+    "duplicate-code"
+   ]
   }
  }
 }

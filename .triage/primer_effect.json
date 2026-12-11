@@ -1633,54 +1633,241 @@
   "commit": "5775fea0f"
  },
  "10551": {
-  "date": "2026-07-04",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
+  "date": "2026-12-10",
+  "added": 1,
+  "removed": 5,
+  "changed": 25,
   "projects": {
-   "astropy": {
+   "ansible": {
     "added": 0,
     "removed": 0,
-    "changed": 0
+    "changed": 4
+   },
+   "astropy": {
+    "added": 1,
+    "removed": 1,
+    "changed": 4
    },
    "coverage": {
     "added": 0,
     "removed": 0,
-    "changed": 0
-   },
-   "music21": {
-    "added": 0,
-    "removed": 0,
-    "changed": 0
-   },
-   "ansible": {
-    "added": 0,
-    "removed": 0,
-    "changed": 0
+    "changed": 1
    },
    "django": {
     "added": 0,
-    "removed": 0,
-    "changed": 0
-   },
-   "pytest": {
-    "added": 0,
-    "removed": 0,
-    "changed": 0
-   },
-   "sentry": {
-    "added": 0,
-    "removed": 0,
+    "removed": 1,
     "changed": 0
    },
    "home-assistant": {
     "added": 0,
+    "removed": 1,
+    "changed": 5
+   },
+   "music21": {
+    "added": 0,
     "removed": 0,
-    "changed": 0
+    "changed": 1
+   },
+   "pytest": {
+    "added": 0,
+    "removed": 0,
+    "changed": 2
+   },
+   "sentry": {
+    "added": 0,
+    "removed": 2,
+    "changed": 8
    }
   },
-  "items": [],
-  "commit": "b145e5c4f"
+  "items": [
+   [
+    "ansible",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "ansible",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "ansible",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "ansible",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "astropy",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "astropy",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "astropy",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "astropy",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "astropy",
+    "added",
+    "too-complex",
+    "*'value' is too complex. The McCabe rating is 17*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "too-complex",
+    "*'find_directory_elements' is too complex. The McCabe rating is 11*"
+   ],
+   [
+    "coverage",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "django",
+    "removed",
+    "too-complex",
+    "*'normalize_choices' is too complex. The McCabe rating is 11*"
+   ],
+   [
+    "home-assistant",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "home-assistant",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "home-assistant",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "home-assistant",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "home-assistant",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "home-assistant",
+    "removed",
+    "too-complex",
+    "*'_get_media_types_from_query' is too complex. The McCabe rating is 11*"
+   ],
+   [
+    "music21",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "pytest",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "pytest",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "sentry",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "sentry",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "sentry",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "sentry",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "sentry",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "sentry",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "sentry",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "sentry",
+    "changed",
+    "too-complex",
+    "```diff"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-complex",
+    "*'resolve_arithmetic' is too complex. The McCabe rating is 11*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "too-complex",
+    "*'process_result_internal' is too complex. The McCabe rating is 11*"
+   ]
+  ],
+  "commit": "f29f616fe"
  },
  "10568": {
   "date": "2026-08-12",
@@ -13071,8 +13258,8 @@
   "commit": "96ed40d9d"
  },
  "11689": {
-  "date": "2026-12-05",
-  "added": 264,
+  "date": "2026-12-10",
+  "added": 262,
   "removed": 4,
   "changed": 0,
   "projects": {
@@ -13087,7 +13274,7 @@
     "changed": 0
    },
    "black": {
-    "added": 3,
+    "added": 1,
     "removed": 0,
     "changed": 0
    },
@@ -13570,8 +13757,8 @@
    [
     "astropy",
     "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
+    "bad-dunder-name",
+    "*Bad or misspelled dunder method name __replace__.*"
    ],
    [
     "astropy",
@@ -14360,18 +14547,6 @@
     "*Using open without explicitly specifying an encoding*"
    ],
    [
-    "black",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "black",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
     "django",
     "added",
     "unspecified-encoding",
@@ -14732,7 +14907,7 @@
     "*Using open without explicitly specifying an encoding*"
    ]
   ],
-  "commit": "5fa5f9676"
+  "commit": "cc730d8bf"
  },
  "11690": {
   "date": "2026-11-18",
@@ -16095,15 +16270,6 @@
   ],
   "commit": "28ca15ec4"
  },
- "11803": {
-  "date": "2026-11-19",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "568060891"
- },
  "11805": {
   "date": "2026-11-19",
   "added": 0,
@@ -16284,67 +16450,13 @@
   "commit": "943a55857"
  },
  "11823": {
-  "date": "2026-11-14",
-  "added": 7,
+  "date": "2026-12-11",
+  "added": 0,
   "removed": 0,
   "changed": 0,
-  "projects": {
-   "astropy": {
-    "added": 1,
-    "removed": 0,
-    "changed": 0
-   },
-   "pytest": {
-    "added": 6,
-    "removed": 0,
-    "changed": 0
-   }
-  },
-  "items": [
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Instance of 'ndarray' has no 'mask' member*"
-   ],
-   [
-    "pytest",
-    "added",
-    "deprecated-attribute",
-    "*Using deprecated attribute 'sys.last_type'*"
-   ],
-   [
-    "pytest",
-    "added",
-    "deprecated-attribute",
-    "*Using deprecated attribute 'sys.last_value'*"
-   ],
-   [
-    "pytest",
-    "added",
-    "deprecated-attribute",
-    "*Using deprecated attribute 'sys.last_traceback'*"
-   ],
-   [
-    "pytest",
-    "added",
-    "deprecated-attribute",
-    "*Using deprecated attribute 'sys.last_type'*"
-   ],
-   [
-    "pytest",
-    "added",
-    "deprecated-attribute",
-    "*Using deprecated attribute 'sys.last_value'*"
-   ],
-   [
-    "pytest",
-    "added",
-    "deprecated-attribute",
-    "*Using deprecated attribute 'sys.last_traceback'*"
-   ]
-  ],
-  "commit": "f7d083929"
+  "projects": {},
+  "items": [],
+  "commit": "736e5ad17"
  },
  "11824": {
   "date": "2026-11-15",
@@ -20930,5 +21042,109 @@
   "projects": {},
   "items": [],
   "commit": "dc60db897"
+ },
+ "11967": {
+  "date": "2026-12-10",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "7a296415c"
+ },
+ "11973": {
+  "date": "2026-12-11",
+  "added": 2,
+  "removed": 5,
+  "changed": 3,
+  "projects": {
+   "astropy": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   },
+   "music21": {
+    "added": 0,
+    "removed": 2,
+    "changed": 0
+   },
+   "pandas": {
+    "added": 1,
+    "removed": 3,
+    "changed": 3
+   }
+  },
+  "items": [
+   [
+    "astropy",
+    "added",
+    "redefined-variable-type",
+    "*Redefinition of unit type from astropy.units.core.CompositeUnit to astropy.units.structured.StructuredUnit*"
+   ],
+   [
+    "music21",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value clean[roman.RomanNumeral] is used in an iterating context*"
+   ],
+   [
+    "music21",
+    "removed",
+    "not-an-iterable",
+    "*Non-iterable value parsed[roman.RomanNumeral] is used in an iterating context*"
+   ],
+   [
+    "pandas",
+    "changed",
+    "redefined-variable-type",
+    "Moved from `849:16`-`849:73` to `847:16`-`847:72`."
+   ],
+   [
+    "pandas",
+    "changed",
+    "redefined-variable-type",
+    "```diff"
+   ],
+   [
+    "pandas",
+    "changed",
+    "redefined-variable-type",
+    "Moved from `530:16`-`530:47` to `532:16`-`532:43`."
+   ],
+   [
+    "pandas",
+    "added",
+    "redefined-variable-type",
+    "*Redefinition of subset type from tuple to pandas.core.indexes.base.Index*"
+   ],
+   [
+    "pandas",
+    "removed",
+    "redefined-variable-type",
+    "*Redefinition of result type from pandas.core.series.Series to pandas.core.frame.DataFrame*"
+   ],
+   [
+    "pandas",
+    "removed",
+    "redefined-variable-type",
+    "*Redefinition of target type from list to pandas.core.indexes.base.Index*"
+   ],
+   [
+    "pandas",
+    "removed",
+    "redefined-variable-type",
+    "*Redefinition of result type from pandas.core.frame.DataFrame to pandas.core.series.Series*"
+   ]
+  ],
+  "commit": "7dd6b0ed6"
+ },
+ "11974": {
+  "date": "2026-12-11",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "83ed4db7e"
  }
 }

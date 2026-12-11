@@ -1,8 +1,8 @@
 {
- "snapshot": "2026-12-10",
+ "snapshot": "2026-12-11",
  "owner": "Pierre-Sassoulas",
- "open_total": 214,
- "open_own": 20,
+ "open_total": 223,
+ "open_own": 23,
  "prs": [
   {
    "n": 5401,
@@ -21,7 +21,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 0,
    "cifail": 0,
@@ -51,7 +51,7 @@
    ],
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -85,7 +85,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -115,7 +115,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 0,
    "cifail": 0,
@@ -146,7 +146,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 0,
    "cifail": 0,
@@ -174,7 +174,7 @@
    ],
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -211,7 +211,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -244,7 +244,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 0,
    "cifail": 0,
@@ -278,7 +278,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "CHANGES_REQUESTED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -320,7 +320,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "failing",
    "citot": 46,
    "cifail": 1,
@@ -349,7 +349,7 @@
    ],
    "milestone": "5.0.0",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 4,
    "cifail": 0,
@@ -387,7 +387,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "CHANGES_REQUESTED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -421,7 +421,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "CHANGES_REQUESTED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 42,
    "cifail": 0,
@@ -457,7 +457,7 @@
    ],
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 4,
    "cifail": 0,
@@ -494,7 +494,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -527,7 +527,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -561,7 +561,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 1,
    "cifail": 0,
@@ -587,7 +587,7 @@
    "size": 870,
    "files": 22,
    "created": "2026-04-02",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "labels": [
     "Maintenance",
     "Skip news :mute:"
@@ -595,8 +595,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 45,
+   "ci": "awaiting-approval",
+   "citot": 2,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -4183,34 +4183,6 @@
    ]
   },
   {
-   "n": 11803,
-   "a": "marksmayo",
-   "t": "Avoid walking the same subtree more than once in four checks",
-   "draft": false,
-   "size": 325,
-   "files": 10,
-   "created": "2026-11-10",
-   "updated": "2026-12-04",
-   "labels": [
-    "performance"
-   ],
-   "milestone": "4.3.0",
-   "rd": "CHANGES_REQUESTED",
-   "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 45,
-   "cifail": 0,
-   "nrev": 1,
-   "mrev": [
-    "Pierre-Sassoulas"
-   ],
-   "links": [],
-   "lastcom": [
-    "Pierre-Sassoulas",
-    "2026-12-04"
-   ]
-  },
-  {
    "n": 11805,
    "a": "marksmayo",
    "t": "Only treat a nested break as permissive in if-node inference",
@@ -4251,7 +4223,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "CONFLICTING",
    "ci": "green",
    "citot": 45,
    "cifail": 0,
@@ -4525,7 +4497,7 @@
    "size": 87,
    "files": 10,
    "created": "2026-11-17",
-   "updated": "2026-11-17",
+   "updated": "2026-12-10",
    "labels": [
     "Enhancement ✨",
     "Checkers"
@@ -4534,7 +4506,7 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 5,
+   "citot": 7,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -4546,8 +4518,8 @@
     ]
    ],
    "lastcom": [
-    "-",
-    "-"
+    "Pierre-Sassoulas",
+    "2026-12-10"
    ]
   },
   {
@@ -4558,7 +4530,7 @@
    "size": 123,
    "files": 4,
    "created": "2026-11-17",
-   "updated": "2026-11-17",
+   "updated": "2026-12-10",
    "labels": [
     "typing",
     "False Positive 🦟",
@@ -4567,8 +4539,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 50,
+   "ci": "awaiting-approval",
+   "citot": 52,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -4580,8 +4552,8 @@
     ]
    ],
    "lastcom": [
-    "github-actions",
-    "2026-11-17"
+    "Pierre-Sassoulas",
+    "2026-12-10"
    ]
   },
   {
@@ -4592,7 +4564,7 @@
    "size": 198,
    "files": 6,
    "created": "2026-11-17",
-   "updated": "2026-11-17",
+   "updated": "2026-12-10",
    "labels": [
     "False Negative 🦋",
     "C: used-before-assignment"
@@ -4600,8 +4572,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 32,
+   "ci": "awaiting-approval",
+   "citot": 34,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -4613,8 +4585,8 @@
     ]
    ],
    "lastcom": [
-    "github-actions",
-    "2026-11-17"
+    "Pierre-Sassoulas",
+    "2026-12-10"
    ]
   },
   {
@@ -4625,7 +4597,7 @@
    "size": 117,
    "files": 7,
    "created": "2026-11-17",
-   "updated": "2026-11-17",
+   "updated": "2026-12-10",
    "labels": [
     "False Negative 🦋",
     "dataclasses"
@@ -4633,15 +4605,15 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 48,
+   "ci": "awaiting-approval",
+   "citot": 52,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [],
    "lastcom": [
-    "github-actions",
-    "2026-11-17"
+    "cleoanka",
+    "2026-12-10"
    ]
   },
   {
@@ -5373,7 +5345,7 @@
    "size": 10,
    "files": 3,
    "created": "2026-11-28",
-   "updated": "2026-11-29",
+   "updated": "2026-12-10",
    "labels": [
     "Maintenance",
     "Skip news :mute:"
@@ -5396,8 +5368,8 @@
     ]
    ],
    "lastcom": [
-    "github-actions",
-    "2026-11-29"
+    "grayjk",
+    "2026-12-10"
    ]
   },
   {
@@ -5805,7 +5777,7 @@
    "ci": "green",
    "citot": 47,
    "cifail": 0,
-   "nrev": 1,
+   "nrev": 2,
    "mrev": [
     "Pierre-Sassoulas"
    ],
@@ -6220,6 +6192,198 @@
     "codspeed",
     "2026-12-10"
    ]
+  },
+  {
+   "n": 11965,
+   "a": "shashank11yadav",
+   "t": "Fix a crash in attribute-defined-outside-init when a metaclass lookup fails",
+   "draft": false,
+   "size": 41,
+   "files": 4,
+   "created": "2026-12-10",
+   "updated": "2026-12-10",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     11964,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11966,
+   "a": "robin11030o",
+   "t": "Emit ``consider-using-enumerate`` for a counter incremented by hand in a for loop",
+   "draft": false,
+   "size": 439,
+   "files": 9,
+   "created": "2026-12-10",
+   "updated": "2026-12-10",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     8430,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11968,
+   "a": "joshazmy",
+   "t": "Fix used-before-assignment FP for inner function argument annotations and defaults",
+   "draft": false,
+   "size": 199,
+   "files": 4,
+   "created": "2026-12-10",
+   "updated": "2026-12-10",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11969,
+   "a": "joshazmy",
+   "t": "Fix unnecessary-lambda FP for lambdas assigned in a class body",
+   "draft": false,
+   "size": 50,
+   "files": 4,
+   "created": "2026-12-10",
+   "updated": "2026-12-10",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11970,
+   "a": "joshazmy",
+   "t": "Fix looping-through-iterator false positive for iterators refreshed after the inner loop",
+   "draft": false,
+   "size": 58,
+   "files": 4,
+   "created": "2026-12-10",
+   "updated": "2026-12-10",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11971,
+   "a": "mayur-dhavan",
+   "t": "Extend dangerous-default-value to defaults that read the environment",
+   "draft": false,
+   "size": 205,
+   "files": 5,
+   "created": "2026-12-10",
+   "updated": "2026-12-10",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     10630,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11975,
+   "a": "ParthSharma-2",
+   "t": "feat(similarities): add --scan-self option for same-file duplicate code",
+   "draft": false,
+   "size": 246,
+   "files": 4,
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     1457,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
   }
  ],
  "issues": [
@@ -6265,6 +6429,23 @@
    "state": "open",
    "state_reason": null,
    "title": "# pylint: disable=wrong-spelling-in-comment does not work"
+  },
+  {
+   "comments": 9,
+   "labels": [
+    "Enhancement ✨",
+    "Help wanted 🙏",
+    "duplicate-code",
+    "False Negative 🦋",
+    "High priority",
+    "Hacktoberfest",
+    "Needs PR"
+   ],
+   "number": 1457,
+   "reactions": 10,
+   "state": "open",
+   "state_reason": null,
+   "title": "False negative ``duplicate-code`` when similarities are in the same file"
   },
   {
    "comments": 11,
@@ -6990,6 +7171,19 @@
    "state": "open",
    "state_reason": null,
    "title": "[spelling] Dictionary path is valid only when run from same directory as .pylintrc"
+  },
+  {
+   "comments": 2,
+   "labels": [
+    "Enhancement ✨",
+    "Proposal 📨",
+    "Needs PR"
+   ],
+   "number": 8430,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "Raise a convention message when an index is initialized outside of a for loop instead of using ``enumerate``"
   },
   {
    "comments": 1,
@@ -7922,6 +8116,18 @@
    "state": "open",
    "state_reason": null,
    "title": "Add sphinx references to pylint messages"
+  },
+  {
+   "comments": 1,
+   "labels": [
+    "Enhancement ✨",
+    "Needs PR"
+   ],
+   "number": 10630,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "Extend W0102 dangerous-default-value rule to Include os.getenv and os.environ"
   },
   {
    "comments": 1,

@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-10",
+ "snapshot": "2026-12-11",
  "prs": [
   {
    "n": 2965,
@@ -1890,7 +1890,7 @@
    "milestone": "",
    "size": 50,
    "created": "2026-11-07",
-   "updated": "2026-11-08",
+   "updated": "2026-12-11",
    "ci": "green",
    "cifail": 0,
    "links": []
@@ -2028,11 +2028,11 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 17318,
+   "size": 17424,
    "created": "2026-11-23",
-   "updated": "2026-11-30",
-   "ci": "green",
-   "cifail": 0,
+   "updated": "2026-12-10",
+   "ci": "failing",
+   "cifail": 1,
    "links": []
   },
   {
@@ -2121,7 +2121,7 @@
    "milestone": "",
    "size": 88,
    "created": "2026-11-25",
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -2436,7 +2436,7 @@
    "milestone": "",
    "size": 204,
    "created": "2026-12-07",
-   "updated": "2026-12-07",
+   "updated": "2026-12-11",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -2614,11 +2614,11 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 277,
+   "size": 284,
    "created": "2026-12-10",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "ci": "failing",
-   "cifail": 8,
+   "cifail": 1,
    "links": [
     {
      "ref": "pylint-dev/pylint#8659",
