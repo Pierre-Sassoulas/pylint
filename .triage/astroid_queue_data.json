@@ -2638,12 +2638,16 @@
    "a": "vinilpolepalli",
    "t": "Don't infer a user-defined `namedtuple()` function as `collections.namedtuple`",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠",
+    "T: NamedTuple"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 45,
    "created": "2026-12-10",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": []
