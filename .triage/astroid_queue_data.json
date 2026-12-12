@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-11",
+ "snapshot": "2026-12-12",
  "prs": [
   {
    "n": 2965,
@@ -62,11 +62,11 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "4.5.0",
-   "size": 197,
+   "size": 226,
    "created": "2026-05-10",
-   "updated": "2026-11-14",
-   "ci": "failing",
-   "cifail": 1,
+   "updated": "2026-12-12",
+   "ci": "running",
+   "cifail": 0,
    "links": [
     {
      "ref": "pylint-dev/astroid#1115",
@@ -90,11 +90,11 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 297,
+   "size": 303,
    "created": "2026-05-20",
-   "updated": "2026-10-21",
-   "ci": "failing",
-   "cifail": 1,
+   "updated": "2026-12-12",
+   "ci": "running",
+   "cifail": 0,
    "links": []
   },
   {
@@ -157,8 +157,8 @@
    "milestone": "4.5.0",
    "size": 94,
    "created": "2026-07-30",
-   "updated": "2026-11-14",
-   "ci": "green",
+   "updated": "2026-12-12",
+   "ci": "running",
    "cifail": 0,
    "links": []
   },
@@ -485,8 +485,8 @@
    "milestone": "",
    "size": 53,
    "created": "2026-09-13",
-   "updated": "2026-10-21",
-   "ci": "green",
+   "updated": "2026-12-12",
+   "ci": "running",
    "cifail": 0,
    "links": []
   },
@@ -610,9 +610,9 @@
    "milestone": "",
    "size": 76,
    "created": "2026-09-23",
-   "updated": "2026-10-21",
-   "ci": "failing",
-   "cifail": 1,
+   "updated": "2026-12-12",
+   "ci": "running",
+   "cifail": 0,
    "links": []
   },
   {
@@ -2198,11 +2198,11 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 132,
+   "size": 166,
    "created": "2026-12-02",
-   "updated": "2026-12-02",
-   "ci": "failing",
-   "cifail": 3,
+   "updated": "2026-12-12",
+   "ci": "running",
+   "cifail": 0,
    "links": []
   },
   {
@@ -2648,6 +2648,39 @@
    "size": 45,
    "created": "2026-12-10",
    "updated": "2026-12-11",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3537,
+   "a": "Pierre-Sassoulas",
+   "t": "Do not infer operands that cannot change the result of an operation",
+   "draft": false,
+   "labels": [
+    "Needs review 🔍",
+    "topic-performance"
+   ],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "4.5.0",
+   "size": 157,
+   "created": "2026-12-11",
+   "updated": "2026-12-12",
+   "ci": "running",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3539,
+   "a": "mdemrc",
+   "t": "Match positional-only arguments with their defaults",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 59,
+   "created": "2026-12-12",
+   "updated": "2026-12-12",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": []

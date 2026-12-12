@@ -374,6 +374,20 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11978: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (12 December), +18/-1 by mdemrc, no issue: <code>unspecified-encoding</code> crashed with <code>AttributeError</code> on <code>node.func.attrname</code> when <code>Path.read_text</code> is called through a plain name (<code>read_text = Path.read_text; read_text(p)</code>). Uses the already computed name instead. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held.',
+        'Approve the run, review, merge (crash, 4.2.1 backport candidate).',
+    ),
+    11979: (
+        'approve',
+        'held',
+        'confirmed',
+        'New (12 December), +27/-5 by sohan-bhat, closes 9190 (Crash): <code>has_known_bases</code> only guarded a class being its own direct base, so two classes reaching each other through their bases (base bound to a subclass under <code>TYPE_CHECKING</code>) hit <code>RecursionError</code>. Now marks the class unknown before walking, which ends any cycle. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held.',
+        'Approve the run, review, merge (crash, 4.2.1 backport candidate).',
+    ),
     11971: (
         'approve',
         'held',
@@ -499,13 +513,6 @@ V = {
         'confirmed',
         'New (8 December), 43 lines by fonsecajohn (author of merged 11920, 11926) for issue 9908 (no other PR): with postponed annotations a string type alias (<code>Alias: TypeAlias = "list[T]"</code>) is inferred as <code>str</code>, so <code>x: Alias[int]</code> got <code>invalid-sequence-index</code>. Now skipped inside annotations when evaluation is postponed. Diff read 8 December: no CI or config files, no risky calls, ASCII only. Runs held. Runs approved 10 December. CI 10 December: tests green, primer no effect, <code>pre-commit.ci</code> red (formatting or lint in the diff).',
         'Wait for the author to fix pre-commit (FP, 4.3.0).',
-    ),
-    11938: (
-        'author',
-        'question',
-        'confirmed',
-        'New (7 December), 26 lines by shashank11yadav (also 11879) for issue 11937 (own report, no other PR): the deprecation table listed <code>unittest.makeSuite</code>/<code>findTestCases</code>/<code>getTestCaseNames</code> but inferred qnames are <code>unittest.loader.*</code>, so <code>deprecated-method</code> never fired. Fixes the qnames, functional test limited to Python 3.11-3.12. New messages (FN): 4.3.0. Diff read 7 December: no CI or config files, no risky calls, ASCII only. Runs approved 8 December: green, primer no effect. 10 December 07:42 you asked on <code>stdlib.py:290</code>: is this interpreter dependent or was it always wrong? Waiting on the answer. 10 December 15:58 the author answered: the qualified names match the definitions in <code>unittest.loader</code>; will confirm which interpreter versions still expose the short names before pushing.',
-        "Wait for the author's version check, then merge (FN, 4.3.0).",
     ),
     11928: (
         "approve",
@@ -1306,6 +1313,13 @@ V = {
         "Retrigger. The size needs a primer run before review.",
     ),
     # ---- author's move ----------------------------------------------------
+    11977: (
+        'author',
+        'red',
+        'confirmed',
+        'New (12 December), +190/-9 by mottopanikeiku, closes 7460 (FN): <code>undefined-variable</code> when a name is read after <code>del</code> (was silent, raises <code>UnboundLocalError</code> at runtime). CI ran: only the <code>pylint</code> self-lint job red. Primer no effect.',
+        'Wait for the author to fix the pylint job, then review (FN, 4.3.0).',
+    ),
     11976: (
         'author',
         'red',
