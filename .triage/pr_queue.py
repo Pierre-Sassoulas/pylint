@@ -86,6 +86,13 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    11981: (
+        'review',
+        'green',
+        'confirmed',
+        'New (12 December), +112/-10 by vinod-codes, closes 11964 like 11965: same root cause (metaclass attribute lookup raising <code>InferenceError</code> instead of <code>NotFoundError</code>) fixed in four other places (<code>match_statements_checker</code>, <code>strings</code>, <code>typecheck</code>, <code>utils.has_dynamic_getattr</code>), not in <code>class_checker</code>, so complementary to 11965, not a duplicate. CI green, primer no effect.',
+        'Review with 11965, merge both (crash, 4.2.1 backport); only one should say Closes 11964.',
+    ),
     11961: (
         'review',
         'green',
@@ -374,6 +381,41 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11989: (
+        'decide',
+        'design',
+        'feature',
+        'New (12 December), +144/-2 by Pratricia, for issue 11980 (new feature request, filed today, not triaged): <code>hash-without-eq</code> (W1642) in the optional <code>eq-without-hash</code> extension. Opened hours after the issue: the request is not agreed yet. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held (extension, docs included).',
+        'Decide on 11980 first (which lints are wanted), then approve the run.',
+    ),
+    11986: (
+        'approve',
+        'held',
+        'feature',
+        'New (12 December), +161/-2 by zsramahi, closes 3297 (FN, Enhancement): <code>unused-variable</code> when a local is assigned in both arms of an if but read only in one. The <code>eval</code> in the diff is in a functional test file (linted, not run). Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held.',
+        'Approve the run, check the primer, review (FN, 4.3.0).',
+    ),
+    11985: (
+        'approve',
+        'held',
+        'fp',
+        "New (12 December), +98 by zsramahi, closes 7293 (FP): no <code>unexpected-keyword-arg</code> on <code>f(**options)</code> after <code>del options['old']</code> in direct dictionary unpacking. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held.",
+        'Approve the run, check the primer, review (FP, 4.3.0).',
+    ),
+    11984: (
+        'approve',
+        'held',
+        'maintenance',
+        "New (12 December), +4/-4 by zsramahi: renames temporary test modules <code>foo</code> so astroid's module cache does not leak them into later functional tests in the same worker. Tests only. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held.",
+        'Approve the run, merge (test isolation, skip news).',
+    ),
+    11982: (
+        'approve',
+        'held',
+        'fp',
+        'New (12 December), +154/-1 by vinod-codes, no issue: <code>unreachable</code> false positive after a terminating call that only runs on some paths (<code>_ = sys.exit(1) if c else 2</code>); <code>is_terminating_func</code> now looks at where the call sits. Touches the same helper as your 11974. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held.',
+        'Approve the run, check the primer, review (FP, 4.3.0; rebase conflict with 11974 likely).',
+    ),
     11978: (
         'review',
         'running',
@@ -1313,6 +1355,13 @@ V = {
         "Retrigger. The size needs a primer run before review.",
     ),
     # ---- author's move ----------------------------------------------------
+    11988: (
+        'author',
+        'red',
+        'fp',
+        'New (12 December), +26/-19 by LJimmy007 (re-opened as 11987 with a wrong body, closed): <code>unspecified-encoding</code> missed <code>Path.write_text()</code> when the text contains a lowercase <code>b</code> (mode check read the text as mode). pre-commit.ci red, other runs held. Touches the same function as 11978. Diff read: checker and tests only, ASCII only.',
+        'Wait for the author to fix pre-commit, then approve the run (FN, 4.3.0).',
+    ),
     11977: (
         'author',
         'red',

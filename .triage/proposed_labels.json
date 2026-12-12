@@ -1,4 +1,69 @@
 {
- "astroid": {},
- "pylint": {}
+ "astroid": {
+  "3540": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨",
+    "inference"
+   ]
+  },
+  "3542": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳"
+   ]
+  },
+  "3543": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ]
+  }
+ },
+ "pylint": {
+  "11981": {
+   "kind": "pr",
+   "labels": [
+    "Crash 💥"
+   ]
+  },
+  "11982": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "11984": {
+   "kind": "pr",
+   "labels": [
+    "Maintenance",
+    "Skip news :mute:"
+   ]
+  },
+  "11985": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "11986": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋"
+   ]
+  },
+  "11988": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋"
+   ]
+  },
+  "11989": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨"
+   ]
+  }
+ }
 }
