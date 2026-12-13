@@ -1,23 +1,4 @@
 {
  "astroid": {},
- "pylint": {
-  "12002": {
-   "kind": "pr",
-   "labels": [
-    "Bug :beetle:"
-   ]
-  },
-  "12003": {
-   "kind": "pr",
-   "labels": [
-    "Enhancement ✨"
-   ]
-  },
-  "12004": {
-   "kind": "pr",
-   "labels": [
-    "Enhancement ✨"
-   ]
-  }
- }
+ "pylint": {}
 }
