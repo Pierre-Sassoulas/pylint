@@ -375,18 +375,18 @@ V = {
     ),
     # ---- approve the workflow run ----------------------------------------
     12004: (
-        'approve',
-        'held',
+        'review',
+        'running',
         'feature',
-        'New check path-join-with-absolute-path (os.path.join / Path / with absolute right side) in stdlib checker. Closes 2972 (Needs PR, accepted). +292/-4, diff read clean; also touches pyreverse colorized test outputs.',
-        'Approve runs, then review; ask why pyreverse outputs change.',
+        'New check path-join-with-absolute-path (os.path.join / Path / with absolute right side) in stdlib checker. Closes 2972 (Needs PR, accepted). +292/-4, diff read clean; also touches pyreverse colorized test outputs. Runs approved 13 December night.',
+        'Wait for CI, then review.',
     ),
     12003: (
-        'approve',
-        'held',
+        'review',
+        'running',
         'feature',
-        'New checker C2504 unnecessary-encoding-declaration (UTF-8 PEP 263 cookie) in UnicodeChecker. Closes 3106 (Needs PR, accepted). +271/-1, diff read clean.',
-        'Approve runs, then review. Pierre in 3106 leaned to flagging any declaration, not only utf-8.',
+        'New checker C2504 unnecessary-encoding-declaration (UTF-8 PEP 263 cookie) in UnicodeChecker. Closes 3106 (Needs PR, accepted). +271/-1, diff read clean. Runs approved 13 December night.',
+        'Wait for CI, then review.',
     ),
     12002: (
         'review',
@@ -431,11 +431,11 @@ V = {
         'Review.',
     ),
     11991: (
-        'approve',
-        'held',
+        'review',
+        'running',
         'confirmed',
-        'New (13 December), +82/-12 by phatstraws, no issue: pyreverse dropped positional-only and keyword-only parameters in printed method signatures (<code>printer.py</code>, <code>utils.py</code>). Diff read 13 December: no CI or config files, no risky calls, ASCII only. Runs held.  Runs approved 13 December. Same head, runs held again after approval. Runs approved 13 December evening. Red 13 December: no changelog fragment, and pylint self-lint flags `parsed_args == []` in tests/pyreverse/test_printer.py. New push f29c9a557: fragment + `not parsed_args`, read clean. Runs held again.',
-        'Approve runs, then review.',
+        'New (13 December), +82/-12 by phatstraws, no issue: pyreverse dropped positional-only and keyword-only parameters in printed method signatures (<code>printer.py</code>, <code>utils.py</code>). Diff read 13 December: no CI or config files, no risky calls, ASCII only. Runs held.  Runs approved 13 December. Same head, runs held again after approval. Runs approved 13 December evening. Red 13 December: no changelog fragment, and pylint self-lint flags `parsed_args == []` in tests/pyreverse/test_printer.py. New push f29c9a557: fragment + `not parsed_args`, read clean. Runs held again. Runs approved 13 December night.',
+        'Wait for CI, then review.',
     ),
     11993: (
         'review',
