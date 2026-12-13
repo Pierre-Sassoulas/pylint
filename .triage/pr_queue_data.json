@@ -1,7 +1,7 @@
 {
  "snapshot": "2026-12-13",
  "owner": "Pierre-Sassoulas",
- "open_total": 238,
+ "open_total": 239,
  "open_own": 25,
  "prs": [
   {
@@ -6537,8 +6537,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
-   "citot": 3,
+   "ci": "running",
+   "citot": 31,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6564,8 +6564,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
-   "citot": 5,
+   "ci": "running",
+   "citot": 17,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6590,8 +6590,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
-   "citot": 4,
+   "ci": "running",
+   "citot": 32,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6622,8 +6622,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
-   "citot": 4,
+   "ci": "running",
+   "citot": 32,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6668,10 +6668,10 @@
   {
    "n": 11989,
    "a": "Pratricia",
-   "t": "Add hash and dataclass checks to the eq-without-hash extension",
+   "t": "Add three hash/eq consistency checks to the eq-without-hash extension",
    "draft": false,
-   "size": 409,
-   "files": 15,
+   "size": 611,
+   "files": 21,
    "created": "2026-12-12",
    "updated": "2026-12-13",
    "labels": [
@@ -6699,13 +6699,15 @@
    "size": 23,
    "files": 4,
    "created": "2026-12-12",
-   "updated": "2026-12-12",
-   "labels": [],
+   "updated": "2026-12-13",
+   "labels": [
+    "Bug :beetle:"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
-   "citot": 3,
+   "ci": "running",
+   "citot": 26,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6730,12 +6732,15 @@
    "files": 4,
    "created": "2026-12-13",
    "updated": "2026-12-13",
-   "labels": [],
+   "labels": [
+    "Bug :beetle:",
+    "pyreverse"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 32,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6754,6 +6759,38 @@
    "files": 5,
    "created": "2026-12-13",
    "updated": "2026-12-13",
+   "labels": [
+    "False Negative 🦋"
+   ],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "running",
+   "citot": 31,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     10371,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11994,
+   "a": "Jigokuraku01",
+   "t": "Fix used-before-assignment when a later method shadows a name in a signature",
+   "draft": true,
+   "size": 72,
+   "files": 4,
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
    "labels": [],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
@@ -6765,7 +6802,7 @@
    "mrev": [],
    "links": [
     [
-     10371,
+     4066,
      "",
      ""
     ]
@@ -6989,6 +7026,19 @@
    "state": "open",
    "state_reason": null,
    "title": "Have a way to require type annotations"
+  },
+  {
+   "comments": 2,
+   "labels": [
+    "Astroid",
+    "False Positive 🦟",
+    "Needs PR"
+   ],
+   "number": 4066,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "False positive used-before-assignment for return type"
   },
   {
    "comments": 0,

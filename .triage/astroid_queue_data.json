@@ -1629,7 +1629,7 @@
    "milestone": "",
    "size": 90,
    "created": "2026-10-27",
-   "updated": "2026-12-06",
+   "updated": "2026-12-13",
    "ci": "green",
    "cifail": 0,
    "links": [
@@ -2792,12 +2792,15 @@
    "a": "Jigokuraku01",
    "t": "Recognize yield expressions nested in function calls",
    "draft": true,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 29,
    "created": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-13",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -2819,7 +2822,9 @@
    "a": "Pratricia",
    "t": "Accept a symlinked stdlib directory in is_stdlib_path",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 91,
@@ -2847,7 +2852,10 @@
    "a": "vinod-codes",
    "t": "Keep uninferable plain items when inferring a Dict with unpacking",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 61,
