@@ -21034,15 +21034,6 @@
   "items": [],
   "commit": "dc60db897"
  },
- "11965": {
-  "date": "2026-12-12",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "99ebc5c23"
- },
  "11967": {
   "date": "2026-12-10",
   "added": 0,
@@ -21201,6 +21192,123 @@
   "items": [],
   "commit": "529f4e594"
  },
+ "11982": {
+  "date": "2026-12-13",
+  "added": 0,
+  "removed": 2,
+  "changed": 0,
+  "projects": {
+   "astropy": {
+    "added": 0,
+    "removed": 2,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "astropy",
+    "removed",
+    "unreachable",
+    "*Unreachable code*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "unreachable",
+    "*Unreachable code*"
+   ]
+  ],
+  "commit": "274616fd3"
+ },
+ "11985": {
+  "date": "2026-12-13",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "274822a9f"
+ },
+ "11986": {
+  "date": "2026-12-13",
+  "added": 6,
+  "removed": 0,
+  "changed": 0,
+  "projects": {
+   "home-assistant": {
+    "added": 3,
+    "removed": 0,
+    "changed": 0
+   },
+   "music21": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   },
+   "sentry": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "home-assistant",
+    "added",
+    "unused-variable",
+    "*Unused variable 'config_entry'*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "unused-variable",
+    "*Unused variable 'config_entry'*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "unused-variable",
+    "*Unused variable 'config_entry'*"
+   ],
+   [
+    "music21",
+    "added",
+    "unused-variable",
+    "*Unused variable 'mxThisDynamic'*"
+   ],
+   [
+    "sentry",
+    "added",
+    "unused-variable",
+    "*Unused variable 'id'*"
+   ],
+   [
+    "sentry",
+    "added",
+    "unused-variable",
+    "*Unused variable 'team_member'*"
+   ]
+  ],
+  "commit": "77207436b"
+ },
+ "11990": {
+  "date": "2026-12-13",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "80e4dada8"
+ },
+ "11991": {
+  "date": "2026-12-13",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "ed2135cd3"
+ },
  "11992": {
   "date": "2026-12-13",
   "added": 0,
@@ -21209,5 +21317,14 @@
   "projects": {},
   "items": [],
   "commit": "0ddec0aaa"
+ },
+ "11993": {
+  "date": "2026-12-13",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "dbdb8686c"
  }
 }
