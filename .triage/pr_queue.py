@@ -381,6 +381,20 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    12002: (
+        'approve',
+        'held',
+        'confirmed',
+        'consider-using-assignment-expr suggestion garbled when the name is n, o or t (str.replace hits `not`). code_style extension. +21/-5, diff read clean, no linked issue.',
+        'Approve runs, then review.',
+    ),
+    12001: (
+        'approve',
+        'held',
+        'confirmed',
+        'consider-using-any-or-all suggests `not any(...)` for a loop that sets found=True, should be `any(...)` (inverted suggestion, for_any_all extension). +55/-4, diff read clean, no linked issue.',
+        'Approve runs, then review.',
+    ),
     11995: (
         'review',
         'running',
@@ -462,15 +476,8 @@ V = {
         'merge',
         'green',
         'confirmed',
-        'New (12 December), +18/-1 by mdemrc, no issue: <code>unspecified-encoding</code> crashed with <code>AttributeError</code> on <code>node.func.attrname</code> when <code>Path.read_text</code> is called through a plain name (<code>read_text = Path.read_text; read_text(p)</code>). Uses the already computed name instead. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs approved 12 December (31 runs over 4 PRs). CI green 12 December, primer no effect.',
-        'Merge (crash), add the 4.2.x backport label.',
-    ),
-    11979: (
-        'merge',
-        'green',
-        'confirmed',
-        'New (12 December), +27/-5 by sohan-bhat, closes 9190 (Crash): <code>has_known_bases</code> only guarded a class being its own direct base, so two classes reaching each other through their bases (base bound to a subclass under <code>TYPE_CHECKING</code>) hit <code>RecursionError</code>. Now marks the class unknown before walking, which ends any cycle. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs approved 12 December (31 runs over 4 PRs). CI green 12 December, primer no effect.',
-        'Merge (crash), add the 4.2.x backport label.',
+        'New (12 December), +18/-1 by mdemrc, no issue: <code>unspecified-encoding</code> crashed with <code>AttributeError</code> on <code>node.func.attrname</code> when <code>Path.read_text</code> is called through a plain name (<code>read_text = Path.read_text; read_text(p)</code>). Uses the already computed name instead. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs approved 12 December (31 runs over 4 PRs). CI green 12 December, primer no effect. Still open after 11965 and 11979 merged; green, BLOCKED only on approval.',
+        'Approve and merge (crash), backport label already on.',
     ),
     11971: (
         'approve',
@@ -513,13 +520,6 @@ V = {
         'feature',
         'New (11 December), +239/-7 by ParthSharma-2, closes 1457 (High priority, FN: <code>duplicate-code</code> ignores duplicates inside one file). Adds opt-in <code>--scan-self</code>: each file is also compared with itself, pairs inside one hash bucket, overlapping ranges skipped. Also changes the report to singular "1 file". Off by default, so no primer effect expected; performance on big files to check. Diff read 11 December: only checker, tests and docs, no risky calls, ASCII only. Runs approved 12 December (31 runs over 4 PRs). CI 12 December: <code>pylint</code>, <code>documentation</code> (generated option docs not committed) and <code>codecov/patch</code> red. Primer no effect (opt-in option).',
         'Wait for the author (regenerate docs, coverage, lint) (High priority FN, 4.3.0).',
-    ),
-    11965: (
-        'merge',
-        'green',
-        'confirmed',
-        'New (10 December), +41 by shashank11yadav (author of 11938), closes 11964 (crash, filed with it): <code>attribute-defined-outside-init</code> crashed with <code>InferenceError</code> when the metaclass lookup could not be inferred (metaclass unpacking an uninferable value); now falls back to <code>klass.getattr(..., class_context=False)</code>. Same shape as the 11947 protected-access fix. Diff read 11 December: only checker, tests and docs, no risky calls, ASCII only. Runs approved 12 December (31 runs over 4 PRs). CI green 12 December, primer no effect.',
-        'Merge (crash), add the 4.2.x backport label. Merge with 11981 (same issue 11964).',
     ),
     11962: (
         'approve',

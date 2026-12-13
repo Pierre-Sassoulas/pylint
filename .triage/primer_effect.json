@@ -21174,23 +21174,14 @@
   "items": [],
   "commit": "c63c301f4"
  },
- "11979": {
-  "date": "2026-12-12",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "03a5046f9"
- },
  "11981": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "529f4e594"
+  "commit": "843dc301d"
  },
  "11982": {
   "date": "2026-12-13",
@@ -21218,7 +21209,7 @@
     "*Unreachable code*"
    ]
   ],
-  "commit": "274616fd3"
+  "commit": "6ee2b0a76"
  },
  "11985": {
   "date": "2026-12-13",
@@ -21325,6 +21316,37 @@
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "dbdb8686c"
+  "commit": "a2d09cc45"
+ },
+ "11994": {
+  "date": "2026-12-13",
+  "added": 1,
+  "removed": 0,
+  "changed": 0,
+  "projects": {
+   "sentry": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "sentry",
+    "added",
+    "unused-variable",
+    "*Unused variable 'T'*"
+   ]
+  ],
+  "commit": "7d0ac9009"
+ },
+ "11996": {
+  "date": "2026-12-13",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "2ab55750f"
  }
 }

@@ -986,7 +986,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -1761,7 +1761,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "not-run",
    "citot": 4,
    "cifail": 0,
@@ -3883,7 +3883,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -4318,7 +4318,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -4471,7 +4471,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -4504,7 +4504,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "awaiting-approval",
    "citot": 7,
    "cifail": 0,
@@ -4538,7 +4538,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "awaiting-approval",
    "citot": 52,
    "cifail": 0,
@@ -4571,7 +4571,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "awaiting-approval",
    "citot": 34,
    "cifail": 0,
@@ -4604,7 +4604,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "awaiting-approval",
    "citot": 52,
    "cifail": 0,
@@ -5188,7 +5188,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "awaiting-approval",
    "citot": 6,
    "cifail": 0,
@@ -5352,7 +5352,7 @@
    ],
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
-   "merge": "UNKNOWN",
+   "merge": "CONFLICTING",
    "ci": "failing",
    "citot": 40,
    "cifail": 7,
@@ -5387,7 +5387,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "awaiting-approval",
    "citot": 2,
    "cifail": 0,
@@ -5644,7 +5644,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -5961,7 +5961,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "failing",
    "citot": 48,
    "cifail": 3,
@@ -6179,7 +6179,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "awaiting-approval",
    "citot": 4,
    "cifail": 0,
@@ -6416,47 +6416,14 @@
    "milestone": "4.2.1",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 49,
+   "ci": "not-run",
+   "citot": 2,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [],
    "lastcom": [
     "codspeed",
-    "2026-12-12"
-   ]
-  },
-  {
-   "n": 11979,
-   "a": "sohan-bhat",
-   "t": "Fix a crash in `has_known_bases` when base classes form a cycle",
-   "draft": false,
-   "size": 32,
-   "files": 4,
-   "created": "2026-12-12",
-   "updated": "2026-12-13",
-   "labels": [
-    "Crash 💥",
-    "backport maintenance/4.2.x"
-   ],
-   "milestone": "4.2.1",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 50,
-   "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
-   "links": [
-    [
-     9190,
-     "",
-     ""
-    ]
-   ],
-   "lastcom": [
-    "github-actions",
     "2026-12-12"
    ]
   },
@@ -6476,21 +6443,15 @@
    "milestone": "4.2.1",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 34,
+   "ci": "green",
+   "citot": 49,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
-   "links": [
-    [
-     11964,
-     "",
-     ""
-    ]
-   ],
+   "links": [],
    "lastcom": [
-    "codspeed",
-    "2026-12-12"
+    "vinod-codes",
+    "2026-12-13"
    ]
   },
   {
@@ -6507,15 +6468,15 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
-   "ci": "not-run",
-   "citot": 2,
+   "merge": "MERGEABLE",
+   "ci": "green",
+   "citot": 47,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [],
    "lastcom": [
-    "vinod-codes",
+    "github-actions",
     "2026-12-13"
    ]
   },
@@ -6534,7 +6495,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "failing",
    "citot": 29,
    "cifail": 1,
@@ -6560,7 +6521,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 50,
    "cifail": 0,
@@ -6592,7 +6553,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 50,
    "cifail": 0,
@@ -6711,13 +6672,13 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "failing",
-   "citot": 41,
-   "cifail": 2,
+   "citot": 45,
+   "cifail": 4,
    "nrev": 0,
    "mrev": [],
    "links": [],
    "lastcom": [
-    "codspeed",
+    "github-actions",
     "2026-12-13"
    ]
   },
@@ -6735,9 +6696,9 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
-   "ci": "not-run",
-   "citot": 2,
+   "merge": "MERGEABLE",
+   "ci": "green",
+   "citot": 47,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6749,7 +6710,7 @@
     ]
    ],
    "lastcom": [
-    "vinod-codes",
+    "github-actions",
     "2026-12-13"
    ]
   },
@@ -6769,8 +6730,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "not-run",
-   "citot": 5,
+   "ci": "green",
+   "citot": 52,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6782,8 +6743,8 @@
     ]
    ],
    "lastcom": [
-    "-",
-    "-"
+    "codecov",
+    "2026-12-13"
    ]
   },
   {
@@ -6802,15 +6763,15 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "not-run",
-   "citot": 5,
-   "cifail": 0,
+   "ci": "failing",
+   "citot": 29,
+   "cifail": 1,
    "nrev": 0,
    "mrev": [],
    "links": [],
    "lastcom": [
-    "-",
-    "-"
+    "codecov",
+    "2026-12-13"
    ]
   },
   {
@@ -6828,8 +6789,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "not-run",
-   "citot": 4,
+   "ci": "green",
+   "citot": 50,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6841,32 +6802,52 @@
     ]
    ],
    "lastcom": [
+    "github-actions",
+    "2026-12-13"
+   ]
+  },
+  {
+   "n": 12001,
+   "a": "parabol123654",
+   "t": "Fix inverted suggestion in consider-using-any-or-all",
+   "draft": false,
+   "size": 59,
+   "files": 4,
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
     "-",
     "-"
    ]
   },
   {
-   "n": 11999,
-   "a": "app/pylint-backport",
-   "t": "[Backport maintenance/4.2.x] Fix a crash in attribute-defined-outside-init when a metaclass lookup fails",
+   "n": 12002,
+   "a": "parabol123654",
+   "t": "Fix garbled suggestion in consider-using-assignment-expr with `not`",
    "draft": false,
-   "size": 41,
+   "size": 26,
    "files": 4,
    "created": "2026-12-13",
    "updated": "2026-12-13",
-   "labels": [
-    "Crash 💥"
-   ],
-   "milestone": "4.2.1",
-   "rd": "APPROVED",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 19,
+   "ci": "awaiting-approval",
+   "citot": 2,
    "cifail": 0,
-   "nrev": 1,
-   "mrev": [
-    "Pierre-Sassoulas"
-   ],
+   "nrev": 0,
+   "mrev": [],
    "links": [],
    "lastcom": [
     "-",
@@ -8086,17 +8067,6 @@
   {
    "comments": 0,
    "labels": [
-    "Crash 💥"
-   ],
-   "number": 9190,
-   "reactions": 0,
-   "state": "open",
-   "state_reason": null,
-   "title": "RecursionError escapes when calculating MRO"
-  },
-  {
-   "comments": 0,
-   "labels": [
     "False Negative 🦋",
     "Needs PR"
    ],
@@ -9070,17 +9040,6 @@
    "state": "open",
    "state_reason": null,
    "title": "unexpected-special-method-signature false positive when `self` is positional-only"
-  },
-  {
-   "comments": 0,
-   "labels": [
-    "Crash 💥"
-   ],
-   "number": 11964,
-   "reactions": 0,
-   "state": "closed",
-   "state_reason": "completed",
-   "title": "Crash in attribute-defined-outside-init when a metaclass unpacks an unresolvable name into `setUp`"
   }
  ]
 }
