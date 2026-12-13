@@ -21458,7 +21458,7 @@
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "ed2135cd3"
+  "commit": "f29c9a557"
  },
  "11992": {
   "date": "2026-12-13",
@@ -21550,5 +21550,732 @@
   "projects": {},
   "items": [],
   "commit": "26074f5cd"
+ },
+ "12003": {
+  "date": "2026-12-13",
+  "added": 114,
+  "removed": 0,
+  "changed": 0,
+  "projects": {
+   "ansible": {
+    "added": 114,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ],
+   [
+    "ansible",
+    "added",
+    "unnecessary-encoding-declaration",
+    "*Unnecessary UTF-8 encoding declaration*"
+   ]
+  ],
+  "commit": "4650dc0de"
+ },
+ "12004": {
+  "date": "2026-12-13",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "749b6feb2"
+ },
+ "12005": {
+  "date": "2026-12-13",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "66bca2c10"
+ },
+ "12006": {
+  "date": "2026-12-13",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "c01d35f70"
  }
 }

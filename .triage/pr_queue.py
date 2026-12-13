@@ -78,6 +78,13 @@ LANES = {
 # n: (lane, verdict-chip-text, chip-class, finding, action)
 V = {
     # ---- merge lane -------------------------------------------------------
+    12001: (
+        "merge",
+        "green",
+        "confirmed",
+        "consider-using-any-or-all suggests `not any(...)` for a loop that sets found=True, should be `any(...)` (inverted suggestion, for_any_all extension). +55/-4, diff read clean, no linked issue. Pierre approved 18:43, labelled Bug + backport 4.2.x, CI green. Author will handle the four review remarks in a follow-up PR; CodSpeed red is cold-start walltime on different hardware (noise).",
+        "Merge, backport label on.",
+    ),
     11640: (
         "author",
         "changes",
@@ -86,6 +93,27 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    11826: (
+        "review",
+        "running",
+        "confirmed",
+        "New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, \"List of rules requiring file traversal\"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the 'pylint features' page; you asked for a human-written rework that fits the whole documentation. 8 December 09:05 the author reworked it: features-page link removed, guidance moved next to the cyclic-import and duplicate-code message details, the run and FAQ pages (+44/-2, 5 .rst files, plus a fragment). Diff read 8 December: docs only, no risky content. Runs held again after the push. Runs approved 9 December. Green 9 December. Author merged main 20:56 keeping both duplicate-code doc sections, after Pierre's change request; readthedocs pending.",
+        "Re-review with draft review-11826.md.",
+    ),
+    11991: (
+        "review",
+        "green",
+        "confirmed",
+        "New (13 December), +82/-12 by phatstraws, no issue: pyreverse dropped positional-only and keyword-only parameters in printed method signatures (<code>printer.py</code>, <code>utils.py</code>). Diff read 13 December: no CI or config files, no risky calls, ASCII only. Runs held.  Runs approved 13 December. Same head, runs held again after approval. Runs approved 13 December evening. Red 13 December: no changelog fragment, and pylint self-lint flags `parsed_args == []` in tests/pyreverse/test_printer.py. New push f29c9a557: fragment + `not parsed_args`, read clean. Runs held again. Runs approved 13 December night. CI green after approved runs.",
+        "Review.",
+    ),
+    11982: (
+        "review",
+        "green",
+        "fp",
+        "New (12 December), +154/-1 by vinod-codes, no issue: <code>unreachable</code> false positive after a terminating call that only runs on some paths (<code>_ = sys.exit(1) if c else 2</code>); <code>is_terminating_func</code> now looks at where the call sits. Touches the same helper as your 11974. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held.  Runs approved 13 December. New push 13 December 6ee2b0a76: tests only, read clean. Runs approved 13 December evening. CI green 13 December evening. Pierre added the 4.2.x backport label 13 December; CI green.",
+        "Approve and merge (backport).",
+    ),
     11961: (
         'review',
         'green',
@@ -275,13 +303,6 @@ V = {
         "New, 426 lines by Julfried: directory-based pyreverse functional tests (regular and namespace packages), sharing the config parsing with the single-file tests. Only the changelog check is red. 8 November: DudeNr33 requested changes (split a test with/without config, reword the <code>.rc</code> paragraph, explain <code>packages</code> vs <code>package_diagrams</code> dirs). Pyreverse primer no effect.",
         "Wait for Julfried; #11789 follows it.",
     ),
-    11826: (
-        "review",
-        "green",
-        "confirmed",
-        "New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, \"List of rules requiring file traversal\"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the 'pylint features' page; you asked for a human-written rework that fits the whole documentation. 8 December 09:05 the author reworked it: features-page link removed, guidance moved next to the cyclic-import and duplicate-code message details, the run and FAQ pages (+44/-2, 5 .rst files, plus a fragment). Diff read 8 December: docs only, no risky content. Runs held again after the push. Runs approved 9 December. Green 9 December.",
-        "Review, merge (docs, 4.2.0 final).",
-    ),
     11833: (
         "review",
         "docs",
@@ -374,33 +395,12 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
-    12004: (
-        'review',
-        'running',
-        'feature',
-        'New check path-join-with-absolute-path (os.path.join / Path / with absolute right side) in stdlib checker. Closes 2972 (Needs PR, accepted). +292/-4, diff read clean; also touches pyreverse colorized test outputs. Runs approved 13 December night.',
-        'Wait for CI, then review.',
-    ),
-    12003: (
-        'review',
-        'running',
-        'feature',
-        'New checker C2504 unnecessary-encoding-declaration (UTF-8 PEP 263 cookie) in UnicodeChecker. Closes 3106 (Needs PR, accepted). +271/-1, diff read clean. Runs approved 13 December night.',
-        'Wait for CI, then review.',
-    ),
     12002: (
         'review',
         'green',
         'confirmed',
         'consider-using-assignment-expr suggestion garbled when the name is n, o or t (str.replace hits `not`). code_style extension. +21/-5, diff read clean, no linked issue. CI green except CodSpeed cold-start walltime (runner noise).',
         'Review.',
-    ),
-    12001: (
-        'merge',
-        'green',
-        'confirmed',
-        'consider-using-any-or-all suggests `not any(...)` for a loop that sets found=True, should be `any(...)` (inverted suggestion, for_any_all extension). +55/-4, diff read clean, no linked issue. Pierre approved 18:43, labelled Bug + backport 4.2.x, CI green.',
-        'Merge.',
     ),
     11995: (
         'retrigger',
@@ -429,13 +429,6 @@ V = {
         'confirmed',
         'New (12 December), +19/-4 by luxiaoyu070, closes 2483 (Bug): Google docstring <code>param (not a type): desc</code> raised both <code>missing-param-doc</code> and <code>missing-type-doc</code>; description now kept when the type is unrecognized. Diff read 13 December: no CI or config files, no risky calls, ASCII only. Runs held.  Runs approved 13 December. CI green 13 December.',
         'Review.',
-    ),
-    11991: (
-        'review',
-        'running',
-        'confirmed',
-        'New (13 December), +82/-12 by phatstraws, no issue: pyreverse dropped positional-only and keyword-only parameters in printed method signatures (<code>printer.py</code>, <code>utils.py</code>). Diff read 13 December: no CI or config files, no risky calls, ASCII only. Runs held.  Runs approved 13 December. Same head, runs held again after approval. Runs approved 13 December evening. Red 13 December: no changelog fragment, and pylint self-lint flags `parsed_args == []` in tests/pyreverse/test_printer.py. New push f29c9a557: fragment + `not parsed_args`, read clean. Runs held again. Runs approved 13 December night.',
-        'Wait for CI, then review.',
     ),
     11993: (
         'review',
@@ -471,13 +464,6 @@ V = {
         'maintenance',
         "New (12 December), +4/-4 by zsramahi: renames temporary test modules <code>foo</code> so astroid's module cache does not leak them into later functional tests in the same worker. Tests only. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held.  Runs approved 13 December. Only Changelog Entry Check red: it ran before the Skip news label.",
         'Rerun the changelog check, then review.',
-    ),
-    11982: (
-        'review',
-        'green',
-        'fp',
-        'New (12 December), +154/-1 by vinod-codes, no issue: <code>unreachable</code> false positive after a terminating call that only runs on some paths (<code>_ = sys.exit(1) if c else 2</code>); <code>is_terminating_func</code> now looks at where the call sits. Touches the same helper as your 11974. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held.  Runs approved 13 December. New push 13 December 6ee2b0a76: tests only, read clean. Runs approved 13 December evening. CI green 13 December evening.',
-        'Review.',
     ),
     11971: (
         'approve',
@@ -1397,6 +1383,20 @@ V = {
         "Retrigger. The size needs a primer run before review.",
     ),
     # ---- author's move ----------------------------------------------------
+    12004: (
+        "author",
+        "red",
+        "feature",
+        "New check path-join-with-absolute-path (os.path.join / Path / with absolute right side) in stdlib checker. Closes 2972 (Needs PR, accepted). +292/-4, diff read clean; also touches pyreverse colorized test outputs. Runs approved 13 December night. Red: generated messages doc not committed (tox -e docs leaves a diff), readthedocs red.",
+        "Wait for author (commit generated docs).",
+    ),
+    12003: (
+        "author",
+        "red",
+        "feature",
+        "New checker C2504 unnecessary-encoding-declaration (UTF-8 PEP 263 cookie) in UnicodeChecker. Closes 3106 (Needs PR, accepted). +271/-1, diff read clean. Runs approved 13 December night. Red: pylint self-lint spelling 'honoured' in pylint/checkers/unicode.py, documentation job red.",
+        "Wait for author (spelling + regenerate docs).",
+    ),
     11988: (
         'author',
         'red',
