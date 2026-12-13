@@ -1,25 +1,4 @@
 {
  "astroid": {},
- "pylint": {
-  "11994": {
-   "kind": "pr",
-   "labels": [
-    "False Positive 🦟",
-    "C: used-before-assignment"
-   ]
-  },
-  "11995": {
-   "kind": "pr",
-   "labels": [
-    "Documentation :green_book:",
-    "Skip news :mute:"
-   ]
-  },
-  "11996": {
-   "kind": "pr",
-   "labels": [
-    "Enhancement ✨"
-   ]
-  }
- }
+ "pylint": {}
 }
