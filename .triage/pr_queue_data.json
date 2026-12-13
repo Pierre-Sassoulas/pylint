@@ -1,8 +1,8 @@
 {
- "snapshot": "2026-12-12",
+ "snapshot": "2026-12-13",
  "owner": "Pierre-Sassoulas",
- "open_total": 234,
- "open_own": 24,
+ "open_total": 238,
+ "open_own": 25,
  "prs": [
   {
    "n": 5401,
@@ -2436,10 +2436,10 @@
    "a": "Julfried",
    "t": "Add directory-based Pyreverse functional tests",
    "draft": false,
-   "size": 426,
-   "files": 19,
+   "size": 454,
+   "files": 113,
    "created": "2026-10-14",
-   "updated": "2026-11-08",
+   "updated": "2026-12-12",
    "labels": [
     "Enhancement ✨",
     "pyreverse",
@@ -2448,17 +2448,17 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "failing",
-   "citot": 53,
-   "cifail": 3,
+   "ci": "green",
+   "citot": 48,
+   "cifail": 0,
    "nrev": 1,
    "mrev": [
     "DudeNr33"
    ],
    "links": [],
    "lastcom": [
-    "github-actions",
-    "2026-11-08"
+    "codspeed",
+    "2026-12-12"
    ]
   },
   {
@@ -6180,8 +6180,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 49,
+   "ci": "green",
+   "citot": 50,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6193,7 +6193,7 @@
     ]
    ],
    "lastcom": [
-    "codspeed",
+    "github-actions",
     "2026-12-12"
    ]
   },
@@ -6348,7 +6348,7 @@
    "size": 246,
    "files": 4,
    "created": "2026-12-11",
-   "updated": "2026-12-11",
+   "updated": "2026-12-12",
    "labels": [
     "duplicate-code",
     "False Negative 🦋"
@@ -6356,9 +6356,9 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 43,
-   "cifail": 1,
+   "ci": "failing",
+   "citot": 52,
+   "cifail": 3,
    "nrev": 0,
    "mrev": [],
    "links": [
@@ -6369,8 +6369,8 @@
     ]
    ],
    "lastcom": [
-    "-",
-    "-"
+    "github-actions",
+    "2026-12-12"
    ]
   },
   {
@@ -6447,15 +6447,15 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 39,
+   "ci": "green",
+   "citot": 48,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [],
    "lastcom": [
-    "-",
-    "-"
+    "codspeed",
+    "2026-12-12"
    ]
   },
   {
@@ -6473,8 +6473,8 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 46,
+   "ci": "green",
+   "citot": 49,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6486,8 +6486,8 @@
     ]
    ],
    "lastcom": [
-    "-",
-    "-"
+    "github-actions",
+    "2026-12-12"
    ]
   },
   {
@@ -6668,15 +6668,69 @@
   {
    "n": 11989,
    "a": "Pratricia",
-   "t": "Add a `hash-without-eq` check to the `eq-without-hash` extension",
+   "t": "Add hash and dataclass checks to the eq-without-hash extension",
    "draft": false,
-   "size": 146,
-   "files": 9,
+   "size": 409,
+   "files": 15,
    "created": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-13",
    "labels": [
     "Enhancement ✨"
    ],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11990,
+   "a": "luxiaoyu070",
+   "t": "Keep Google parameter descriptions when a type is unrecognized",
+   "draft": false,
+   "size": 23,
+   "files": 4,
+   "created": "2026-12-12",
+   "updated": "2026-12-12",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     2483,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11991,
+   "a": "phatstraws",
+   "t": "Include positional-only and keyword-only parameters in pyreverse",
+   "draft": false,
+   "size": 94,
+   "files": 4,
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "labels": [],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
@@ -6686,6 +6740,36 @@
    "nrev": 0,
    "mrev": [],
    "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 11993,
+   "a": "vinod-codes",
+   "t": "Fix implicit-str-concat false negative for single-argument calls",
+   "draft": false,
+   "size": 155,
+   "files": 5,
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     10371,
+     "",
+     ""
+    ]
+   ],
    "lastcom": [
     "-",
     "-"
@@ -6766,6 +6850,18 @@
    "state": "open",
    "state_reason": null,
    "title": "``duplicate-code`` are always counted on the last module checked"
+  },
+  {
+   "comments": 4,
+   "labels": [
+    "Bug :beetle:",
+    "Needs investigation 🔬"
+   ],
+   "number": 2483,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "docparams raise missing-type-doc without missing-param-doc for Google docstrings"
   },
   {
    "comments": 2,
@@ -8458,6 +8554,18 @@
    "state": "open",
    "state_reason": null,
    "title": "Expand to ``use-implicit-booleaness-not-len`` to catch `len(iterable) == 0` and `>0`"
+  },
+  {
+   "comments": 5,
+   "labels": [
+    "False Negative 🦋",
+    "Needs specification :closed_lock_with_key:"
+   ],
+   "number": 10371,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "W1404: implicit-str-concat does not work for single-argument function calls"
   },
   {
    "comments": 2,

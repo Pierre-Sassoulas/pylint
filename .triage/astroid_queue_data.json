@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-12",
+ "snapshot": "2026-12-13",
  "prs": [
   {
    "n": 2965,
@@ -65,7 +65,7 @@
    "size": 234,
    "created": "2026-05-10",
    "updated": "2026-12-12",
-   "ci": "running",
+   "ci": "failing",
    "cifail": 1,
    "links": [
     {
@@ -155,7 +155,7 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "4.5.0",
-   "size": 94,
+   "size": 358,
    "created": "2026-07-30",
    "updated": "2026-12-12",
    "ci": "failing",
@@ -483,11 +483,11 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 88,
+   "size": 93,
    "created": "2026-09-13",
    "updated": "2026-12-12",
-   "ci": "running",
-   "cifail": 2,
+   "ci": "failing",
+   "cifail": 1,
    "links": []
   },
   {
@@ -2766,7 +2766,94 @@
    "size": 27,
    "created": "2026-12-12",
    "updated": "2026-12-12",
-   "ci": "running",
+   "ci": "green",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3544,
+   "a": "Pierre-Sassoulas",
+   "t": "Keep the inference cache when a transform returns the same node",
+   "draft": true,
+   "labels": [
+    "topic-performance"
+   ],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "4.5.0",
+   "size": 23,
+   "created": "2026-12-12",
+   "updated": "2026-12-12",
+   "ci": "failing",
+   "cifail": 1,
+   "links": []
+  },
+  {
+   "n": 3545,
+   "a": "Jigokuraku01",
+   "t": "Recognize yield expressions nested in function calls",
+   "draft": true,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 29,
+   "created": "2026-12-12",
+   "updated": "2026-12-12",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#9480",
+     "title": "False positive assignment-from-no-return on generator with nested yield expression",
+     "state": "open",
+     "labels": [
+      "Checkers",
+      "Discussion 🤔"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3546,
+   "a": "Pratricia",
+   "t": "Accept a symlinked stdlib directory in is_stdlib_path",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 91,
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#11955",
+     "title": "False positive: no-name-in-module error for some stdlib module imports",
+     "state": "open",
+     "labels": [
+      "Needs reproduction :mag:",
+      "Needs triage :inbox_tray:",
+      "False Positive 🦟"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3547,
+   "a": "vinod-codes",
+   "t": "Keep uninferable plain items when inferring a Dict with unpacking",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 61,
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "ci": "awaiting-approval",
    "cifail": 0,
    "links": []
   }
