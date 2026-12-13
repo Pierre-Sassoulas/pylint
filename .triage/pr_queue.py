@@ -381,6 +381,13 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11994: (
+        'approve',
+        'held',
+        'fp',
+        'used-before-assignment FP when a later method or nested class shadows a name used in a method signature (annotation or default). Closes 4066. +58/-14, diff read clean.',
+        'Approve runs, then review.',
+    ),
     11990: (
         'review',
         'running',

@@ -1,4 +1,12 @@
 {
  "astroid": {},
- "pylint": {}
+ "pylint": {
+  "11994": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟",
+    "C: used-before-assignment"
+   ]
+  }
+ }
 }
