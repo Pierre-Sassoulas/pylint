@@ -21,45 +21,6 @@
   ],
   "commit": "bc5f2f842"
  },
- "9395": {
-  "date": "2024-04-07",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {
-   "home-assistant": {
-    "added": 0,
-    "removed": 0,
-    "changed": 0
-   },
-   "pytest": {
-    "added": 0,
-    "removed": 0,
-    "changed": 0
-   },
-   "django": {
-    "added": 0,
-    "removed": 0,
-    "changed": 0
-   },
-   "sentry": {
-    "added": 0,
-    "removed": 0,
-    "changed": 0
-   }
-  },
-  "items": [],
-  "commit": "b0b913901"
- },
- "9550": {
-  "date": "2024-04-24",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "9b3576fb8"
- },
  "9693": {
   "date": "2024-06-17",
   "added": 0,
@@ -21026,13 +20987,13 @@
   "commit": "3fc6e4b4e"
  },
  "11963": {
-  "date": "2026-12-10",
+  "date": "2026-12-13",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "dc60db897"
+  "commit": "3dd3f0db4"
  },
  "11967": {
   "date": "2026-12-10",
@@ -21165,24 +21126,6 @@
   "items": [],
   "commit": "8065ae3f2"
  },
- "11978": {
-  "date": "2026-12-12",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "c63c301f4"
- },
- "11981": {
-  "date": "2026-12-13",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "843dc301d"
- },
  "11982": {
   "date": "2026-12-13",
   "added": 0,
@@ -21282,6 +21225,223 @@
   ],
   "commit": "77207436b"
  },
+ "11989": {
+  "date": "2026-12-13",
+  "added": 26,
+  "removed": 0,
+  "changed": 0,
+  "projects": {
+   "ansible": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "astropy": {
+    "added": 5,
+    "removed": 0,
+    "changed": 0
+   },
+   "django": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "home-assistant": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   },
+   "music21": {
+    "added": 5,
+    "removed": 0,
+    "changed": 0
+   },
+   "pandas": {
+    "added": 3,
+    "removed": 0,
+    "changed": 0
+   },
+   "poetry-core": {
+    "added": 3,
+    "removed": 0,
+    "changed": 0
+   },
+   "pygame": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   },
+   "pytest": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "sentry": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "ansible",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: name*"
+   ],
+   [
+    "ansible",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: items*"
+   ],
+   [
+    "astropy",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: jd1, jd2, masked, ndim, scale*"
+   ],
+   [
+    "astropy",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: _hash*"
+   ],
+   [
+    "astropy",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: _hash*"
+   ],
+   [
+    "astropy",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: unit*"
+   ],
+   [
+    "astropy",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: mask, ndim, unmasked*"
+   ],
+   [
+    "django",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: wkt*"
+   ],
+   [
+    "django",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: code, error_dict, error_list, message, params*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: _hash_cache*"
+   ],
+   [
+    "music21",
+    "added",
+    "hash-without-eq",
+    "*Implementing __hash__ without also implementing __eq__*"
+   ],
+   [
+    "music21",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: _centShift, _harmonicShift*"
+   ],
+   [
+    "music21",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: _hashValues*"
+   ],
+   [
+    "music21",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: fundamental, spellingIsInferred*"
+   ],
+   [
+    "music21",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: degree, id, weight*"
+   ],
+   [
+    "pandas",
+    "added",
+    "hash-without-eq",
+    "*Implementing __hash__ without also implementing __eq__*"
+   ],
+   [
+    "pandas",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: _hash_categories*"
+   ],
+   [
+    "pandas",
+    "added",
+    "hash-without-eq",
+    "*Implementing __hash__ without also implementing __eq__*"
+   ],
+   [
+    "poetry-core",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: _operator, _value*"
+   ],
+   [
+    "poetry-core",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: include_max, include_min, max, min*"
+   ],
+   [
+    "poetry-core",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: _source_subdirectory, _source_type, _source_url, complete_name*"
+   ],
+   [
+    "pygame",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: type*"
+   ],
+   [
+    "pytest",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: strpath*"
+   ],
+   [
+    "pytest",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: _hash*"
+   ],
+   [
+    "sentry",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: _hash*"
+   ],
+   [
+    "sentry",
+    "added",
+    "hash-uses-uncompared-attributes",
+    "*__hash__ uses attributes not compared in __eq__: metric_mri, op, params*"
+   ]
+  ],
+  "commit": "a3824330e"
+ },
  "11990": {
   "date": "2026-12-13",
   "added": 0,
@@ -21348,5 +21508,47 @@
   "projects": {},
   "items": [],
   "commit": "2ab55750f"
+ },
+ "12001": {
+  "date": "2026-12-13",
+  "added": 0,
+  "removed": 0,
+  "changed": 2,
+  "projects": {
+   "ansible": {
+    "added": 0,
+    "removed": 0,
+    "changed": 1
+   },
+   "sentry": {
+    "added": 0,
+    "removed": 0,
+    "changed": 1
+   }
+  },
+  "items": [
+   [
+    "ansible",
+    "changed",
+    "consider-using-any-or-all",
+    "```diff"
+   ],
+   [
+    "sentry",
+    "changed",
+    "consider-using-any-or-all",
+    "```diff"
+   ]
+  ],
+  "commit": "f9d86fd51"
+ },
+ "12002": {
+  "date": "2026-12-13",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "26074f5cd"
  }
 }

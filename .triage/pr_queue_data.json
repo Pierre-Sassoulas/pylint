@@ -1,8 +1,8 @@
 {
  "snapshot": "2026-12-13",
  "owner": "Pierre-Sassoulas",
- "open_total": 241,
- "open_own": 25,
+ "open_total": 243,
+ "open_own": 27,
  "prs": [
   {
    "n": 5401,
@@ -33,71 +33,6 @@
    "lastcom": [
     "DanielNoord",
     "2023-07-04"
-   ]
-  },
-  {
-   "n": 9395,
-   "a": "0nf",
-   "t": "Create additional namespaces for subdirectories with pylint configs",
-   "draft": true,
-   "size": 489,
-   "files": 12,
-   "created": "2024-01-28",
-   "updated": "2026-06-20",
-   "labels": [
-    "Enhancement ✨",
-    "Needs review 🔍",
-    "Needs take over 🛎️"
-   ],
-   "milestone": "",
-   "rd": "CHANGES_REQUESTED",
-   "merge": "UNKNOWN",
-   "ci": "not-run",
-   "citot": 2,
-   "cifail": 0,
-   "nrev": 5,
-   "mrev": [
-    "jacobtylerwalls"
-   ],
-   "links": [
-    [
-     618,
-     "",
-     ""
-    ]
-   ],
-   "lastcom": [
-    "DanielNoord",
-    "2024-04-10"
-   ]
-  },
-  {
-   "n": 9550,
-   "a": "0nf",
-   "t": "Per directory configs - preliminary changes",
-   "draft": false,
-   "size": 127,
-   "files": 8,
-   "created": "2024-04-15",
-   "updated": "2026-06-18",
-   "labels": [
-    "Needs take over 🛎️"
-   ],
-   "milestone": "",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
-   "ci": "not-run",
-   "citot": 2,
-   "cifail": 0,
-   "nrev": 14,
-   "mrev": [
-    "DanielNoord",
-    "jacobtylerwalls"
-   ],
-   "links": [],
-   "lastcom": [
-    "DanielNoord",
-    "2024-05-07"
    ]
   },
   {
@@ -986,7 +921,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 2,
    "cifail": 0,
@@ -1441,7 +1376,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "CHANGES_REQUESTED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "failing",
    "citot": 51,
    "cifail": 2,
@@ -1761,7 +1696,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 4,
    "cifail": 0,
@@ -3164,7 +3099,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -3786,7 +3721,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 43,
    "cifail": 0,
@@ -3883,7 +3818,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -4318,7 +4253,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -4471,7 +4406,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -4504,7 +4439,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "awaiting-approval",
    "citot": 7,
    "cifail": 0,
@@ -4538,7 +4473,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "awaiting-approval",
    "citot": 52,
    "cifail": 0,
@@ -4571,7 +4506,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "awaiting-approval",
    "citot": 34,
    "cifail": 0,
@@ -4604,7 +4539,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "awaiting-approval",
    "citot": 52,
    "cifail": 0,
@@ -5188,7 +5123,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "awaiting-approval",
    "citot": 6,
    "cifail": 0,
@@ -5352,7 +5287,7 @@
    ],
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
-   "merge": "CONFLICTING",
+   "merge": "UNKNOWN",
    "ci": "failing",
    "citot": 40,
    "cifail": 7,
@@ -5387,7 +5322,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "awaiting-approval",
    "citot": 2,
    "cifail": 0,
@@ -5644,7 +5579,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -5961,7 +5896,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "failing",
    "citot": 48,
    "cifail": 3,
@@ -6115,7 +6050,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "awaiting-approval",
    "citot": 4,
    "cifail": 0,
@@ -6138,21 +6073,23 @@
    "a": "pylaterreur",
    "t": "Remove workarounds for astroid bugs fixed before astroid 4.4.1",
    "draft": false,
-   "size": 32,
-   "files": 3,
+   "size": 58,
+   "files": 4,
    "created": "2026-12-10",
    "updated": "2026-12-13",
    "labels": [
     "Maintenance"
    ],
    "milestone": "",
-   "rd": "REVIEW_REQUIRED",
+   "rd": "CHANGES_REQUESTED",
    "merge": "UNKNOWN",
-   "ci": "green",
-   "citot": 50,
-   "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
+   "ci": "failing",
+   "citot": 41,
+   "cifail": 7,
+   "nrev": 1,
+   "mrev": [
+    "Pierre-Sassoulas"
+   ],
    "links": [
     [
      11092,
@@ -6161,7 +6098,7 @@
     ]
    ],
    "lastcom": [
-    "pylaterreur",
+    "github-actions",
     "2026-12-13"
    ]
   },
@@ -6401,60 +6338,6 @@
    ]
   },
   {
-   "n": 11978,
-   "a": "mdemrc",
-   "t": "Fix crash in unspecified-encoding when Path.read_text is called through a name",
-   "draft": false,
-   "size": 19,
-   "files": 3,
-   "created": "2026-12-12",
-   "updated": "2026-12-13",
-   "labels": [
-    "Crash 💥",
-    "backport maintenance/4.2.x"
-   ],
-   "milestone": "4.2.1",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "not-run",
-   "citot": 2,
-   "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
-   "links": [],
-   "lastcom": [
-    "codspeed",
-    "2026-12-12"
-   ]
-  },
-  {
-   "n": 11981,
-   "a": "vinod-codes",
-   "t": "Fix crashes when a metaclass attribute lookup cannot be inferred",
-   "draft": false,
-   "size": 141,
-   "files": 6,
-   "created": "2026-12-12",
-   "updated": "2026-12-13",
-   "labels": [
-    "Crash 💥",
-    "backport maintenance/4.2.x"
-   ],
-   "milestone": "4.2.1",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 49,
-   "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
-   "links": [],
-   "lastcom": [
-    "vinod-codes",
-    "2026-12-13"
-   ]
-  },
-  {
    "n": 11982,
    "a": "vinod-codes",
    "t": "Fix FP ``unreachable`` after a terminating call that only runs on some paths",
@@ -6468,7 +6351,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 47,
    "cifail": 0,
@@ -6495,7 +6378,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "failing",
    "citot": 29,
    "cifail": 1,
@@ -6521,7 +6404,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 50,
    "cifail": 0,
@@ -6553,7 +6436,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 50,
    "cifail": 0,
@@ -6607,20 +6490,23 @@
    "created": "2026-12-12",
    "updated": "2026-12-13",
    "labels": [
-    "Enhancement ✨"
+    "Enhancement ✨",
+    "Needs specification :closed_lock_with_key:"
    ],
    "milestone": "",
-   "rd": "REVIEW_REQUIRED",
+   "rd": "CHANGES_REQUESTED",
    "merge": "UNKNOWN",
-   "ci": "awaiting-approval",
-   "citot": 2,
-   "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
+   "ci": "running",
+   "citot": 47,
+   "cifail": 2,
+   "nrev": 1,
+   "mrev": [
+    "Pierre-Sassoulas"
+   ],
    "links": [],
    "lastcom": [
-    "-",
-    "-"
+    "github-actions",
+    "2026-12-13"
    ]
   },
   {
@@ -6660,8 +6546,8 @@
    "a": "phatstraws",
    "t": "Include positional-only and keyword-only parameters in pyreverse",
    "draft": false,
-   "size": 94,
-   "files": 4,
+   "size": 101,
+   "files": 5,
    "created": "2026-12-13",
    "updated": "2026-12-13",
    "labels": [
@@ -6670,10 +6556,10 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "failing",
-   "citot": 45,
-   "cifail": 4,
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [],
@@ -6696,7 +6582,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 47,
    "cifail": 0,
@@ -6729,7 +6615,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 52,
    "cifail": 0,
@@ -6762,7 +6648,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "failing",
    "citot": 29,
    "cifail": 1,
@@ -6784,16 +6670,19 @@
    "created": "2026-12-13",
    "updated": "2026-12-13",
    "labels": [
-    "Enhancement ✨"
+    "Enhancement ✨",
+    "Needs decision :lock:"
    ],
    "milestone": "",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "rd": "CHANGES_REQUESTED",
+   "merge": "UNKNOWN",
    "ci": "green",
-   "citot": 50,
+   "citot": 51,
    "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
+   "nrev": 1,
+   "mrev": [
+    "Pierre-Sassoulas"
+   ],
    "links": [
     [
      7601,
@@ -6815,19 +6704,24 @@
    "files": 4,
    "created": "2026-12-13",
    "updated": "2026-12-13",
-   "labels": [],
-   "milestone": "",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
-   "citot": 2,
+   "labels": [
+    "Bug :beetle:",
+    "backport maintenance/4.2.x"
+   ],
+   "milestone": "4.2.1",
+   "rd": "APPROVED",
+   "merge": "UNKNOWN",
+   "ci": "running",
+   "citot": 50,
    "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
+   "nrev": 1,
+   "mrev": [
+    "Pierre-Sassoulas"
+   ],
    "links": [],
    "lastcom": [
-    "-",
-    "-"
+    "codspeed",
+    "2026-12-13"
    ]
   },
   {
@@ -6843,8 +6737,120 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
+   "ci": "green",
+   "citot": 47,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "codecov",
+    "2026-12-13"
+   ]
+  },
+  {
+   "n": 12003,
+   "a": "Pratricia",
+   "t": "Add an unnecessary-encoding-declaration check",
+   "draft": false,
+   "size": 272,
+   "files": 13,
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
    "ci": "awaiting-approval",
    "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     3106,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12004,
+   "a": "Pratricia",
+   "t": "Add a path-join-with-absolute-path check",
+   "draft": false,
+   "size": 296,
+   "files": 12,
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     2972,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12007,
+   "a": "app/pylint-backport",
+   "t": "[Backport maintenance/4.2.x] Fix crashes when a metaclass attribute lookup cannot be inferred",
+   "draft": false,
+   "size": 142,
+   "files": 6,
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "labels": [
+    "Crash 💥"
+   ],
+   "milestone": "4.2.1",
+   "rd": "APPROVED",
+   "merge": "MERGEABLE",
+   "ci": "running",
+   "citot": 19,
+   "cifail": 0,
+   "nrev": 1,
+   "mrev": [
+    "Pierre-Sassoulas"
+   ],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12008,
+   "a": "app/pylint-backport",
+   "t": "[Backport maintenance/4.2.x] Fix crash in unspecified-encoding when Path.read_text is called through a name",
+   "draft": false,
+   "size": 31,
+   "files": 4,
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "running",
+   "citot": 18,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6869,22 +6875,6 @@
    "state": "open",
    "state_reason": null,
    "title": "False negative ``undefined-variable`` after a caught exception shadowing a variable name"
-  },
-  {
-   "comments": 45,
-   "labels": [
-    "Enhancement ✨",
-    "Help wanted 🙏",
-    "Configuration",
-    "Per directory config",
-    "High priority",
-    "Hacktoberfest"
-   ],
-   "number": 618,
-   "reactions": 132,
-   "state": "open",
-   "state_reason": null,
-   "title": "Add different configuration for different sub directories"
   },
   {
    "comments": 3,
@@ -6979,6 +6969,33 @@
    "title": "Pylint gets confused by functools.singledispatch and assumes wrong return types of its registered functions."
   },
   {
+   "comments": 1,
+   "labels": [
+    "Enhancement ✨",
+    "Checkers",
+    "Needs PR"
+   ],
+   "number": 2972,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "Joining path with a slash-prefixed name"
+  },
+  {
+   "comments": 6,
+   "labels": [
+    "Enhancement ✨",
+    "Checkers",
+    "Hacktoberfest",
+    "Needs PR"
+   ],
+   "number": 3106,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "[Checker] Unnecessary encoding specification (PEP 263, 3120)"
+  },
+  {
    "comments": 4,
    "labels": [
     "Enhancement ✨",
@@ -7041,6 +7058,21 @@
    "state": "open",
    "state_reason": null,
    "title": "`import-self` false positive when importing non-existing module from current package"
+  },
+  {
+   "comments": 10,
+   "labels": [
+    "Enhancement ✨",
+    "Help wanted 🙏",
+    "Configuration",
+    "High effort 🏋",
+    "Hacktoberfest"
+   ],
+   "number": 3767,
+   "reactions": 7,
+   "state": "open",
+   "state_reason": null,
+   "title": "Add different configuration for different files"
   },
   {
    "comments": 3,

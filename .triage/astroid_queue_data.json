@@ -1549,10 +1549,10 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 83,
+   "size": 57,
    "created": "2026-10-23",
-   "updated": "2026-11-07",
-   "ci": "green",
+   "updated": "2026-12-13",
+   "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
     {
@@ -2703,24 +2703,6 @@
    "updated": "2026-12-12",
    "ci": "awaiting-approval",
    "cifail": 0,
-   "links": []
-  },
-  {
-   "n": 3541,
-   "a": "Pierre-Sassoulas",
-   "t": "Replace Tidelift with GitHub Sponsors and security reporting",
-   "draft": false,
-   "labels": [
-    "Maintenance",
-    "Skip news :mute:"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "",
-   "size": 68,
-   "created": "2026-12-12",
-   "updated": "2026-12-12",
-   "ci": "failing",
-   "cifail": 1,
    "links": []
   },
   {

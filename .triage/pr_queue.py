@@ -86,13 +86,6 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
-    11981: (
-        'review',
-        'green',
-        'confirmed',
-        'New (12 December), +112/-10 by vinod-codes, closes 11964 like 11965: same root cause (metaclass attribute lookup raising <code>InferenceError</code> instead of <code>NotFoundError</code>) fixed in four other places (<code>match_statements_checker</code>, <code>strings</code>, <code>typecheck</code>, <code>utils.has_dynamic_getattr</code>), not in <code>class_checker</code>, so complementary to 11965, not a duplicate. CI green, primer no effect. New push 13 December 843dc301d: InferenceError guard for __enter__ in not-context-manager, read clean. Fragment now says Refs 11981 instead of Closes 11964. Runs approved 13 December evening. CI green 13 December evening.',
-        'Review.',
-    ),
     11961: (
         'review',
         'green',
@@ -101,11 +94,11 @@ V = {
         'Review (FP, 4.3.0; rerun macOS for coverage).',
     ),
     11963: (
-        'review',
-        'green',
+        'author',
+        'changes',
         'maintenance',
-        'New (10 December), +10/-22 by pylaterreur, closes 11092: astroid &gt;= 4.4.1 is now the minimum, so removes the namespace-package retry in <code>_modpath_from_file</code> (its TODO waited for astroid 3445) and unpins the PyPy job from 7.3.20 (astroid 3083 fixed the 7.3.22 crash). Touches <code>.github/workflows/tests.yaml</code> (one line, python-version only). CI green incl. PyPy latest (CodSpeed noise), primer no effect. Author explains CodSpeed cold-start delta as runner variance (different runner image).',
-        'Review.',
+        'New (10 December), +10/-22 by pylaterreur, closes 11092: astroid &gt;= 4.4.1 is now the minimum, so removes the namespace-package retry in <code>_modpath_from_file</code> (its TODO waited for astroid 3445) and unpins the PyPy job from 7.3.20 (astroid 3083 fixed the 7.3.22 crash). Touches <code>.github/workflows/tests.yaml</code> (one line, python-version only). CI green incl. PyPy latest (CodSpeed noise), primer no effect. Author explains CodSpeed cold-start delta as runner variance (different runner image). Pierre requested changes 18:30; tests red on 3.11-3.13 after new push.',
+        'Wait for author.',
     ),
     11907: (
         "decide",
@@ -381,19 +374,33 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
-    12002: (
+    12004: (
         'approve',
         'held',
+        'feature',
+        'New check path-join-with-absolute-path (os.path.join / Path / with absolute right side) in stdlib checker. Closes 2972 (Needs PR, accepted). +292/-4, diff read clean; also touches pyreverse colorized test outputs.',
+        'Approve runs, then review; ask why pyreverse outputs change.',
+    ),
+    12003: (
+        'approve',
+        'held',
+        'feature',
+        'New checker C2504 unnecessary-encoding-declaration (UTF-8 PEP 263 cookie) in UnicodeChecker. Closes 3106 (Needs PR, accepted). +271/-1, diff read clean.',
+        'Approve runs, then review. Pierre in 3106 leaned to flagging any declaration, not only utf-8.',
+    ),
+    12002: (
+        'review',
+        'green',
         'confirmed',
-        'consider-using-assignment-expr suggestion garbled when the name is n, o or t (str.replace hits `not`). code_style extension. +21/-5, diff read clean, no linked issue.',
-        'Approve runs, then review.',
+        'consider-using-assignment-expr suggestion garbled when the name is n, o or t (str.replace hits `not`). code_style extension. +21/-5, diff read clean, no linked issue. CI green except CodSpeed cold-start walltime (runner noise).',
+        'Review.',
     ),
     12001: (
-        'approve',
-        'held',
+        'merge',
+        'green',
         'confirmed',
-        'consider-using-any-or-all suggests `not any(...)` for a loop that sets found=True, should be `any(...)` (inverted suggestion, for_any_all extension). +55/-4, diff read clean, no linked issue.',
-        'Approve runs, then review.',
+        'consider-using-any-or-all suggests `not any(...)` for a loop that sets found=True, should be `any(...)` (inverted suggestion, for_any_all extension). +55/-4, diff read clean, no linked issue. Pierre approved 18:43, labelled Bug + backport 4.2.x, CI green.',
+        'Merge.',
     ),
     11995: (
         'retrigger',
@@ -403,11 +410,11 @@ V = {
         'Rerun the changelog check, then quick review.',
     ),
     11996: (
-        'review',
-        'green',
+        'decide',
+        'design',
         'feature',
-        'disable-next now covers every line of the following statement (multi-line def signatures split by formatters). Closes 7601 (High priority, Regression, Needs PR, only PR). Tokenize-based statement ranges in file_state.py. +227/-32, diff read clean. Runs approved 13 December evening. CI green 13 December evening.',
-        'Review.',
+        'disable-next now covers every line of the following statement (multi-line def signatures split by formatters). Closes 7601 (High priority, Regression, Needs PR, only PR). Tokenize-based statement ranges in file_state.py. +227/-32, diff read clean. Runs approved 13 December evening. CI green 13 December evening. Pierre requested changes 18:52 and labelled Needs decision.',
+        'Decide the disable-next scope semantics first.',
     ),
     11994: (
         'review',
@@ -424,11 +431,11 @@ V = {
         'Review.',
     ),
     11991: (
-        'author',
-        'red',
+        'approve',
+        'held',
         'confirmed',
-        'New (13 December), +82/-12 by phatstraws, no issue: pyreverse dropped positional-only and keyword-only parameters in printed method signatures (<code>printer.py</code>, <code>utils.py</code>). Diff read 13 December: no CI or config files, no risky calls, ASCII only. Runs held.  Runs approved 13 December. Same head, runs held again after approval. Runs approved 13 December evening. Red 13 December: no changelog fragment, and pylint self-lint flags `parsed_args == []` in tests/pyreverse/test_printer.py.',
-        'Wait for author: add fragment, use `not parsed_args`.',
+        'New (13 December), +82/-12 by phatstraws, no issue: pyreverse dropped positional-only and keyword-only parameters in printed method signatures (<code>printer.py</code>, <code>utils.py</code>). Diff read 13 December: no CI or config files, no risky calls, ASCII only. Runs held.  Runs approved 13 December. Same head, runs held again after approval. Runs approved 13 December evening. Red 13 December: no changelog fragment, and pylint self-lint flags `parsed_args == []` in tests/pyreverse/test_printer.py. New push f29c9a557: fragment + `not parsed_args`, read clean. Runs held again.',
+        'Approve runs, then review.',
     ),
     11993: (
         'review',
@@ -471,13 +478,6 @@ V = {
         'fp',
         'New (12 December), +154/-1 by vinod-codes, no issue: <code>unreachable</code> false positive after a terminating call that only runs on some paths (<code>_ = sys.exit(1) if c else 2</code>); <code>is_terminating_func</code> now looks at where the call sits. Touches the same helper as your 11974. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held.  Runs approved 13 December. New push 13 December 6ee2b0a76: tests only, read clean. Runs approved 13 December evening. CI green 13 December evening.',
         'Review.',
-    ),
-    11978: (
-        'merge',
-        'running',
-        'confirmed',
-        'New (12 December), +18/-1 by mdemrc, no issue: <code>unspecified-encoding</code> crashed with <code>AttributeError</code> on <code>node.func.attrname</code> when <code>Path.read_text</code> is called through a plain name (<code>read_text = Path.read_text; read_text(p)</code>). Uses the already computed name instead. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs approved 12 December (31 runs over 4 PRs). CI green 12 December, primer no effect. Still open after 11965 and 11979 merged; green, BLOCKED only on approval. Pierre pushed a test for bound Path methods (ba35acb8f) 18:10, CI rerunning.',
-        'Merge when green (crash), backport label on.',
     ),
     11971: (
         'approve',
@@ -1735,21 +1735,6 @@ V = {
         "unrepro",
         "A test that documents a pyreverse gap. Mergeable, no CI, author gone since 2024.",
         "The test alone has value — take it over.",
-    ),
-    9550: (
-        "stale",
-        "abandoned",
-        "duplicate",
-        "Preliminary per-directory-config work, conflicting, 14 reviews, silent since 2024. Pairs with 9395.",
-        "Decide the per-directory-config story once, then close both or take both.",
-    ),
-    9395: (
-        "stale",
-        "abandoned",
-        "duplicate",
-        "The larger half of the same per-directory-config attempt. Conflicting, changes requested, <em>High "
-        "priority</em> on the issue.",
-        "High priority and abandoned is a bad combination — either own it or say it is not happening.",
     ),
     5401: (
         "stale",
