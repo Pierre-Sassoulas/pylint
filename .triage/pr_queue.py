@@ -1524,11 +1524,11 @@ V = {
         "Say up front whether a new W9022 is wanted; do not read 636 lines first.",
     ),
     10749: (
-        "author",
-        "waiting",
-        "feature",
-        "891 lines over 17 files for a type-annotations checker. Green, changes requested, silent since June.",
-        "Too big to land as-is. Ask for a split or close it.",
+        'author',
+        'waiting',
+        'feature',
+        '889 lines over 17 files: new type-annotations checker by qequ (trusted). Pierre asked (2025-12-02) to move it to pylint/extensions; changes requested 2026-05-25, last commit 2026-06-11, silent since. A new checker is one unit: no artificial split.',
+        'Take over (apply the May suggestions, keep it an extension) or ping qequ.',
     ),
     11398: (
         "author",
