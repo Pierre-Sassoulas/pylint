@@ -151,11 +151,7 @@ class UnsupportedVersionChecker(BaseChecker):
 
     @only_required_for_messages("using-exception-groups-in-unsupported-version")
     def visit_excepthandler(self, node: nodes.ExceptHandler) -> None:
-        if (
-            not self._py311_plus
-            and isinstance(node.type, nodes.Name)
-            and node.type.name == "ExceptionGroup"
-        ):
+        if not self._py311_plus and _is_builtin_exception_group(node.type):
             self.add_message(
                 "using-exception-groups-in-unsupported-version",
                 node=node,
@@ -167,8 +163,7 @@ class UnsupportedVersionChecker(BaseChecker):
         if (
             not self._py311_plus
             and isinstance(node.exc, nodes.Call)
-            and isinstance(node.exc.func, nodes.Name)
-            and node.exc.func.name == "ExceptionGroup"
+            and _is_builtin_exception_group(node.exc.func)
         ):
             self.add_message(
                 "using-exception-groups-in-unsupported-version",
@@ -259,6 +254,18 @@ class UnsupportedVersionChecker(BaseChecker):
                 node=node,
                 confidence=HIGH,
             )
+
+
+def _is_builtin_exception_group(node: nodes.NodeNG | None) -> bool:
+    """Return True if the node is the name of the builtin ``ExceptionGroup``.
+
+    A name bound in the module, like the import of the ``exceptiongroup``
+    backport, shadows the builtin and works on every version.
+    """
+    if not (isinstance(node, nodes.Name) and node.name == "ExceptionGroup"):
+        return False
+    scope, _ = node.lookup(node.name)
+    return isinstance(scope, nodes.Module) and scope.name == "builtins"
 
 
 def register(linter: PyLinter) -> None:
