@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-13",
+ "snapshot": "2026-12-14",
  "prs": [
   {
    "n": 2965,
@@ -2665,7 +2665,7 @@
    "milestone": "4.5.0",
    "size": 157,
    "created": "2026-12-11",
-   "updated": "2026-12-12",
+   "updated": "2026-12-14",
    "ci": "green",
    "cifail": 0,
    "links": []
@@ -2717,7 +2717,7 @@
    "milestone": "",
    "size": 82,
    "created": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-14",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -2840,9 +2840,74 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 61,
+   "size": 83,
    "created": "2026-12-13",
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3549,
+   "a": "cleoanka",
+   "t": "Keep gi methods with a return annotation classified as methods",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 21,
+   "created": "2026-12-14",
+   "updated": "2026-12-14",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#12019",
+     "title": "brain_gi: false-positive `arguments-differ` (W0221) when overriding `do_*` handlers (and any zero-arg method) on PyGObject >= 3.51.0 — return annotation defeats `_gi_is_method_call`",
+     "state": "open",
+     "labels": [
+      "Needs triage :inbox_tray:"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3550,
+   "a": "cleoanka",
+   "t": "Don't infer ufunc calls on __array_ufunc__ overrides as ndarray",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 159,
+   "created": "2026-12-14",
+   "updated": "2026-12-14",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/astroid#3548",
+     "title": "4.4 regression: numpy ufuncs return Series for Series args",
+     "state": "open",
+     "labels": [],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3551,
+   "a": "Alb3e3",
+   "t": "Pin the PyPI and Sigstore actions in the release workflow",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 4,
+   "created": "2026-12-14",
+   "updated": "2026-12-14",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": []

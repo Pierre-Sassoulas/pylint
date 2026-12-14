@@ -78,12 +78,12 @@ LANES = {
 # n: (lane, verdict-chip-text, chip-class, finding, action)
 V = {
     # ---- merge lane -------------------------------------------------------
-    12001: (
+    12012: (
         "merge",
-        "green",
-        "confirmed",
-        "consider-using-any-or-all suggests `not any(...)` for a loop that sets found=True, should be `any(...)` (inverted suggestion, for_any_all extension). +55/-4, diff read clean, no linked issue. Pierre approved 18:43, labelled Bug + backport 4.2.x, CI green. Author will handle the four review remarks in a follow-up PR; CodSpeed red is cold-start walltime on different hardware (noise).",
-        "Merge, backport label on.",
+        "running",
+        "maintenance",
+        "Backport of 12001 to 4.2.x by the bot.",
+        "Merge when green.",
     ),
     11640: (
         "author",
@@ -93,26 +93,12 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
-    11826: (
-        "review",
-        "running",
-        "confirmed",
-        "New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, \"List of rules requiring file traversal\"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the 'pylint features' page; you asked for a human-written rework that fits the whole documentation. 8 December 09:05 the author reworked it: features-page link removed, guidance moved next to the cyclic-import and duplicate-code message details, the run and FAQ pages (+44/-2, 5 .rst files, plus a fragment). Diff read 8 December: docs only, no risky content. Runs held again after the push. Runs approved 9 December. Green 9 December. Author merged main 20:56 keeping both duplicate-code doc sections, after Pierre's change request; readthedocs pending.",
-        "Re-review with draft review-11826.md.",
-    ),
     11991: (
         "review",
         "green",
         "confirmed",
         "New (13 December), +82/-12 by phatstraws, no issue: pyreverse dropped positional-only and keyword-only parameters in printed method signatures (<code>printer.py</code>, <code>utils.py</code>). Diff read 13 December: no CI or config files, no risky calls, ASCII only. Runs held.  Runs approved 13 December. Same head, runs held again after approval. Runs approved 13 December evening. Red 13 December: no changelog fragment, and pylint self-lint flags `parsed_args == []` in tests/pyreverse/test_printer.py. New push f29c9a557: fragment + `not parsed_args`, read clean. Runs held again. Runs approved 13 December night. CI green after approved runs.",
         "Review.",
-    ),
-    11982: (
-        "review",
-        "green",
-        "fp",
-        "New (12 December), +154/-1 by vinod-codes, no issue: <code>unreachable</code> false positive after a terminating call that only runs on some paths (<code>_ = sys.exit(1) if c else 2</code>); <code>is_terminating_func</code> now looks at where the call sits. Touches the same helper as your 11974. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held.  Runs approved 13 December. New push 13 December 6ee2b0a76: tests only, read clean. Runs approved 13 December evening. CI green 13 December evening. Pierre added the 4.2.x backport label 13 December; CI green.",
-        "Approve and merge (backport).",
     ),
     11961: (
         'review',
@@ -395,12 +381,96 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11826: (
+        "approve",
+        "held",
+        "confirmed",
+        "New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, \"List of rules requiring file traversal\"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the 'pylint features' page; you asked for a human-written rework that fits the whole documentation. 8 December 09:05 the author reworked it: features-page link removed, guidance moved next to the cyclic-import and duplicate-code message details, the run and FAQ pages (+44/-2, 5 .rst files, plus a fragment). Diff read 8 December: docs only, no risky content. Runs held again after the push. Runs approved 9 December. Green 9 December. Author merged main 20:56 keeping both duplicate-code doc sections, after Pierre's change request; readthedocs pending. Merge of main 13 December (c48abf077), doc only, read clean; runs held.",
+        "Approve runs, then re-review with draft review-11826.md.",
+    ),
+    11989: (
+        "approve",
+        "held",
+        "feature",
+        "New (12 December), +144/-2 by Pratricia, for issue 11980 (new feature request, filed today, not triaged): <code>hash-without-eq</code> (W1642) in the optional <code>eq-without-hash</code> extension. Opened hours after the issue: the request is not agreed yet. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held (extension, docs included). Rewritten 13 December (+407): now also <code>dataclass-field-hash-mismatch</code>, two new messages. Split as Pierre requested 14 December (f963e3a6d): only dataclass-field-hash-mismatch (W1664) in the eq_without_hash extension; the other two checks moved to spec issue 12014. Read clean.",
+        "Approve runs, then re-review.",
+    ),
     12002: (
-        'review',
-        'green',
-        'confirmed',
-        'consider-using-assignment-expr suggestion garbled when the name is n, o or t (str.replace hits `not`). code_style extension. +21/-5, diff read clean, no linked issue. CI green except CodSpeed cold-start walltime (runner noise).',
-        'Review.',
+        "approve",
+        "held",
+        "confirmed",
+        "consider-using-assignment-expr suggestion garbled when the name is n, o or t (str.replace hits `not`). code_style extension. +21/-5, diff read clean, no linked issue. CI green except CodSpeed cold-start walltime (runner noise). Amended 14 December (67399fff5): adds the `if not no:` prefix case after Dio77799's comment; read clean. Runs held again.",
+        "Approve runs, then review.",
+    ),
+    12017: (
+        "approve",
+        "held",
+        "feature",
+        "New check W0408 shadowed-submodule-import (from .send import send in a package __init__ shadows the submodule). Closes 1077 (Needs PR). +161/-1, diff read clean.",
+        "Approve runs, then review.",
+    ),
+    12011: (
+        "approve",
+        "held",
+        "fp",
+        "False negative: unused-argument when the parameter is reassigned before first read. Closes 3102. Changes too_many_locals and undefined_variable outputs. +215/-2, diff read clean.",
+        "Approve runs, then review; check primer.",
+    ),
+    12015: (
+        "approve",
+        "held",
+        "fp",
+        "False negative: f-string-without-interpolation hidden when the literal is implicitly concatenated with an interpolated one. Closes 3857. Token-based. +123/-18, diff read clean.",
+        "Approve runs, then review.",
+    ),
+    12013: (
+        "approve",
+        "held",
+        "fp",
+        "Follow-up to 12001: the four consider-using-any-or-all cases Pierre listed in the 12001 review. for_any_all extension. +74/-10, diff read clean.",
+        "Approve runs, then review.",
+    ),
+    12018: (
+        "approve",
+        "held",
+        "fp",
+        "arguments-differ style FPs once any instance has a method replaced (astroid instance_attrs shared). Closes 7348. +211, diff read clean.",
+        "Approve runs, then review.",
+    ),
+    12020: (
+        "approve",
+        "held",
+        "confirmed",
+        "Block pragma on a backslash continuation line only covered the first physical line. Closes 9834. Touches file_state.py and message_state_handler.py like 11996 (Needs decision): overlap. +106/-31, diff read clean (BOM in the test file).",
+        "Approve runs, then review together with 11996.",
+    ),
+    12016: (
+        "approve",
+        "held",
+        "confirmed",
+        "Crash: symilar on an empty module raises ZeroDivisionError in the summary. No issue. +41/-1, diff read clean.",
+        "Approve runs, then review (crash).",
+    ),
+    12010: (
+        "approve",
+        "held",
+        "confirmed",
+        "Crash: --output-format=json:missing/dir/file.json raises FileNotFoundError traceback; now a usage error like --output. Closes 12009. +26, diff read clean.",
+        "Approve runs, then review (crash).",
+    ),
+    12023: (
+        "approve",
+        "held",
+        "confirmed",
+        "Crash: not-async-context-manager astroid-error when a metaclass binds __aenter__/__aexit__ to uninferable values. Closes 12022. Same family as 11981 (which fixed the sync with). +26, diff read clean.",
+        "Approve runs, then review (crash).",
+    ),
+    12025: (
+        "approve",
+        "held",
+        "confirmed",
+        "Crash: bad-reversed-sequence astroid-error when a metaclass binds __reversed__ to an uninferable value. Closes 12024. Same family as 11965/11981 (same author as 11965). +26, diff read clean.",
+        "Approve runs, then review (crash).",
     ),
     11995: (
         'retrigger',
@@ -408,13 +478,6 @@ V = {
         'maintenance',
         'Doc only: simplifiable-if-statement bad/good examples made equivalent. +13/-1, diff read clean. Runs approved 13 December evening. Only Changelog Entry Check red, ran before Skip news label.',
         'Rerun the changelog check, then quick review.',
-    ),
-    11996: (
-        'decide',
-        'design',
-        'feature',
-        'disable-next now covers every line of the following statement (multi-line def signatures split by formatters). Closes 7601 (High priority, Regression, Needs PR, only PR). Tokenize-based statement ranges in file_state.py. +227/-32, diff read clean. Runs approved 13 December evening. CI green 13 December evening. Pierre requested changes 18:52 and labelled Needs decision.',
-        'Decide the disable-next scope semantics first.',
     ),
     11994: (
         'review',
@@ -436,13 +499,6 @@ V = {
         'fp',
         'New (13 December), +144/-11 by vinod-codes, closes 10371 (FN, Needs specification): with <code>check-str-concat-over-line-jumps</code>, implicit concatenation inside a call\'s own parentheses (<code>f("a"\n"b")</code>) was exempt like a deliberate <code>("a" "b")</code>; now only extra parentheses exempt it. Issue still marked Needs specification. Diff read 13 December: no CI or config files, no risky calls, ASCII only. Runs held.  Runs approved 13 December. New push 13 December a2d09cc45: test tuples only, read clean. Runs approved 13 December evening. CI green 13 December evening.',
         'Review.',
-    ),
-    11989: (
-        'decide',
-        'design',
-        'feature',
-        'New (12 December), +144/-2 by Pratricia, for issue 11980 (new feature request, filed today, not triaged): <code>hash-without-eq</code> (W1642) in the optional <code>eq-without-hash</code> extension. Opened hours after the issue: the request is not agreed yet. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held (extension, docs included). Rewritten 13 December (+407): now also <code>dataclass-field-hash-mismatch</code>, two new messages.',
-        'Decide on 11980 first (which lints are wanted), then approve the run.',
     ),
     11986: (
         'review',
@@ -1570,6 +1626,13 @@ V = {
         "Ask for a rebase onto #11011, keeping only the package-root fix.",
     ),
     # ---- decide first -----------------------------------------------------
+    11996: (
+        "decide",
+        "design",
+        "feature",
+        "disable-next now covers every line of the following statement (multi-line def signatures split by formatters). Closes 7601 (High priority, Regression, Needs PR, only PR). Tokenize-based statement ranges in file_state.py. +227/-32, diff read clean. Runs approved 13 December evening. CI green 13 December evening. Pierre requested changes 18:52 and labelled Needs decision. Author documented the statement scope and added tests 14 December (eb50a7fca), read clean; overlaps 12020 (same files).",
+        "Decide the disable-next scope, then approve runs.",
+    ),
     11778: (
         "decide",
         "dup pair",
