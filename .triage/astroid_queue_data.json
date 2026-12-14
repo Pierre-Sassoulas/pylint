@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-14",
+ "snapshot": "2026-12-15",
  "prs": [
   {
    "n": 2965,
@@ -2852,7 +2852,10 @@
    "a": "cleoanka",
    "t": "Keep gi methods with a return annotation classified as methods",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 21,
@@ -2879,7 +2882,10 @@
    "a": "cleoanka",
    "t": "Don't infer ufunc calls on __array_ufunc__ overrides as ndarray",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 159,
@@ -2906,14 +2912,16 @@
    "a": "Alb3e3",
    "t": "Pin the PyPI and Sigstore actions in the release workflow",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Maintenance"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 4,
    "created": "2026-12-14",
    "updated": "2026-12-14",
    "ci": "running",
-   "cifail": 0,
+   "cifail": 1,
    "links": []
   }
  ]

@@ -1,4 +1,19 @@
 {
- "astroid": {},
- "pylint": {}
+ "astroid": {
+  "3552": {
+   "kind": "pr",
+   "labels": [
+    "Maintenance"
+   ]
+  }
+ },
+ "pylint": {
+  "12027": {
+   "kind": "pr",
+   "labels": [
+    "Maintenance",
+    "Skip news :mute:"
+   ]
+  }
+ }
 }

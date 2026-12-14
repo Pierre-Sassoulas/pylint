@@ -78,11 +78,11 @@ LANES = {
 # n: (lane, verdict-chip-text, chip-class, finding, action)
 V = {
     # ---- merge lane -------------------------------------------------------
-    12012: (
+    12027: (
         "merge",
         "running",
         "maintenance",
-        "Backport of 12001 to 4.2.x by the bot.",
+        "pre-commit.ci autoupdate: two hook version bumps (v0.17.6 to v0.17.7, v3.10.2 to v3.10.3).",
         "Merge when green.",
     ),
     11640: (
@@ -93,6 +93,34 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    12013: (
+        "review",
+        "green",
+        "fp",
+        "Follow-up to 12001: the four consider-using-any-or-all cases Pierre listed in the 12001 review. for_any_all extension. +74/-10, diff read clean. Runs approved 14 December. CI green 15 December.",
+        "Review.",
+    ),
+    12002: (
+        "review",
+        "green",
+        "confirmed",
+        "consider-using-assignment-expr suggestion garbled when the name is n, o or t (str.replace hits `not`). code_style extension. +21/-5, diff read clean, no linked issue. CI green except CodSpeed cold-start walltime (runner noise). Amended 14 December (67399fff5): adds the `if not no:` prefix case after Dio77799's comment; read clean. Runs held again. Runs approved 14 December. CI green 15 December.",
+        "Review.",
+    ),
+    12025: (
+        "review",
+        "green",
+        "confirmed",
+        "Crash: bad-reversed-sequence astroid-error when a metaclass binds __reversed__ to an uninferable value. Closes 12024. Same family as 11965/11981 (same author as 11965). +26, diff read clean. Runs approved 14 December. CI green 15 December.",
+        "Review.",
+    ),
+    12023: (
+        "review",
+        "running",
+        "confirmed",
+        "Crash: not-async-context-manager astroid-error when a metaclass binds __aenter__/__aexit__ to uninferable values. Closes 12022. Same family as 11981 (which fixed the sync with). +26, diff read clean. Runs approved 14 December. macOS 3.11 failed after 15 min (known macOS flake), rest running.",
+        "Rerun macOS, then review (crash).",
+    ),
     11826: (
         "review",
         "running",
@@ -107,27 +135,6 @@ V = {
         "New (12 December), +144/-2 by Pratricia, for issue 11980 (new feature request, filed today, not triaged): <code>hash-without-eq</code> (W1642) in the optional <code>eq-without-hash</code> extension. Opened hours after the issue: the request is not agreed yet. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held (extension, docs included). Rewritten 13 December (+407): now also <code>dataclass-field-hash-mismatch</code>, two new messages. Split as Pierre requested 14 December (f963e3a6d): only dataclass-field-hash-mismatch (W1664) in the eq_without_hash extension; the other two checks moved to spec issue 12014. Read clean. Runs approved 14 December.",
         "Wait for CI, then review.",
     ),
-    12013: (
-        "review",
-        "running",
-        "fp",
-        "Follow-up to 12001: the four consider-using-any-or-all cases Pierre listed in the 12001 review. for_any_all extension. +74/-10, diff read clean. Runs approved 14 December.",
-        "Wait for CI, then review.",
-    ),
-    12002: (
-        "review",
-        "running",
-        "confirmed",
-        "consider-using-assignment-expr suggestion garbled when the name is n, o or t (str.replace hits `not`). code_style extension. +21/-5, diff read clean, no linked issue. CI green except CodSpeed cold-start walltime (runner noise). Amended 14 December (67399fff5): adds the `if not no:` prefix case after Dio77799's comment; read clean. Runs held again. Runs approved 14 December.",
-        "Wait for CI, then review.",
-    ),
-    12020: (
-        "review",
-        "running",
-        "confirmed",
-        "Block pragma on a backslash continuation line only covered the first physical line. Closes 9834. Touches file_state.py and message_state_handler.py like 11996 (Needs decision): overlap. +106/-31, diff read clean (BOM in the test file). Runs approved 14 December.",
-        "Wait for CI, then review.",
-    ),
     12016: (
         "review",
         "running",
@@ -140,20 +147,6 @@ V = {
         "running",
         "confirmed",
         "Crash: --output-format=json:missing/dir/file.json raises FileNotFoundError traceback; now a usage error like --output. Closes 12009. +26, diff read clean. Runs approved 14 December.",
-        "Wait for CI, then review.",
-    ),
-    12023: (
-        "review",
-        "running",
-        "confirmed",
-        "Crash: not-async-context-manager astroid-error when a metaclass binds __aenter__/__aexit__ to uninferable values. Closes 12022. Same family as 11981 (which fixed the sync with). +26, diff read clean. Runs approved 14 December.",
-        "Wait for CI, then review.",
-    ),
-    12025: (
-        "review",
-        "running",
-        "confirmed",
-        "Crash: bad-reversed-sequence astroid-error when a metaclass binds __reversed__ to an uninferable value. Closes 12024. Same family as 11965/11981 (same author as 11965). +26, diff read clean. Runs approved 14 December.",
         "Wait for CI, then review.",
     ),
     11991: (
@@ -1439,6 +1432,13 @@ V = {
         "Retrigger. The size needs a primer run before review.",
     ),
     # ---- author's move ----------------------------------------------------
+    12020: (
+        "author",
+        "red",
+        "confirmed",
+        "Block pragma on a backslash continuation line only covered the first physical line. Closes 9834. Touches file_state.py and message_state_handler.py like 11996 (Needs decision): overlap. +106/-31, diff read clean (BOM in the test file). Runs approved 14 December. Changelog Entry Check red: no fragment.",
+        "Wait for author (add a fragment for 9834); review with 11996 after.",
+    ),
     12004: (
         "author",
         "red",

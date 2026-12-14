@@ -6886,23 +6886,23 @@
   "commit": "dc9e001ac"
  },
  "11274": {
-  "date": "2026-10-18",
-  "added": 72,
+  "date": "2026-12-14",
+  "added": 22,
   "removed": 0,
   "changed": 0,
   "projects": {
    "ansible": {
-    "added": 12,
+    "added": 11,
     "removed": 0,
     "changed": 0
    },
    "astropy": {
-    "added": 6,
+    "added": 2,
     "removed": 0,
     "changed": 0
    },
    "black": {
-    "added": 4,
+    "added": 1,
     "removed": 0,
     "changed": 0
    },
@@ -6912,32 +6912,12 @@
     "changed": 0
    },
    "django": {
-    "added": 6,
-    "removed": 0,
-    "changed": 0
-   },
-   "flask": {
-    "added": 1,
-    "removed": 0,
-    "changed": 0
-   },
-   "poetry-core": {
     "added": 3,
-    "removed": 0,
-    "changed": 0
-   },
-   "psycopg": {
-    "added": 4,
     "removed": 0,
     "changed": 0
    },
    "pygame": {
     "added": 1,
-    "removed": 0,
-    "changed": 0
-   },
-   "pytest": {
-    "added": 31,
     "removed": 0,
     "changed": 0
    }
@@ -6947,133 +6927,85 @@
     "ansible",
     "added",
     "useless-version-check",
-    "*'sys.version_info >= (3, 8)' is always True for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info[0] == 2' is always False for the Python versions supported by py-version (3.13)*"
    ],
    [
     "ansible",
     "added",
     "useless-version-check",
-    "*'sys.version_info[:2] >= (3, 7)' is always True for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info[:2] >= (3, 7)' is always True for the Python versions supported by py-version (3.13)*"
    ],
    [
     "ansible",
     "added",
     "useless-version-check",
-    "*'sys.version_info[0] == 2' is always False for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info >= (3, 8)' is always True for the Python versions supported by py-version (3.13)*"
    ],
    [
     "ansible",
     "added",
     "useless-version-check",
-    "*'sys.version_info[0:2] >= (3, 4)' is always True for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info[0] == 2' is always False for the Python versions supported by py-version (3.13)*"
    ],
    [
     "ansible",
     "added",
     "useless-version-check",
-    "*'sys.version_info >= (3, 3)' is always True for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info[0:2] >= (3, 4)' is always True for the Python versions supported by py-version (3.13)*"
    ],
    [
     "ansible",
     "added",
     "useless-version-check",
-    "*'sys.version_info < (3, 9)' is always False for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info >= (3, 3)' is always True for the Python versions supported by py-version (3.13)*"
    ],
    [
     "ansible",
     "added",
     "useless-version-check",
-    "*'sys.version_info[:2] < (3, 14)' is always False for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info < (3, 9)' is always False for the Python versions supported by py-version (3.13)*"
    ],
    [
     "ansible",
     "added",
     "useless-version-check",
-    "*'sys.version_info[:2] > (3, )' is always True for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info[:2] > (3, )' is always True for the Python versions supported by py-version (3.13)*"
    ],
    [
     "ansible",
     "added",
     "useless-version-check",
-    "*'sys.version_info[:2] < (3, 3)' is always False for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info[:2] < (3, 3)' is always False for the Python versions supported by py-version (3.13)*"
    ],
    [
     "ansible",
     "added",
     "useless-version-check",
-    "*'sys.version_info[0:2] < (3, 4)' is always False for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info[0:2] < (3, 4)' is always False for the Python versions supported by py-version (3.13)*"
    ],
    [
     "ansible",
     "added",
     "useless-version-check",
-    "*'sys.version_info[:2] >= (3, 7)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "ansible",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info[0] == 2' is always False for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info[:2] >= (3, 7)' is always True for the Python versions supported by py-version (3.13)*"
    ],
    [
     "astropy",
     "added",
     "useless-version-check",
-    "*'sys.version_info[:2] >= (3, 13)' is always True for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info.major < 3' is always False for the Python versions supported by py-version (3.12)*"
    ],
    [
     "astropy",
     "added",
     "useless-version-check",
-    "*'sys.version_info < (3, 14)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "astropy",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 12, 1)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "astropy",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, )' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "astropy",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info.major < 3' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "astropy",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info[0] < 3' is always False for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info[0] < 3' is always False for the Python versions supported by py-version (3.12)*"
    ],
    [
     "black",
     "added",
     "useless-version-check",
-    "*'sys.version_info >= (3, 10)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "black",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info[:3] == (3, 12, 5)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "black",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 11)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "black",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 11)' is always True for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info >= (3, 11)' is always True for the Python versions supported by py-version (3.11)*"
    ],
    [
     "coverage",
@@ -7103,280 +7035,28 @@
     "django",
     "added",
     "useless-version-check",
-    "*'sys.version_info >= (3, 10)' is always True for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info >= (3, 10)' is always True for the Python versions supported by py-version (3.12)*"
    ],
    [
     "django",
     "added",
     "useless-version-check",
-    "*'sys.version_info >= (3, 11)' is always True for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info >= (3, 11)' is always True for the Python versions supported by py-version (3.12)*"
    ],
    [
     "django",
     "added",
     "useless-version-check",
-    "*'sys.version_info >= (3, 12)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "django",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 13)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "django",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 14)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "django",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 15)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "flask",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 11)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "poetry-core",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "poetry-core",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "poetry-core",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "psycopg",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 11)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "psycopg",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 12)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "psycopg",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 13)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "psycopg",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 14)' is always True for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info >= (3, 12)' is always True for the Python versions supported by py-version (3.12)*"
    ],
    [
     "pygame",
     "added",
     "useless-version-check",
-    "*'sys.version_info > (3, 8)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 11)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 12)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 13)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 13)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 14)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 14)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 11)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 13)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 11)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info[:2] < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 12, 0)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 12, 0)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 11)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 12, 8)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 11)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info >= (3, 12)' is always True for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 11)' is always False for the Python versions supported by py-version (3.15)*"
-   ],
-   [
-    "pytest",
-    "added",
-    "useless-version-check",
-    "*'sys.version_info < (3, 12)' is always False for the Python versions supported by py-version (3.15)*"
+    "*'sys.version_info > (3, 8)' is always True for the Python versions supported by py-version (3.11.0)*"
    ]
   ],
-  "commit": "8bcb3ab8d"
+  "commit": "075f74aca"
  },
  "11370": {
   "date": "2026-08-31",
@@ -13217,1658 +12897,6 @@
    ]
   ],
   "commit": "96ed40d9d"
- },
- "11689": {
-  "date": "2026-12-10",
-  "added": 262,
-  "removed": 4,
-  "changed": 0,
-  "projects": {
-   "ansible": {
-    "added": 64,
-    "removed": 0,
-    "changed": 0
-   },
-   "astropy": {
-    "added": 141,
-    "removed": 0,
-    "changed": 0
-   },
-   "black": {
-    "added": 1,
-    "removed": 0,
-    "changed": 0
-   },
-   "django": {
-    "added": 8,
-    "removed": 0,
-    "changed": 0
-   },
-   "flask": {
-    "added": 2,
-    "removed": 0,
-    "changed": 0
-   },
-   "music21": {
-    "added": 0,
-    "removed": 4,
-    "changed": 0
-   },
-   "psycopg": {
-    "added": 4,
-    "removed": 0,
-    "changed": 0
-   },
-   "pytest": {
-    "added": 3,
-    "removed": 0,
-    "changed": 0
-   },
-   "sentry": {
-    "added": 39,
-    "removed": 0,
-    "changed": 0
-   }
-  },
-  "items": [
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "ansible",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "bad-dunder-name",
-    "*Bad or misspelled dunder method name __replace__.*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'm' member; maybe 'cm'?*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'm' member; maybe 'cm'?*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'km' member; maybe 'cm'?*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'm' member; maybe 'cm'?*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'm' member; maybe 'cm'?*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'km' member; maybe 'cm'?*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'm' member; maybe 'cm'?*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'km' member; maybe 'cm'?*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'arcsec' member*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'arcsec' member*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'deg' member; maybe 'dex'?*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'arcsec' member*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'arcsec' member*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'arcsec' member*"
-   ],
-   [
-    "astropy",
-    "added",
-    "no-member",
-    "*Module 'astropy.units' has no 'm' member; maybe 'cm'?*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "undefined-variable",
-    "*Undefined variable 'IterParser'*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "astropy",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "black",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "django",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "django",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "django",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "django",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "django",
-    "added",
-    "bad-dunder-name",
-    "*Bad or misspelled dunder method name __replace__.*"
-   ],
-   [
-    "django",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "django",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "django",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "flask",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "flask",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "music21",
-    "removed",
-    "unnecessary-default-type-args",
-    "*Type `t.Generator[None, None, None]` has unnecessary default type args. Change it to `t.Generator[None]`.*"
-   ],
-   [
-    "music21",
-    "removed",
-    "unnecessary-default-type-args",
-    "*Type `t.Generator[None, None, None]` has unnecessary default type args. Change it to `t.Generator[None]`.*"
-   ],
-   [
-    "music21",
-    "removed",
-    "unnecessary-default-type-args",
-    "*Type `t.Generator[None, None, None]` has unnecessary default type args. Change it to `t.Generator[None]`.*"
-   ],
-   [
-    "music21",
-    "removed",
-    "unnecessary-default-type-args",
-    "*Type `t.Generator[None, None, None]` has unnecessary default type args. Change it to `t.Generator[None]`.*"
-   ],
-   [
-    "psycopg",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "psycopg",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "psycopg",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "psycopg",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "pytest",
-    "added",
-    "using-exception-groups-in-unsupported-version",
-    "*Exception groups are not supported by all versions included in the py-version setting*"
-   ],
-   [
-    "pytest",
-    "added",
-    "using-exception-groups-in-unsupported-version",
-    "*Exception groups are not supported by all versions included in the py-version setting*"
-   ],
-   [
-    "pytest",
-    "added",
-    "using-exception-groups-in-unsupported-version",
-    "*Exception groups are not supported by all versions included in the py-version setting*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ],
-   [
-    "sentry",
-    "added",
-    "unspecified-encoding",
-    "*Using open without explicitly specifying an encoding*"
-   ]
-  ],
-  "commit": "cc730d8bf"
  },
  "11690": {
   "date": "2026-11-18",
@@ -21126,34 +19154,6 @@
   "items": [],
   "commit": "8065ae3f2"
  },
- "11982": {
-  "date": "2026-12-13",
-  "added": 0,
-  "removed": 2,
-  "changed": 0,
-  "projects": {
-   "astropy": {
-    "added": 0,
-    "removed": 2,
-    "changed": 0
-   }
-  },
-  "items": [
-   [
-    "astropy",
-    "removed",
-    "unreachable",
-    "*Unreachable code*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "unreachable",
-    "*Unreachable code*"
-   ]
-  ],
-  "commit": "6ee2b0a76"
- },
  "11985": {
   "date": "2026-12-13",
   "added": 0,
@@ -21509,47 +19509,14 @@
   "items": [],
   "commit": "2ab55750f"
  },
- "12001": {
-  "date": "2026-12-13",
-  "added": 0,
-  "removed": 0,
-  "changed": 2,
-  "projects": {
-   "ansible": {
-    "added": 0,
-    "removed": 0,
-    "changed": 1
-   },
-   "sentry": {
-    "added": 0,
-    "removed": 0,
-    "changed": 1
-   }
-  },
-  "items": [
-   [
-    "ansible",
-    "changed",
-    "consider-using-any-or-all",
-    "```diff"
-   ],
-   [
-    "sentry",
-    "changed",
-    "consider-using-any-or-all",
-    "```diff"
-   ]
-  ],
-  "commit": "f9d86fd51"
- },
  "12002": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "26074f5cd"
+  "commit": "67399fff5"
  },
  "12003": {
   "date": "2026-12-13",
@@ -22277,5 +20244,65 @@
   "projects": {},
   "items": [],
   "commit": "c01d35f70"
+ },
+ "12013": {
+  "date": "2026-12-14",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "edf0edc8d"
+ },
+ "12023": {
+  "date": "2026-12-14",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "b8feedb35"
+ },
+ "12025": {
+  "date": "2026-12-14",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "549352f42"
+ },
+ "12026": {
+  "date": "2026-12-14",
+  "added": 0,
+  "removed": 0,
+  "changed": 2,
+  "projects": {
+   "astropy": {
+    "added": 0,
+    "removed": 0,
+    "changed": 1
+   },
+   "django": {
+    "added": 0,
+    "removed": 0,
+    "changed": 1
+   }
+  },
+  "items": [
+   [
+    "astropy",
+    "changed",
+    "bad-dunder-name",
+    "```diff"
+   ],
+   [
+    "django",
+    "changed",
+    "bad-dunder-name",
+    "```diff"
+   ]
+  ],
+  "commit": "92f7ac334"
  }
 }
