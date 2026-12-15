@@ -8,11 +8,16 @@
   }
  },
  "pylint": {
-  "12027": {
+  "12028": {
    "kind": "pr",
    "labels": [
-    "Maintenance",
-    "Skip news :mute:"
+    "False Positive 🦟"
+   ]
+  },
+  "12034": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
    ]
   }
  }

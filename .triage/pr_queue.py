@@ -78,13 +78,6 @@ LANES = {
 # n: (lane, verdict-chip-text, chip-class, finding, action)
 V = {
     # ---- merge lane -------------------------------------------------------
-    12027: (
-        "merge",
-        "running",
-        "maintenance",
-        "pre-commit.ci autoupdate: two hook version bumps (v0.17.6 to v0.17.7, v3.10.2 to v3.10.3).",
-        "Merge when green.",
-    ),
     11640: (
         "author",
         "changes",
@@ -93,61 +86,47 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    11891: (
+        "review",
+        "yours",
+        "confirmed",
+        "Trusted (kasium), 34/-49 lines for kasium's issue 10739 (Needs decision): <code>import-private-name</code>'s <code>same_root_dir</code> checked whether the imported top-level package name appears among the importing file's <em>directory</em> names, so the result depended on the checkout folder name (a clone folder named like the package hid the message). Now compares the top-level package of the two modules. Fragment says false negative: can add messages, never removes a real one. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Green. Your review (request changes: it does not fix 10739) is drafted, not posted. Pierre rebased 15 December (bc99669b9); green; primer adds import-private-name in poetry-core.",
+        "Post your drafted review.",
+    ),
+    11790: (
+        "review",
+        "green",
+        "confirmed",
+        "New, 42 lines by vidigoat for issue 8129 (FP, <em>Needs PR</em>): <code>expression-not-assigned</code> on <code>f1() if test else f2()</code> as a statement. New <code>_is_call_await_or_yield()</code> accepts an <code>IfExp</code> whose every branch is a call, an <code>await</code> or a <code>yield</code>. Small, matches the issue discussion. Only PR. Not run locally. 8 November: 46 green; primer removes the one sentry <code>expression-not-assigned</code> on <code>a.append(x) if c else a.append(y)</code>, the issue's exact case. sohan-bhat review 15 December: 17 variants tested, one case loses a warning that looks real.",
+        "Review (read sohan-bhat's lost-warning case).",
+    ),
+    11654: (
+        "review",
+        "green",
+        "confirmed",
+        "New, 18 lines by agustin18 for issue 5270 (FN): <code>signature-differs</code> missed keyword-only argument changes. 43/43 green. agustin18 pushed 21cd9ba 15 December after sohan-bhat's review; green; primer adds one home-assistant signature-differs, a true positive per sohan-bhat. sohan-bhat: one case left (keyword-only with **kwargs), pinned quiet by a test.",
+        "Review (decide on the **kwargs case).",
+    ),
     12013: (
         "review",
-        "green",
-        "fp",
-        "Follow-up to 12001: the four consider-using-any-or-all cases Pierre listed in the 12001 review. for_any_all extension. +74/-10, diff read clean. Runs approved 14 December. CI green 15 December.",
-        "Review.",
-    ),
-    12002: (
-        "review",
-        "green",
-        "confirmed",
-        "consider-using-assignment-expr suggestion garbled when the name is n, o or t (str.replace hits `not`). code_style extension. +21/-5, diff read clean, no linked issue. CI green except CodSpeed cold-start walltime (runner noise). Amended 14 December (67399fff5): adds the `if not no:` prefix case after Dio77799's comment; read clean. Runs held again. Runs approved 14 December. CI green 15 December.",
-        "Review.",
-    ),
-    12025: (
-        "review",
-        "green",
-        "confirmed",
-        "Crash: bad-reversed-sequence astroid-error when a metaclass binds __reversed__ to an uninferable value. Closes 12024. Same family as 11965/11981 (same author as 11965). +26, diff read clean. Runs approved 14 December. CI green 15 December.",
-        "Review.",
-    ),
-    12023: (
-        "review",
         "running",
-        "confirmed",
-        "Crash: not-async-context-manager astroid-error when a metaclass binds __aenter__/__aexit__ to uninferable values. Closes 12022. Same family as 11981 (which fixed the sync with). +26, diff read clean. Runs approved 14 December. macOS 3.11 failed after 15 min (known macOS flake), rest running.",
-        "Rerun macOS, then review (crash).",
+        "fp",
+        "Follow-up to 12001: the four consider-using-any-or-all cases Pierre listed in the 12001 review. for_any_all extension. +74/-10, diff read clean. Runs approved 14 December. CI green 15 December. Pierre pushed 23e8f0c0c 15 December (dead guard removed); CI queued.",
+        "Approve after CI (draft review-12013.md).",
     ),
     11826: (
         "review",
-        "running",
+        "green",
         "confirmed",
-        "New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, \"List of rules requiring file traversal\"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the 'pylint features' page; you asked for a human-written rework that fits the whole documentation. 8 December 09:05 the author reworked it: features-page link removed, guidance moved next to the cyclic-import and duplicate-code message details, the run and FAQ pages (+44/-2, 5 .rst files, plus a fragment). Diff read 8 December: docs only, no risky content. Runs held again after the push. Runs approved 9 December. Green 9 December. Author merged main 20:56 keeping both duplicate-code doc sections, after Pierre's change request; readthedocs pending. Merge of main 13 December (c48abf077), doc only, read clean; runs held. Runs approved 14 December.",
-        "Wait for CI, then review.",
+        "New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, \"List of rules requiring file traversal\"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the 'pylint features' page; you asked for a human-written rework that fits the whole documentation. 8 December 09:05 the author reworked it: features-page link removed, guidance moved next to the cyclic-import and duplicate-code message details, the run and FAQ pages (+44/-2, 5 .rst files, plus a fragment). Diff read 8 December: docs only, no risky content. Runs held again after the push. Runs approved 9 December. Green 9 December. Author merged main 20:56 keeping both duplicate-code doc sections, after Pierre's change request; readthedocs pending. Merge of main 13 December (c48abf077), doc only, read clean; runs held. Runs approved 14 December. CI green 15 December.",
+        "Review (draft review-11826.md: drop the fragment).",
     ),
-    11989: (
+    12028: (
         "review",
-        "running",
-        "feature",
-        "New (12 December), +144/-2 by Pratricia, for issue 11980 (new feature request, filed today, not triaged): <code>hash-without-eq</code> (W1642) in the optional <code>eq-without-hash</code> extension. Opened hours after the issue: the request is not agreed yet. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held (extension, docs included). Rewritten 13 December (+407): now also <code>dataclass-field-hash-mismatch</code>, two new messages. Split as Pierre requested 14 December (f963e3a6d): only dataclass-field-hash-mismatch (W1664) in the eq_without_hash extension; the other two checks moved to spec issue 12014. Read clean. Runs approved 14 December.",
-        "Wait for CI, then review.",
-    ),
-    12016: (
-        "review",
-        "running",
-        "confirmed",
-        "Crash: symilar on an empty module raises ZeroDivisionError in the summary. No issue. +41/-1, diff read clean. Runs approved 14 December.",
-        "Wait for CI, then review.",
-    ),
-    12010: (
-        "review",
-        "running",
-        "confirmed",
-        "Crash: --output-format=json:missing/dir/file.json raises FileNotFoundError traceback; now a usage error like --output. Closes 12009. +26, diff read clean. Runs approved 14 December.",
-        "Wait for CI, then review.",
+        "green",
+        "fp",
+        "New by sohan-bhat for issue 5263 (cell-var-from-loop FP, Needs PR, only open PR): skip the message for a nested def only called in the same loop iteration. +283/-3; adds cached helper <code>name_reads_and_globals</code> in checkers/utils.py (registered in clear_lru_cache). Diff read clean, ASCII only. Runs already ran (not first-time): all green, primer green.",
+        "Review (FP; check the four conditions and the cache size).",
     ),
     11991: (
         "review",
@@ -183,13 +162,6 @@ V = {
         "confirmed",
         "New, docs only by aryankinha (part of issue 9052): the Pyreverse <code>ClassChecker</code> example used a re-exported path and produced an empty diagram; now uses the defining module and shows how to keep two generations of ancestors. Green, <code>other</code> fragment.",
         "Merge: docs.",
-    ),
-    11891: (
-        "review",
-        "yours",
-        "confirmed",
-        "Trusted (kasium), 34/-49 lines for kasium's issue 10739 (Needs decision): <code>import-private-name</code>'s <code>same_root_dir</code> checked whether the imported top-level package name appears among the importing file's <em>directory</em> names, so the result depended on the checkout folder name (a clone folder named like the package hid the message). Now compares the top-level package of the two modules. Fragment says false negative: can add messages, never removes a real one. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Green. Your review (request changes: it does not fix 10739) is drafted, not posted.",
-        "Post your drafted review.",
     ),
     11871: (
         "decide",
@@ -290,14 +262,6 @@ V = {
         "confirmed",
         "Issue 7572 (enhancement, Good first issue): pyreverse <code>--theme</code> option for dark-mode diagrams. 2 December you pushed your follow-ups (6388fd163): Mermaid frontmatter at the current indent, default dot output byte-identical to before, and a revert of the author's shared <code>get_inferred_name</code> helper. Only the <code>pylint</code> job is red: R0801 similar lines, the duplicated Slice-name guard in async_checker/typecheck. #11817 (astroid 4.4.1) merged 2 December and closed 11609, so the guard is no longer needed. Milestone 4.3.0. 9 December main merged #11952 (shared context-manager name fallback), which removes the duplicated Slice guard: the latent R0801 is gone on main.",
         "Rebase on main (R0801 fixed there), then merge.",
-    ),
-    11654: (
-        "review",
-        "ready",
-        "confirmed",
-        "New, 18 lines by agustin18 for issue 5270 (FN): <code>signature-differs</code> missed "
-        "keyword-only argument changes. 43/43 green.",
-        "Review.",
     ),
     11645: (
         "review",
@@ -437,6 +401,13 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    12034: (
+        "approve",
+        "held",
+        "fp",
+        "New by Yahiro025 for issue 8301 (useless-suppression on a disable at the closing quotes of a multiline docstring, only open PR): use the previous token's start line in message_state_handler. +14/-8, fragment, functional test. Diff read clean, ASCII only. Runs held.",
+        "Approve the runs, then review.",
+    ),
     12017: (
         "approve",
         "held",
@@ -856,13 +827,6 @@ V = {
         "feature",
         "New, 107 lines by zheng-guannan577 for issue 9507 (docs, Needs PR): how to set <code>sys.path</code> / <code>PYTHONPATH</code> so pylint lints the checkout, not an installed copy (editable install, <code>init-hook</code>, pipx/pre-commit caveats). Doc build checked by the author. 13 November read: references all resolve, but (1) it says pylint imports the code it analyses, which is wrong (astroid parses it); (2) it pushes <code>init-hook</code> hard, including a venv <code>site-packages</code> glob one-liner, which runs code from the config file and goes against the config-trust work; (3) it links open PR #9721 from the user guide, which will go stale.",
         "Ask for the three fixes (no import, prefer <code>source-roots</code>/<code>PYTHONPATH</code> over <code>init-hook</code>, drop the #9721 link); then merge.",
-    ),
-    11790: (
-        "review",
-        "green",
-        "confirmed",
-        "New, 42 lines by vidigoat for issue 8129 (FP, <em>Needs PR</em>): <code>expression-not-assigned</code> on <code>f1() if test else f2()</code> as a statement. New <code>_is_call_await_or_yield()</code> accepts an <code>IfExp</code> whose every branch is a call, an <code>await</code> or a <code>yield</code>. Small, matches the issue discussion. Only PR. Not run locally. 8 November: 46 green; primer removes the one sentry <code>expression-not-assigned</code> on <code>a.append(x) if c else a.append(y)</code>, the issue's exact case.",
-        "Review.",
     ),
     11789: (
         "review",
@@ -1432,6 +1396,13 @@ V = {
         "Retrigger. The size needs a primer run before review.",
     ),
     # ---- author's move ----------------------------------------------------
+    11989: (
+        "author",
+        "red",
+        "feature",
+        "New (12 December), +144/-2 by Pratricia, for issue 11980 (new feature request, filed today, not triaged): <code>hash-without-eq</code> (W1642) in the optional <code>eq-without-hash</code> extension. Opened hours after the issue: the request is not agreed yet. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held (extension, docs included). Rewritten 13 December (+407): now also <code>dataclass-field-hash-mismatch</code>, two new messages. Split as Pierre requested 14 December (f963e3a6d): only dataclass-field-hash-mismatch (W1664) in the eq_without_hash extension; the other two checks moved to spec issue 12014. Read clean. Runs approved 14 December. Documentation job red 15 December: regenerate the checker doc for W1664.",
+        "Wait for author (fix the documentation job).",
+    ),
     12020: (
         "author",
         "red",

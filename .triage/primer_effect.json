@@ -11433,13 +11433,13 @@
   "commit": "24dfce8ba"
  },
  "11654": {
-  "date": "2026-10-13",
-  "added": 1,
+  "date": "2026-12-15",
+  "added": 2,
   "removed": 0,
   "changed": 0,
   "projects": {
    "home-assistant": {
-    "added": 1,
+    "added": 2,
     "removed": 0,
     "changed": 0
    }
@@ -11450,9 +11450,15 @@
     "added",
     "signature-differs",
     "*Signature differs from overridden 'async_create_flow' method*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'async_create_entry' method*"
    ]
   ],
-  "commit": "d33387650"
+  "commit": "21cd9ba44"
  },
  "11655": {
   "date": "2026-10-22",
@@ -11902,25 +11908,15 @@
   "commit": "6ca7b8abe"
  },
  "11671": {
-  "date": "2026-10-17",
-  "added": 1,
+  "date": "2026-12-15",
+  "added": 0,
   "removed": 0,
-  "changed": 20,
+  "changed": 19,
   "projects": {
-   "astropy": {
-    "added": 1,
-    "removed": 0,
-    "changed": 0
-   },
    "django": {
     "added": 0,
     "removed": 0,
     "changed": 2
-   },
-   "pandas": {
-    "added": 0,
-    "removed": 0,
-    "changed": 1
    },
    "sentry": {
     "added": 0,
@@ -11930,133 +11926,121 @@
   },
   "items": [
    [
-    "astropy",
-    "added",
-    "no-member",
-    "*Instance of 'ndarray' has no 'mask' member*"
+    "django",
+    "changed",
+    "use-a-generator",
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 389, 'column': 12, 'endLine': 389, 'endColumn': 13, 'newText': ''}, {'li"
    ],
    [
     "django",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 388, 'column': 12, 'endLine': 388, 'endColumn': 13, 'newText': ''}, {'li"
-   ],
-   [
-    "django",
-    "changed",
-    "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 584, 'column': 15, 'endLine': 584, 'endColumn': 16, 'newText': ''}, {'li"
-   ],
-   [
-    "pandas",
-    "changed",
-    "redefined-variable-type",
-    "Moved from `505:16`-`505:47` to `507:16`-`507:43`."
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 585, 'column': 15, 'endLine': 585, 'endColumn': 16, 'newText': ''}, {'li"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 1280, 'column': 19, 'endLine': 1280, 'endColumn': 20, 'newText': ''}, {'"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 32, 'column': 8, 'endLine': 32, 'endColumn': 9, 'newText': ''}, {'line':"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 69, 'column': 8, 'endLine': 69, 'endColumn': 9, 'newText': ''}, {'line':"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 107, 'column': 16, 'endLine': 107, 'endColumn': 17, 'newText': ''}, {'li"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 114, 'column': 15, 'endLine': 114, 'endColumn': 16, 'newText': ''}, {'li"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 239, 'column': 19, 'endLine': 239, 'endColumn': 20, 'newText': ''}, {'li"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 219, 'column': 19, 'endLine': 219, 'endColumn': 20, 'newText': ''}, {'li"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 1385, 'column': 19, 'endLine': 1385, 'endColumn': 20, 'newText': ''}, {'"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 249, 'column': 11, 'endLine': 249, 'endColumn': 12, 'newText': ''}, {'li"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 119, 'column': 15, 'endLine': 119, 'endColumn': 16, 'newText': ''}, {'li"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 192, 'column': 18, 'endLine': 192, 'endColumn': 19, 'newText': ''}, {'li"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 70, 'column': 8, 'endLine': 70, 'endColumn': 9, 'newText': ''}, {'line':"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 197, 'column': 18, 'endLine': 197, 'endColumn': 19, 'newText': ''}, {'li"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 189, 'column': 15, 'endLine': 189, 'endColumn': 16, 'newText': ''}, {'li"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 688, 'column': 40, 'endLine': 688, 'endColumn': 41, 'newText': ''}, {'li"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 125, 'column': 15, 'endLine': 125, 'endColumn': 16, 'newText': ''}, {'li"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 314, 'column': 12, 'endLine': 314, 'endColumn': 13, 'newText': ''}, {'li"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 282, 'column': 16, 'endLine': 282, 'endColumn': 17, 'newText': ''}, {'li"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 324, 'column': 37, 'endLine': 324, 'endColumn': 38, 'newText': ''}, {'li"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 310, 'column': 12, 'endLine': 310, 'endColumn': 13, 'newText': ''}, {'li"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 337, 'column': 12, 'endLine': 337, 'endColumn': 13, 'newText': ''}, {'li"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 320, 'column': 37, 'endLine': 320, 'endColumn': 38, 'newText': ''}, {'li"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 182, 'column': 19, 'endLine': 182, 'endColumn': 20, 'newText': ''}, {'li"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 333, 'column': 12, 'endLine': 333, 'endColumn': 13, 'newText': ''}, {'li"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 31, 'column': 8, 'endLine': 31, 'endColumn': 9, 'newText': ''}, {'line':"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 243, 'column': 19, 'endLine': 243, 'endColumn': 20, 'newText': ''}, {'li"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 106, 'column': 16, 'endLine': 106, 'endColumn': 17, 'newText': ''}, {'li"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 273, 'column': 11, 'endLine': 273, 'endColumn': 12, 'newText': ''}, {'li"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 188, 'column': 15, 'endLine': 188, 'endColumn': 16, 'newText': ''}, {'li"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 731, 'column': 40, 'endLine': 731, 'endColumn': 41, 'newText': ''}, {'li"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 283, 'column': 16, 'endLine': 283, 'endColumn': 17, 'newText': ''}, {'li"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 198, 'column': 18, 'endLine': 198, 'endColumn': 19, 'newText': ''}, {'li"
    ],
    [
     "sentry",
     "changed",
     "use-a-generator",
-    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 124, 'column': 15, 'endLine': 124, 'endColumn': 16, 'newText': ''}, {'li"
+    "fix: `None` → `{'description': 'Use a generator instead of a list comprehension', 'applicability': 'unsafe', 'edits': [{'line': 203, 'column': 18, 'endLine': 203, 'endColumn': 19, 'newText': ''}, {'li"
    ]
   ],
-  "commit": "8851e23b0"
+  "commit": "d1fe4d96a"
  },
  "11673": {
   "date": "2026-11-08",
@@ -17043,16 +17027,11 @@
   "commit": "8ba9e87eb"
  },
  "11891": {
-  "date": "2026-11-30",
+  "date": "2026-12-15",
   "added": 12,
   "removed": 0,
-  "changed": 1,
+  "changed": 0,
   "projects": {
-   "pandas": {
-    "added": 0,
-    "removed": 0,
-    "changed": 1
-   },
    "poetry-core": {
     "added": 6,
     "removed": 0,
@@ -17065,12 +17044,6 @@
    }
   },
   "items": [
-   [
-    "pandas",
-    "changed",
-    "redefined-variable-type",
-    "Moved from `505:16`-`505:47` to `507:16`-`507:43`."
-   ],
    [
     "poetry-core",
     "added",
@@ -17144,7 +17117,7 @@
     "*Imported private object (_internal_mod_init)*"
    ]
   ],
-  "commit": "9caddc59f"
+  "commit": "bc99669b9"
  },
  "11915": {
   "date": "2026-12-04",
@@ -19226,221 +19199,13 @@
   "commit": "77207436b"
  },
  "11989": {
-  "date": "2026-12-13",
-  "added": 26,
+  "date": "2026-12-15",
+  "added": 0,
   "removed": 0,
   "changed": 0,
-  "projects": {
-   "ansible": {
-    "added": 2,
-    "removed": 0,
-    "changed": 0
-   },
-   "astropy": {
-    "added": 5,
-    "removed": 0,
-    "changed": 0
-   },
-   "django": {
-    "added": 2,
-    "removed": 0,
-    "changed": 0
-   },
-   "home-assistant": {
-    "added": 1,
-    "removed": 0,
-    "changed": 0
-   },
-   "music21": {
-    "added": 5,
-    "removed": 0,
-    "changed": 0
-   },
-   "pandas": {
-    "added": 3,
-    "removed": 0,
-    "changed": 0
-   },
-   "poetry-core": {
-    "added": 3,
-    "removed": 0,
-    "changed": 0
-   },
-   "pygame": {
-    "added": 1,
-    "removed": 0,
-    "changed": 0
-   },
-   "pytest": {
-    "added": 2,
-    "removed": 0,
-    "changed": 0
-   },
-   "sentry": {
-    "added": 2,
-    "removed": 0,
-    "changed": 0
-   }
-  },
-  "items": [
-   [
-    "ansible",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: name*"
-   ],
-   [
-    "ansible",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: items*"
-   ],
-   [
-    "astropy",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: jd1, jd2, masked, ndim, scale*"
-   ],
-   [
-    "astropy",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: _hash*"
-   ],
-   [
-    "astropy",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: _hash*"
-   ],
-   [
-    "astropy",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: unit*"
-   ],
-   [
-    "astropy",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: mask, ndim, unmasked*"
-   ],
-   [
-    "django",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: wkt*"
-   ],
-   [
-    "django",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: code, error_dict, error_list, message, params*"
-   ],
-   [
-    "home-assistant",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: _hash_cache*"
-   ],
-   [
-    "music21",
-    "added",
-    "hash-without-eq",
-    "*Implementing __hash__ without also implementing __eq__*"
-   ],
-   [
-    "music21",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: _centShift, _harmonicShift*"
-   ],
-   [
-    "music21",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: _hashValues*"
-   ],
-   [
-    "music21",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: fundamental, spellingIsInferred*"
-   ],
-   [
-    "music21",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: degree, id, weight*"
-   ],
-   [
-    "pandas",
-    "added",
-    "hash-without-eq",
-    "*Implementing __hash__ without also implementing __eq__*"
-   ],
-   [
-    "pandas",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: _hash_categories*"
-   ],
-   [
-    "pandas",
-    "added",
-    "hash-without-eq",
-    "*Implementing __hash__ without also implementing __eq__*"
-   ],
-   [
-    "poetry-core",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: _operator, _value*"
-   ],
-   [
-    "poetry-core",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: include_max, include_min, max, min*"
-   ],
-   [
-    "poetry-core",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: _source_subdirectory, _source_type, _source_url, complete_name*"
-   ],
-   [
-    "pygame",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: type*"
-   ],
-   [
-    "pytest",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: strpath*"
-   ],
-   [
-    "pytest",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: _hash*"
-   ],
-   [
-    "sentry",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: _hash*"
-   ],
-   [
-    "sentry",
-    "added",
-    "hash-uses-uncompared-attributes",
-    "*__hash__ uses attributes not compared in __eq__: metric_mri, op, params*"
-   ]
-  ],
-  "commit": "a3824330e"
+  "projects": {},
+  "items": [],
+  "commit": "f963e3a6d"
  },
  "11990": {
   "date": "2026-12-13",
@@ -19508,15 +19273,6 @@
   "projects": {},
   "items": [],
   "commit": "2ab55750f"
- },
- "12002": {
-  "date": "2026-12-14",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "67399fff5"
  },
  "12003": {
   "date": "2026-12-13",
@@ -20254,55 +20010,154 @@
   "items": [],
   "commit": "edf0edc8d"
  },
- "12023": {
+ "12020": {
   "date": "2026-12-14",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "b8feedb35"
+  "commit": "951700c2b"
  },
- "12025": {
-  "date": "2026-12-14",
+ "12028": {
+  "date": "2026-12-15",
   "added": 0,
-  "removed": 0,
+  "removed": 20,
   "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "549352f42"
- },
- "12026": {
-  "date": "2026-12-14",
-  "added": 0,
-  "removed": 0,
-  "changed": 2,
   "projects": {
+   "ansible": {
+    "added": 0,
+    "removed": 17,
+    "changed": 0
+   },
    "astropy": {
     "added": 0,
-    "removed": 0,
-    "changed": 1
-   },
-   "django": {
-    "added": 0,
-    "removed": 0,
-    "changed": 1
+    "removed": 3,
+    "changed": 0
    }
   },
   "items": [
    [
-    "astropy",
-    "changed",
-    "bad-dunder-name",
-    "```diff"
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable _process_block defined in loop*"
    ],
    [
-    "django",
-    "changed",
-    "bad-dunder-name",
-    "```diff"
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable all_tags defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable mytags defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable device defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable device defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable device defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable device defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable device defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable macaddress defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable device defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable device defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable device defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable device defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable device defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable macaddress defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable device defined in loop*"
+   ],
+   [
+    "ansible",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable device defined in loop*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable col defined in loop*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable name defined in loop*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "cell-var-from-loop",
+    "*Cell variable axes0 defined in loop*"
    ]
   ],
-  "commit": "92f7ac334"
+  "commit": "eee75cc45"
  }
 }

@@ -2663,9 +2663,9 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "4.5.0",
-   "size": 157,
+   "size": 170,
    "created": "2026-12-11",
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "ci": "green",
    "cifail": 0,
    "links": []
@@ -2842,8 +2842,8 @@
    "milestone": "",
    "size": 83,
    "created": "2026-12-13",
-   "updated": "2026-12-14",
-   "ci": "running",
+   "updated": "2026-12-15",
+   "ci": "green",
    "cifail": 0,
    "links": []
   },
@@ -2858,10 +2858,10 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 21,
+   "size": 22,
    "created": "2026-12-14",
    "updated": "2026-12-14",
-   "ci": "running",
+   "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
     {
@@ -2888,10 +2888,10 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 159,
+   "size": 202,
    "created": "2026-12-14",
-   "updated": "2026-12-14",
-   "ci": "running",
+   "updated": "2026-12-15",
+   "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
     {
@@ -2919,8 +2919,8 @@
    "milestone": "",
    "size": 4,
    "created": "2026-12-14",
-   "updated": "2026-12-14",
-   "ci": "running",
+   "updated": "2026-12-15",
+   "ci": "failing",
    "cifail": 1,
    "links": []
   }
