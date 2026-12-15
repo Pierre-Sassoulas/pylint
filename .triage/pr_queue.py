@@ -86,6 +86,41 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    12020: (
+        "review",
+        "running",
+        "confirmed",
+        "Block pragma on a backslash continuation line only covered the first physical line. Closes 9834. Touches file_state.py and message_state_handler.py like 11996 (Needs decision): overlap. +106/-31, diff read clean (BOM in the test file). Runs approved 14 December. Changelog Entry Check red: no fragment. Author added fragment 9834.bugfix 15 December; interdiff read, fragment only. Runs held again. Runs approved 15 December evening.",
+        "Wait for CI, then review with 11996.",
+    ),
+    11995: (
+        "review",
+        "running",
+        "maintenance",
+        "Doc only: simplifiable-if-statement bad/good examples made equivalent. +13/-1, diff read clean. Runs approved 13 December evening. Only Changelog Entry Check red, ran before Skip news label. Author added a fragment 15 December (11995.other); interdiff read, fragment only. Runs held again. Runs approved 15 December evening.",
+        "Wait for CI, then quick review.",
+    ),
+    12034: (
+        "review",
+        "running",
+        "fp",
+        "New by Yahiro025 for issue 8301 (useless-suppression on a disable at the closing quotes of a multiline docstring, only open PR): use the previous token's start line in message_state_handler. +14/-8, fragment, functional test. Diff read clean, ASCII only. Runs held. Runs approved 15 December evening.",
+        "Wait for CI, then review.",
+    ),
+    12043: (
+        "review",
+        "running",
+        "fp",
+        "New by aksbhaskar for issue 8486: used-before-assignment ignores that the value of an assignment is evaluated before its targets. variables.py +78/-1. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening.",
+        "Wait for CI, then review.",
+    ),
+    12044: (
+        "review",
+        "running",
+        "bug",
+        "New by aksbhaskar: regression in 4.2.0, a pragma in an indented comment-only line no longer counts the text before it for line-too-long. format.py +44/-1, fragment, functional test. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening.",
+        "Wait for CI, then review (regression, backport 4.2.x).",
+    ),
     12013: (
         "review",
         "green",
@@ -443,41 +478,6 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
-    12020: (
-        "approve",
-        "held",
-        "confirmed",
-        "Block pragma on a backslash continuation line only covered the first physical line. Closes 9834. Touches file_state.py and message_state_handler.py like 11996 (Needs decision): overlap. +106/-31, diff read clean (BOM in the test file). Runs approved 14 December. Changelog Entry Check red: no fragment. Author added fragment 9834.bugfix 15 December; interdiff read, fragment only. Runs held again.",
-        "Approve the runs, then review with 11996.",
-    ),
-    11995: (
-        "approve",
-        "held",
-        "maintenance",
-        "Doc only: simplifiable-if-statement bad/good examples made equivalent. +13/-1, diff read clean. Runs approved 13 December evening. Only Changelog Entry Check red, ran before Skip news label. Author added a fragment 15 December (11995.other); interdiff read, fragment only. Runs held again.",
-        "Approve the runs, then quick review.",
-    ),
-    12043: (
-        "approve",
-        "held",
-        "fp",
-        "New by aksbhaskar for issue 8486: used-before-assignment ignores that the value of an assignment is evaluated before its targets. variables.py +78/-1. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held.",
-        "Approve the runs, then review.",
-    ),
-    12044: (
-        "approve",
-        "held",
-        "bug",
-        "New by aksbhaskar: regression in 4.2.0, a pragma in an indented comment-only line no longer counts the text before it for line-too-long. format.py +44/-1, fragment, functional test. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held.",
-        "Approve the runs, then review (regression, backport 4.2.x).",
-    ),
-    12034: (
-        "approve",
-        "held",
-        "fp",
-        "New by Yahiro025 for issue 8301 (useless-suppression on a disable at the closing quotes of a multiline docstring, only open PR): use the previous token's start line in message_state_handler. +14/-8, fragment, functional test. Diff read clean, ASCII only. Runs held.",
-        "Approve the runs, then review.",
-    ),
     12017: (
         "approve",
         "held",
