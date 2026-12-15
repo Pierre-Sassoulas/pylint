@@ -86,13 +86,6 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
-    11891: (
-        "review",
-        "yours",
-        "confirmed",
-        "Trusted (kasium), 34/-49 lines for kasium's issue 10739 (Needs decision): <code>import-private-name</code>'s <code>same_root_dir</code> checked whether the imported top-level package name appears among the importing file's <em>directory</em> names, so the result depended on the checkout folder name (a clone folder named like the package hid the message). Now compares the top-level package of the two modules. Fragment says false negative: can add messages, never removes a real one. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Green. Your review (request changes: it does not fix 10739) is drafted, not posted. Pierre rebased 15 December (bc99669b9); green; primer adds import-private-name in poetry-core.",
-        "Post your drafted review.",
-    ),
     11790: (
         "review",
         "green",
@@ -979,16 +972,6 @@ V = {
         "and reports only when it resolves to builtins. CI green; primer only baseline drift. Not run locally.",
         "Review (small, clean use of lookup).",
     ),
-    11747: (
-        "approve",
-        "held",
-        "confirmed",
-        "New, 59 lines by InnoxCodes for issue 7720 (FP, regression since 2.6): <code>undefined-variable</code> "
-        "on a class decorator whose name the class body also defines. Class decorators are evaluated in "
-        "the enclosing scope; new <code>utils.is_class_decorator_name</code> makes the class consumer skip "
-        "them. Not run locally.",
-        "Approve the run, then review.",
-    ),
     11748: (
         "approve",
         "held",
@@ -1310,6 +1293,13 @@ V = {
         "Approve the run.",
     ),
     # ---- retrigger --------------------------------------------------------
+    11747: (
+        "retrigger",
+        "no ci",
+        "confirmed",
+        "New, 59 lines by InnoxCodes for issue 7720 (FP, regression since 2.6): <code>undefined-variable</code> on a class decorator whose name the class body also defines. Class decorators are evaluated in the enclosing scope; new <code>utils.is_class_decorator_name</code> makes the class consumer skip them. Not run locally. Runs never approved: expired 27 November with 0 jobs (all red). Diff read 15 December: clean, ASCII only, no CI or config files. Regression since 2.6.",
+        "Rerun the expired runs, then review (regression).",
+    ),
     11855: (
         "retrigger",
         "red",
@@ -1597,6 +1587,13 @@ V = {
         "Ask for a rebase onto #11011, keeping only the package-root fix.",
     ),
     # ---- decide first -----------------------------------------------------
+    11891: (
+        "decide",
+        "yours",
+        "confirmed",
+        "Trusted (kasium), 34/-49 lines for kasium's issue 10739 (Needs decision): <code>import-private-name</code>'s <code>same_root_dir</code> checked whether the imported top-level package name appears among the importing file's <em>directory</em> names, so the result depended on the checkout folder name (a clone folder named like the package hid the message). Now compares the top-level package of the two modules. Fragment says false negative: can add messages, never removes a real one. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Green. Your review (request changes: it does not fix 10739) is drafted, not posted. Pierre rebased 15 December (bc99669b9); green; primer adds import-private-name in poetry-core. Pierre posted review 15 December 07:05 (Needs specification: module-name match is wrong more often; doesn't close 10739; fragment type; primer FPs in pygame/poetry; suggests namespace-aware match or an option). kasium 07:15 proposes keeping the old check OR a new option listing root packages.",
+        "Answer kasium's proposal (old check OR root-packages option).",
+    ),
     11996: (
         "decide",
         "design",
@@ -1927,8 +1924,13 @@ def priority(n: int) -> tuple:
     # Impact inside a category: one reaction is one user who hit it, one
     # primer message is one hit in a real project's code; both count alike.
     # A trusted contributor's PR goes first: it costs far less to review.
+    # A regression breaks code that used to pass: it goes before any category.
+    regression = any("regression" in name.lower() for name in labels) or bool(
+        n in V and re.search(r"\bregression (since|in|from)\b", V[n][3], re.I)
+    )
     return (
         r["a"] not in TRUSTED,
+        not regression,
         category,
         not high,
         -(reactions + impact(n, category)),
@@ -1981,7 +1983,7 @@ TESTED.update({n: "2026-10-26" for n in (11711, 11715)})
 
 
 def category_name(n: int) -> str:
-    rank = priority(n)[1]
+    rank = priority(n)[2]
     return (
         "crash / perf",
         "bug",
@@ -2072,9 +2074,9 @@ def lane_members(lane: str) -> list:
 
 
 def worth_a_run(n: int) -> bool:
-    untrusted, category, not_high, _score, minus_reactions, _ = priority(n)
+    untrusted, not_regression, category, not_high, _score, minus_reactions, _ = priority(n)
     # A trusted contributor's run is always worth it: cheapest review there is.
-    return not untrusted or category <= 1 or not not_high or minus_reactions <= -2
+    return not untrusted or not not_regression or category <= 1 or not not_high or minus_reactions <= -2
 
 
 KIND_NAMES = (
@@ -2105,7 +2107,7 @@ def why(
 
 def todo_item(n: int) -> str:
     r = rows[n]
-    _untrusted, category, not_high, _score, minus_reactions, _ = priority(n)
+    _untrusted, _not_regression, category, not_high, _score, minus_reactions, _ = priority(n)
     refs = [
         f"#{number}"
         for number, _s, _l in r["links"]
@@ -2165,7 +2167,7 @@ todo_takeover = sorted(
 
 def takeover_item(n: int) -> str:
     r = rows[n]
-    _untrusted, category, not_high, _score, minus_reactions, _ = priority(n)
+    _untrusted, _not_regression, category, not_high, _score, minus_reactions, _ = priority(n)
     refs = [
         f"#{number}"
         for number, _s, _l in r["links"]
@@ -2459,7 +2461,7 @@ for title, items in (
     ("3. Approve the run", todo_approve),
     (
         "4. Decide (crash or bug)",
-        [n for n in lane_members("decide") if priority(n)[1] <= 1],
+        [n for n in lane_members("decide") if priority(n)[2] <= 1],
     ),
 ):
     if not items:
