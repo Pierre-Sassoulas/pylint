@@ -1,8 +1,8 @@
 {
  "snapshot": "2026-12-15",
  "owner": "Pierre-Sassoulas",
- "open_total": 246,
- "open_own": 26,
+ "open_total": 251,
+ "open_own": 25,
  "prs": [
   {
    "n": 5401,
@@ -529,7 +529,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "awaiting-approval",
    "citot": 2,
    "cifail": 0,
@@ -759,7 +759,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "CHANGES_REQUESTED",
-   "merge": "UNKNOWN",
+   "merge": "CONFLICTING",
    "ci": "awaiting-approval",
    "citot": 2,
    "cifail": 0,
@@ -954,7 +954,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 5,
    "cifail": 0,
@@ -1376,7 +1376,7 @@
    ],
    "milestone": "4.3.0",
    "rd": "CHANGES_REQUESTED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "failing",
    "citot": 51,
    "cifail": 2,
@@ -1412,7 +1412,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 48,
    "cifail": 0,
@@ -2053,7 +2053,7 @@
    ],
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 43,
    "cifail": 0,
@@ -2110,7 +2110,7 @@
    "a": "agustin18",
    "t": "Fix false-negative signature-differs with keyword-only arguments (#5270)",
    "draft": false,
-   "size": 48,
+   "size": 58,
    "files": 4,
    "created": "2026-10-13",
    "updated": "2026-12-15",
@@ -2120,7 +2120,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 47,
    "cifail": 0,
@@ -2134,7 +2134,7 @@
     ]
    ],
    "lastcom": [
-    "codspeed",
+    "github-actions",
     "2026-12-15"
    ]
   },
@@ -2246,7 +2246,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 45,
    "cifail": 0,
@@ -2280,7 +2280,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 43,
    "cifail": 0,
@@ -2509,7 +2509,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -2642,7 +2642,7 @@
    ],
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "failing",
    "citot": 39,
    "cifail": 7,
@@ -2744,7 +2744,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 48,
    "cifail": 0,
@@ -2777,7 +2777,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 47,
    "cifail": 0,
@@ -2810,7 +2810,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "not-run",
    "citot": 5,
    "cifail": 0,
@@ -2842,7 +2842,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 43,
    "cifail": 0,
@@ -2874,7 +2874,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "not-run",
    "citot": 4,
    "cifail": 0,
@@ -3099,7 +3099,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -3163,7 +3163,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "not-run",
    "citot": 3,
    "cifail": 0,
@@ -3344,18 +3344,18 @@
    "a": "InnoxCodes",
    "t": "Resolve class decorators in the scope enclosing the class",
    "draft": false,
-   "size": 59,
+   "size": 69,
    "files": 5,
    "created": "2026-10-28",
-   "updated": "2026-10-28",
+   "updated": "2026-12-15",
    "labels": [
     "False Positive 🦟"
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "not-run",
-   "citot": 4,
+   "ci": "green",
+   "citot": 47,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -3367,8 +3367,8 @@
     ]
    ],
    "lastcom": [
-    "-",
-    "-"
+    "codecov",
+    "2026-12-15"
    ]
   },
   {
@@ -3417,7 +3417,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "not-run",
    "citot": 4,
    "cifail": 0,
@@ -3710,23 +3710,25 @@
    "a": "TohruSu",
    "t": "Fix false positives for a global assigned under if \"name\" not in globals()",
    "draft": false,
-   "size": 310,
+   "size": 306,
    "files": 4,
    "created": "2026-11-02",
-   "updated": "2026-11-08",
+   "updated": "2026-12-15",
    "labels": [
     "False Positive 🦟",
     "C: used-before-assignment",
     "C: undefined-variable"
    ],
    "milestone": "",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "rd": "CHANGES_REQUESTED",
+   "merge": "MERGEABLE",
    "ci": "green",
-   "citot": 43,
+   "citot": 47,
    "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
+   "nrev": 1,
+   "mrev": [
+    "Pierre-Sassoulas"
+   ],
    "links": [
     [
      9633,
@@ -3736,7 +3738,7 @@
    ],
    "lastcom": [
     "github-actions",
-    "2026-11-08"
+    "2026-12-15"
    ]
   },
   {
@@ -3754,7 +3756,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "not-run",
    "citot": 5,
    "cifail": 0,
@@ -3786,7 +3788,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "awaiting-approval",
    "citot": 47,
    "cifail": 0,
@@ -3867,40 +3869,6 @@
    "lastcom": [
     "github-actions",
     "2026-11-10"
-   ]
-  },
-  {
-   "n": 11788,
-   "a": "kennywu411-dev",
-   "t": "Fix used-before-assignment instead of possibly-used-before-assignment when the name is assigned again later",
-   "draft": false,
-   "size": 93,
-   "files": 5,
-   "created": "2026-11-07",
-   "updated": "2026-11-08",
-   "labels": [
-    "Control flow",
-    "False Positive 🦟",
-    "C: used-before-assignment"
-   ],
-   "milestone": "",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
-   "ci": "green",
-   "citot": 49,
-   "cifail": 0,
-   "nrev": 2,
-   "mrev": [],
-   "links": [
-    [
-     10195,
-     "",
-     ""
-    ]
-   ],
-   "lastcom": [
-    "codecov",
-    "2026-11-08"
    ]
   },
   {
@@ -5287,7 +5255,7 @@
    ],
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
-   "merge": "UNKNOWN",
+   "merge": "CONFLICTING",
    "ci": "failing",
    "citot": 40,
    "cifail": 7,
@@ -5352,16 +5320,18 @@
    "labels": [
     "False Negative 🦋",
     "Optional Checkers",
-    "Needs decision :lock:"
+    "Needs specification :closed_lock_with_key:"
    ],
    "milestone": "",
-   "rd": "REVIEW_REQUIRED",
+   "rd": "CHANGES_REQUESTED",
    "merge": "UNKNOWN",
    "ci": "green",
-   "citot": 47,
+   "citot": 50,
    "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
+   "nrev": 1,
+   "mrev": [
+    "Pierre-Sassoulas"
+   ],
    "links": [
     [
      10739,
@@ -5370,7 +5340,7 @@
     ]
    ],
    "lastcom": [
-    "github-actions",
+    "Pierre-Sassoulas",
     "2026-12-15"
    ]
   },
@@ -5579,7 +5549,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "green",
    "citot": 46,
    "cifail": 0,
@@ -5864,7 +5834,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "awaiting-approval",
    "citot": 2,
    "cifail": 0,
@@ -6459,8 +6429,8 @@
    "a": "Pratricia",
    "t": "Add a dataclass-field-hash-mismatch check",
    "draft": false,
-   "size": 270,
-   "files": 9,
+   "size": 271,
+   "files": 10,
    "created": "2026-12-12",
    "updated": "2026-12-15",
    "labels": [
@@ -6470,9 +6440,9 @@
    "milestone": "",
    "rd": "CHANGES_REQUESTED",
    "merge": "UNKNOWN",
-   "ci": "failing",
-   "citot": 47,
-   "cifail": 1,
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
    "nrev": 1,
    "mrev": [
     "Pierre-Sassoulas"
@@ -6612,10 +6582,10 @@
    "a": "luxiaoyu070",
    "t": "Keep the simplifiable-if-statement examples equivalent",
    "draft": false,
-   "size": 14,
-   "files": 2,
+   "size": 17,
+   "files": 3,
    "created": "2026-12-13",
-   "updated": "2026-12-13",
+   "updated": "2026-12-15",
    "labels": [
     "Documentation :green_book:",
     "Skip news :mute:"
@@ -6623,9 +6593,9 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "failing",
-   "citot": 29,
-   "cifail": 1,
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [],
@@ -6642,7 +6612,7 @@
    "size": 280,
    "files": 7,
    "created": "2026-12-13",
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "labels": [
     "Enhancement ✨",
     "Needs decision :lock:"
@@ -6780,16 +6750,16 @@
    ],
    "milestone": "4.2.1",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 34,
+   "merge": "UNKNOWN",
+   "ci": "green",
+   "citot": 49,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [],
    "lastcom": [
     "github-actions",
-    "2026-12-14"
+    "2026-12-15"
    ]
   },
   {
@@ -6832,16 +6802,16 @@
    "size": 162,
    "files": 17,
    "created": "2026-12-14",
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "labels": [
     "Enhancement ✨"
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 33,
-   "cifail": 0,
+   "merge": "UNKNOWN",
+   "ci": "failing",
+   "citot": 50,
+   "cifail": 2,
    "nrev": 0,
    "mrev": [],
    "links": [
@@ -6852,8 +6822,8 @@
     ]
    ],
    "lastcom": [
-    "-",
-    "-"
+    "codspeed",
+    "2026-12-15"
    ]
   },
   {
@@ -6870,7 +6840,7 @@
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "UNKNOWN",
+   "merge": "MERGEABLE",
    "ci": "awaiting-approval",
    "citot": 4,
    "cifail": 0,
@@ -6893,19 +6863,19 @@
    "a": "Pratricia",
    "t": "Honour block pragmas on backslash continuation lines",
    "draft": false,
-   "size": 137,
-   "files": 4,
+   "size": 142,
+   "files": 5,
    "created": "2026-12-14",
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "labels": [
     "Bug :beetle:"
    ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
-   "ci": "failing",
-   "citot": 39,
-   "cifail": 1,
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [
@@ -6929,12 +6899,14 @@
    "files": 6,
    "created": "2026-12-15",
    "updated": "2026-12-15",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "UNKNOWN",
    "ci": "running",
-   "citot": 47,
+   "citot": 49,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6959,12 +6931,14 @@
    "files": 3,
    "created": "2026-12-15",
    "updated": "2026-12-15",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
+   "merge": "UNKNOWN",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 4,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -6981,20 +6955,128 @@
    ]
   },
   {
-   "n": 12035,
-   "a": "app/pylint-backport",
-   "t": "[Backport maintenance/4.2.x] Gate bad-dunder-name on the version that first calls each dunder method",
+   "n": 12036,
+   "a": "parabol123654",
+   "t": "Fix use-maxsplit-arg false positive for an index with several values",
    "draft": false,
-   "size": 99,
-   "files": 8,
+   "size": 23,
+   "files": 3,
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "green",
+   "citot": 47,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "codspeed",
+    "2026-12-15"
+   ]
+  },
+  {
+   "n": 12038,
+   "a": "vinod-codes",
+   "t": "Fix remaining disallowed-name false negatives on paths that skip invalid-name",
+   "draft": false,
+   "size": 174,
+   "files": 7,
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "green",
+   "citot": 47,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "github-actions",
+    "2026-12-15"
+   ]
+  },
+  {
+   "n": 12039,
+   "a": "vinod-codes",
+   "t": "Extend comparison-with-callable to classes",
+   "draft": false,
+   "size": 139,
+   "files": 14,
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "green",
+   "citot": 47,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     10364,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "github-actions",
+    "2026-12-15"
+   ]
+  },
+  {
+   "n": 12042,
+   "a": "shashank11yadav",
+   "t": "Fix false positive `unreachable` after a `match` case guard calls a terminating function",
+   "draft": false,
+   "size": 46,
+   "files": 4,
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "UNKNOWN",
+   "ci": "green",
+   "citot": 42,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     12041,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "codspeed",
+    "2026-12-15"
+   ]
+  },
+  {
+   "n": 12043,
+   "a": "aksbhaskar",
+   "t": "Use the evaluation order of assignments in used-before-assignment",
+   "draft": false,
+   "size": 79,
+   "files": 4,
    "created": "2026-12-15",
    "updated": "2026-12-15",
    "labels": [],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 18,
+   "ci": "awaiting-approval",
+   "citot": 3,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -7002,6 +7084,90 @@
    "lastcom": [
     "-",
     "-"
+   ]
+  },
+  {
+   "n": 12044,
+   "a": "aksbhaskar",
+   "t": "Fix the line length of indented comments with a pragma",
+   "draft": false,
+   "size": 45,
+   "files": 5,
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12046,
+   "a": "shashank11yadav",
+   "t": "Fix crash when a decorator's metaclass descriptor attribute cannot be inferred",
+   "draft": false,
+   "size": 44,
+   "files": 3,
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "running",
+   "citot": 34,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     12045,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "github-actions",
+    "2026-12-15"
+   ]
+  },
+  {
+   "n": 12048,
+   "a": "shashank11yadav",
+   "t": "Fix consider-using-any-or-all false positive when the same bool is returned",
+   "draft": false,
+   "size": 25,
+   "files": 3,
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "running",
+   "citot": 31,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     12047,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "codecov",
+    "2026-12-15"
    ]
   }
  ],
@@ -8517,7 +8683,7 @@
    "title": "[unsupported-binary-operation] should become .pyi-conscious"
   },
   {
-   "comments": 0,
+   "comments": 1,
    "labels": [
     "False Positive 🦟",
     "C: used-before-assignment",
@@ -8880,20 +9046,6 @@
    "title": "Spellchecker doesn't ignore labels and types in autodoc docstrings"
   },
   {
-   "comments": 5,
-   "labels": [
-    "Control flow",
-    "False Positive 🦟",
-    "C: used-before-assignment",
-    "Needs design proposal :lock:"
-   ],
-   "number": 10195,
-   "reactions": 0,
-   "state": "open",
-   "state_reason": null,
-   "title": "False positive `used-before-assignment`"
-  },
-  {
    "comments": 10,
    "labels": [
     "False Negative 🦋",
@@ -8930,6 +9082,18 @@
    "state": "open",
    "state_reason": null,
    "title": "Expand to ``use-implicit-booleaness-not-len`` to catch `len(iterable) == 0` and `>0`"
+  },
+  {
+   "comments": 0,
+   "labels": [
+    "Enhancement ✨",
+    "False Negative 🦋"
+   ],
+   "number": 10364,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "Extend `comparison-with-callable` to types"
   },
   {
    "comments": 5,
@@ -9307,6 +9471,33 @@
    "state": "open",
    "state_reason": null,
    "title": "unexpected-special-method-signature false positive when `self` is positional-only"
+  },
+  {
+   "comments": 0,
+   "labels": [],
+   "number": 12041,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "False positive `unreachable` after a `match` whose case guard calls `sys.exit()`"
+  },
+  {
+   "comments": 0,
+   "labels": [],
+   "number": 12045,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "Crash (astroid-error) on a method decorated with a class whose metaclass sets `__get__` to an uninferable value"
+  },
+  {
+   "comments": 0,
+   "labels": [],
+   "number": 12047,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "consider-using-any-or-all suggests a wrong rewrite when the loop and the final return give the same boolean"
   }
  ]
 }

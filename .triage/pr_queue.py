@@ -86,6 +86,62 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    12013: (
+        "review",
+        "green",
+        "fp",
+        "Follow-up to 12001: the four consider-using-any-or-all cases Pierre listed in the 12001 review. for_any_all extension. +74/-10, diff read clean. Runs approved 14 December. CI green 15 December. Pierre pushed 23e8f0c0c 15 December (dead guard removed); CI queued. Green 15 December after Pierre's push.",
+        "Approve (draft review-12013.md), merge before 12048.",
+    ),
+    11747: (
+        "review",
+        "green",
+        "confirmed",
+        "New, 59 lines by InnoxCodes for issue 7720 (FP, regression since 2.6): <code>undefined-variable</code> on a class decorator whose name the class body also defines. Class decorators are evaluated in the enclosing scope; new <code>utils.is_class_decorator_name</code> makes the class consumer skip them. Not run locally. Runs never approved: expired 27 November with 0 jobs (all red). Diff read 15 December: clean, ASCII only, no CI or config files. Regression since 2.6. Pierre rebased 15 December; runs reran: green, codecov full.",
+        "Review (regression since 2.6).",
+    ),
+    12039: (
+        "review",
+        "green",
+        "fn",
+        "New by vinod-codes for issue 10364: comparison-with-callable also counts a class written as a name or attribute (MyClass == 786, type(x) == list). +117/-22, touches 5 other functional outputs (new messages). Diff read 15 December: clean, ASCII only, no CI or config files. Green; check the primer.",
+        "Review (new messages: check primer noise).",
+    ),
+    12038: (
+        "review",
+        "green",
+        "fn",
+        "New by vinod-codes, refs 10679: disallowed-name skipped on every NameChecker path that skips invalid-name; complementary to 11241. name_checker +151/-23. Diff read 15 December: clean, ASCII only, no CI or config files. Green.",
+        "Review (check overlap with 11241).",
+    ),
+    12036: (
+        "review",
+        "green",
+        "fp",
+        "New by parabol123654 (12001, 12002 merged) : use-maxsplit-arg FP when the index can hold several values. recommendation_checker.py +20/-3. Diff read 15 December: clean, ASCII only, no CI or config files. Green.",
+        "Review.",
+    ),
+    12042: (
+        "review",
+        "green",
+        "fp",
+        "New by shashank11yadav for issue 12041: unreachable after a match whose case guard calls a terminating function; follow-up of merged 11982. checkers/utils.py +42/-4, unit and functional tests. Diff read 15 December: clean, ASCII only, no CI or config files. Green.",
+        "Review.",
+    ),
+    12048: (
+        "review",
+        "running",
+        "bug",
+        "New by shashank11yadav for issue 12047: consider-using-any-or-all suggests a behaviour-changing rewrite when the if and the final return give the same bool. for_any_all.py +23/-2. Same extension as 12013: merge 12013 first, check for conflict. Diff read 15 December: clean, ASCII only, no CI or config files. CI running.",
+        "Review when green, after 12013.",
+    ),
+    12046: (
+        "review",
+        "running",
+        "crash",
+        "New by shashank11yadav (author of merged crash fixes 12023, 12025) for issue 12045: astroid-error on a method decorated with a class whose metaclass sets __get__ to an uninferable value. class_checker.py +43/-1, regression test. Diff read 15 December: clean, ASCII only, no CI or config files. CI running.",
+        "Review when green (crash, backport 4.2.x).",
+    ),
     11790: (
         "review",
         "green",
@@ -99,13 +155,6 @@ V = {
         "confirmed",
         "New, 18 lines by agustin18 for issue 5270 (FN): <code>signature-differs</code> missed keyword-only argument changes. 43/43 green. agustin18 pushed 21cd9ba 15 December after sohan-bhat's review; green; primer adds one home-assistant signature-differs, a true positive per sohan-bhat. sohan-bhat: one case left (keyword-only with **kwargs), pinned quiet by a test.",
         "Review (decide on the **kwargs case).",
-    ),
-    12013: (
-        "review",
-        "running",
-        "fp",
-        "Follow-up to 12001: the four consider-using-any-or-all cases Pierre listed in the 12001 review. for_any_all extension. +74/-10, diff read clean. Runs approved 14 December. CI green 15 December. Pierre pushed 23e8f0c0c 15 December (dead guard removed); CI queued.",
-        "Approve after CI (draft review-12013.md).",
     ),
     11826: (
         "review",
@@ -394,6 +443,34 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    12020: (
+        "approve",
+        "held",
+        "confirmed",
+        "Block pragma on a backslash continuation line only covered the first physical line. Closes 9834. Touches file_state.py and message_state_handler.py like 11996 (Needs decision): overlap. +106/-31, diff read clean (BOM in the test file). Runs approved 14 December. Changelog Entry Check red: no fragment. Author added fragment 9834.bugfix 15 December; interdiff read, fragment only. Runs held again.",
+        "Approve the runs, then review with 11996.",
+    ),
+    11995: (
+        "approve",
+        "held",
+        "maintenance",
+        "Doc only: simplifiable-if-statement bad/good examples made equivalent. +13/-1, diff read clean. Runs approved 13 December evening. Only Changelog Entry Check red, ran before Skip news label. Author added a fragment 15 December (11995.other); interdiff read, fragment only. Runs held again.",
+        "Approve the runs, then quick review.",
+    ),
+    12043: (
+        "approve",
+        "held",
+        "fp",
+        "New by aksbhaskar for issue 8486: used-before-assignment ignores that the value of an assignment is evaluated before its targets. variables.py +78/-1. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held.",
+        "Approve the runs, then review.",
+    ),
+    12044: (
+        "approve",
+        "held",
+        "bug",
+        "New by aksbhaskar: regression in 4.2.0, a pragma in an indented comment-only line no longer counts the text before it for line-too-long. format.py +44/-1, fragment, functional test. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held.",
+        "Approve the runs, then review (regression, backport 4.2.x).",
+    ),
     12034: (
         "approve",
         "held",
@@ -428,13 +505,6 @@ V = {
         "fp",
         "arguments-differ style FPs once any instance has a method replaced (astroid instance_attrs shared). Closes 7348. +211, diff read clean.",
         "Approve runs, then review.",
-    ),
-    11995: (
-        'retrigger',
-        'red',
-        'maintenance',
-        'Doc only: simplifiable-if-statement bad/good examples made equivalent. +13/-1, diff read clean. Runs approved 13 December evening. Only Changelog Entry Check red, ran before Skip news label.',
-        'Rerun the changelog check, then quick review.',
     ),
     11994: (
         'review',
@@ -828,13 +898,6 @@ V = {
         "New, 485 lines by Julfried (19 merged pyreverse PRs since 2024) for issue 7686 (bug, <em>Needs PR</em>): pyreverse drops inheritance links in a flat folder with bare imports. Stacked on Julfried's #11664 (directory-based pyreverse tests) and carries its commits until that merges; the fix itself is in <code>diadefslib.py</code> / <code>diagrams.py</code>. Green. The 2024 test-only PR #9693 shows the same case.",
         "Review #11664 first, then this after its rebase (with DudeNr33).",
     ),
-    11788: (
-        "review",
-        "green",
-        "confirmed",
-        "New, 81 lines by kennywu411-dev for issue 10195 (FP, regression since 3.2 per SpecLad's bisect to the commit that added E0606; labelled <em>Needs design proposal</em>): <code>if c: v = 1</code> then <code>print(v)</code> then <code>v = n</code> gives a definite <code>used-before-assignment</code> because the later assignment hides the earlier conditional one. Now reports <code>possibly-used-before-assignment</code> when an uncertain definition comes before the use (compared by line and column). Only PR for the issue. Not run locally. chrikrah approved again on 8 November after 7819617, which restores E0601 for a shadowed builtin read before any binding; only the issue's conditional case moves to E0606. 8 November: 49 green. Primer: E0601 → E0606 on ansible <code>rpm_key.py</code> (<code>keyid</code> set in an if/elif chain, then normalised and reassigned), astropy, home-assistant and pandas: all the issue's shape, no new message.",
-        "Review; check the position comparison holds for loops.",
-    ),
     11784: (
         "decide",
         "design",
@@ -855,13 +918,6 @@ V = {
         "confirmed",
         'New, 37 lines by Parsiffall1 for issue 9239 (FP): <code>too-many-function-args</code> on <code>self.handlers["handle"](self, 1)</code>, a function taken from a class-level dict and called with explicit <code>self</code>. A bare <code>FunctionDef</code> is never bound, so <code>_determine_callable</code> now counts no implicit <code>self</code>; that replaces the old special case for calls inside the class body (removed). The whole functional suite will tell whether the removal is safe. Not run locally. 8 November: 46 green, full suite passes with the old special case removed, primer no effect.',
         "Review.",
-    ),
-    11775: (
-        "author",
-        "split",
-        "confirmed",
-        'New, 282 lines by TohruSu (first PR) for issue 9633 (FP, Needs PR): <code>undefined-variable</code> / <code>used-before-assignment</code> after <code>if "name" not in globals(): name = ...</code>, which binds <code>name</code> on every path. Part 1 (recognise that guard, at module level or with <code>global</code>, no <code>del</code>) fits the issue. Part 2 changes which message a name assigned in one <code>if</code> branch gets (<code>possibly-used-before-assignment</code> instead of <code>undefined-variable</code>): a separate behaviour change that should be its own PR. Not run locally. 8 November: new commit 6094235 counts a one-branch definition only when it comes before the use (same position check as #11788), after chrikrah\'s two counter-examples; both now report what main reports. 8 November: 43 green. Primer: ansible/astropy <code>undefined-variable</code> → <code>possibly-used-before-assignment</code> plus E0601 → E0606 moves, all from part 2, none from the <code>globals()</code> guard.',
-        "Ask to split part 2 (message change) out; part 1 alone then reviews quickly.",
     ),
     11773: (
         "review",
@@ -1293,13 +1349,6 @@ V = {
         "Approve the run.",
     ),
     # ---- retrigger --------------------------------------------------------
-    11747: (
-        "retrigger",
-        "no ci",
-        "confirmed",
-        "New, 59 lines by InnoxCodes for issue 7720 (FP, regression since 2.6): <code>undefined-variable</code> on a class decorator whose name the class body also defines. Class decorators are evaluated in the enclosing scope; new <code>utils.is_class_decorator_name</code> makes the class consumer skip them. Not run locally. Runs never approved: expired 27 November with 0 jobs (all red). Diff read 15 December: clean, ASCII only, no CI or config files. Regression since 2.6.",
-        "Rerun the expired runs, then review (regression).",
-    ),
     11855: (
         "retrigger",
         "red",
@@ -1386,19 +1435,19 @@ V = {
         "Retrigger. The size needs a primer run before review.",
     ),
     # ---- author's move ----------------------------------------------------
+    11775: (
+        "author",
+        "split",
+        "confirmed",
+        "New, 282 lines by TohruSu (first PR) for issue 9633 (FP, Needs PR): <code>undefined-variable</code> / <code>used-before-assignment</code> after <code>if \"name\" not in globals(): name = ...</code>, which binds <code>name</code> on every path. Part 1 (recognise that guard, at module level or with <code>global</code>, no <code>del</code>) fits the issue. Part 2 changes which message a name assigned in one <code>if</code> branch gets (<code>possibly-used-before-assignment</code> instead of <code>undefined-variable</code>): a separate behaviour change that should be its own PR. Not run locally. 8 November: new commit 6094235 counts a one-branch definition only when it comes before the use (same position check as #11788), after chrikrah's two counter-examples; both now report what main reports. 8 November: 43 green. Primer: ansible/astropy <code>undefined-variable</code> → <code>possibly-used-before-assignment</code> plus E0601 → E0606 moves, all from part 2, none from the <code>globals()</code> guard. Pierre reviewed 15 December 19:57: LGTM but asks to split, or at least two fragments and two commits.",
+        "Wait for author (split or two fragments).",
+    ),
     11989: (
         "author",
         "red",
         "feature",
         "New (12 December), +144/-2 by Pratricia, for issue 11980 (new feature request, filed today, not triaged): <code>hash-without-eq</code> (W1642) in the optional <code>eq-without-hash</code> extension. Opened hours after the issue: the request is not agreed yet. Diff read 12 December: checker and tests only, no risky calls, ASCII only. Runs held (extension, docs included). Rewritten 13 December (+407): now also <code>dataclass-field-hash-mismatch</code>, two new messages. Split as Pierre requested 14 December (f963e3a6d): only dataclass-field-hash-mismatch (W1664) in the eq_without_hash extension; the other two checks moved to spec issue 12014. Read clean. Runs approved 14 December. Documentation job red 15 December: regenerate the checker doc for W1664.",
         "Wait for author (fix the documentation job).",
-    ),
-    12020: (
-        "author",
-        "red",
-        "confirmed",
-        "Block pragma on a backslash continuation line only covered the first physical line. Closes 9834. Touches file_state.py and message_state_handler.py like 11996 (Needs decision): overlap. +106/-31, diff read clean (BOM in the test file). Runs approved 14 December. Changelog Entry Check red: no fragment.",
-        "Wait for author (add a fragment for 9834); review with 11996 after.",
     ),
     12004: (
         "author",

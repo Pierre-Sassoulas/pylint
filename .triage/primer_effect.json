@@ -11434,17 +11434,105 @@
  },
  "11654": {
   "date": "2026-12-15",
-  "added": 2,
+  "added": 62,
   "removed": 0,
   "changed": 0,
   "projects": {
-   "home-assistant": {
+   "ansible": {
     "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "astropy": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   },
+   "coverage": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   },
+   "django": {
+    "added": 4,
+    "removed": 0,
+    "changed": 0
+   },
+   "home-assistant": {
+    "added": 6,
+    "removed": 0,
+    "changed": 0
+   },
+   "music21": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "pandas": {
+    "added": 38,
+    "removed": 0,
+    "changed": 0
+   },
+   "psycopg": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "sentry": {
+    "added": 6,
     "removed": 0,
     "changed": 0
    }
   },
   "items": [
+   [
+    "ansible",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden '__new__' method*"
+   ],
+   [
+    "ansible",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden '__new__' method*"
+   ],
+   [
+    "astropy",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden '_wrap_function' method*"
+   ],
+   [
+    "coverage",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'get' method*"
+   ],
+   [
+    "django",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'save' method*"
+   ],
+   [
+    "django",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden '_create_index_sql' method*"
+   ],
+   [
+    "django",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden '__new__' method*"
+   ],
+   [
+    "django",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'formfield' method*"
+   ],
    [
     "home-assistant",
     "added",
@@ -11455,10 +11543,322 @@
     "home-assistant",
     "added",
     "signature-differs",
+    "*Signature differs from overridden 'send_device_command' method*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "signature-differs",
     "*Signature differs from overridden 'async_create_entry' method*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden '__new__' method*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden '__init_subclass__' method*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'shutdown' method*"
+   ],
+   [
+    "music21",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'makeNotation' method*"
+   ],
+   [
+    "music21",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'makeNotation' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'argsort' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden '_accumulate' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'any' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'all' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'prod' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'mean' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'median' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'std' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'var' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'sem' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'skew' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'kurt' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'all' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'min' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'max' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'sum' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'prod' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'mean' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'median' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'sem' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'var' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'std' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'skew' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'kurt' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'apply' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden '_get_values_for_csv' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'all' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'min' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'max' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'sum' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'prod' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'mean' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'median' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'sem' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'var' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'std' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'skew' method*"
+   ],
+   [
+    "pandas",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'kurt' method*"
+   ],
+   [
+    "psycopg",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'execute' method*"
+   ],
+   [
+    "psycopg",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'execute' method*"
+   ],
+   [
+    "sentry",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'update_subscription' method*"
+   ],
+   [
+    "sentry",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'update_subscriptions' method*"
+   ],
+   [
+    "sentry",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden '_build_session_settings' method*"
+   ],
+   [
+    "sentry",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'get_tag_keys' method*"
+   ],
+   [
+    "sentry",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'make_request' method*"
+   ],
+   [
+    "sentry",
+    "added",
+    "signature-differs",
+    "*Signature differs from overridden 'save' method*"
    ]
   ],
-  "commit": "21cd9ba44"
+  "commit": "175126eba"
  },
  "11655": {
   "date": "2026-10-22",
@@ -13361,6 +13761,15 @@
   "items": [],
   "commit": "d90b7cb46"
  },
+ "11747": {
+  "date": "2026-12-15",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "e78d08bff"
+ },
  "11751": {
   "date": "2026-10-28",
   "added": 6,
@@ -13947,30 +14356,25 @@
   "commit": "84c463a6a"
  },
  "11775": {
-  "date": "2026-11-08",
-  "added": 3,
-  "removed": 3,
-  "changed": 6,
+  "date": "2026-12-15",
+  "added": 0,
+  "removed": 0,
+  "changed": 3,
   "projects": {
    "ansible": {
-    "added": 1,
-    "removed": 1,
+    "added": 0,
+    "removed": 0,
     "changed": 1
    },
    "astropy": {
-    "added": 1,
-    "removed": 1,
+    "added": 0,
+    "removed": 0,
     "changed": 1
    },
    "home-assistant": {
-    "added": 1,
-    "removed": 1,
-    "changed": 1
-   },
-   "pandas": {
     "added": 0,
     "removed": 0,
-    "changed": 3
+    "changed": 1
    }
   },
   "items": [
@@ -13978,76 +14382,22 @@
     "ansible",
     "changed",
     "possibly-used-before-assignment",
-    "confidence: `HIGH` → `CONTROL_FLOW`"
-   ],
-   [
-    "ansible",
-    "added",
-    "possibly-used-before-assignment",
-    "*Possibly using variable 'offset' before assignment*"
-   ],
-   [
-    "ansible",
-    "removed",
-    "undefined-variable",
-    "*Undefined variable 'offset'*"
+    "confidence: `UNDEFINED` → `CONTROL_FLOW`"
    ],
    [
     "astropy",
     "changed",
     "possibly-used-before-assignment",
-    "confidence: `HIGH` → `CONTROL_FLOW`"
-   ],
-   [
-    "astropy",
-    "added",
-    "possibly-used-before-assignment",
-    "*Possibly using variable 'spacing' before assignment*"
-   ],
-   [
-    "astropy",
-    "removed",
-    "undefined-variable",
-    "*Undefined variable 'spacing'*"
+    "confidence: `UNDEFINED` → `CONTROL_FLOW`"
    ],
    [
     "home-assistant",
     "changed",
     "possibly-used-before-assignment",
-    "confidence: `HIGH` → `CONTROL_FLOW`"
-   ],
-   [
-    "home-assistant",
-    "added",
-    "possibly-used-before-assignment",
-    "*Possibly using variable 'other_sources' before assignment*"
-   ],
-   [
-    "home-assistant",
-    "removed",
-    "undefined-variable",
-    "*Undefined variable 'other_sources'*"
-   ],
-   [
-    "pandas",
-    "changed",
-    "redefined-variable-type",
-    "Moved from `505:16`-`505:47` to `507:16`-`507:43`."
-   ],
-   [
-    "pandas",
-    "changed",
-    "possibly-used-before-assignment",
-    "confidence: `HIGH` → `CONTROL_FLOW`"
-   ],
-   [
-    "pandas",
-    "changed",
-    "possibly-used-before-assignment",
-    "confidence: `HIGH` → `CONTROL_FLOW`"
+    "confidence: `UNDEFINED` → `CONTROL_FLOW`"
    ]
   ],
-  "commit": "6094235d0"
+  "commit": "3fd233f6c"
  },
  "11778": {
   "date": "2026-11-08",
@@ -14111,73 +14461,6 @@
   "projects": {},
   "items": [],
   "commit": "0fc0729c5"
- },
- "11788": {
-  "date": "2026-11-08",
-  "added": 0,
-  "removed": 0,
-  "changed": 6,
-  "projects": {
-   "ansible": {
-    "added": 0,
-    "removed": 0,
-    "changed": 1
-   },
-   "astropy": {
-    "added": 0,
-    "removed": 0,
-    "changed": 1
-   },
-   "home-assistant": {
-    "added": 0,
-    "removed": 0,
-    "changed": 1
-   },
-   "pandas": {
-    "added": 0,
-    "removed": 0,
-    "changed": 3
-   }
-  },
-  "items": [
-   [
-    "ansible",
-    "changed",
-    "possibly-used-before-assignment",
-    "confidence: `HIGH` → `CONTROL_FLOW`"
-   ],
-   [
-    "astropy",
-    "changed",
-    "possibly-used-before-assignment",
-    "confidence: `HIGH` → `CONTROL_FLOW`"
-   ],
-   [
-    "home-assistant",
-    "changed",
-    "possibly-used-before-assignment",
-    "confidence: `HIGH` → `CONTROL_FLOW`"
-   ],
-   [
-    "pandas",
-    "changed",
-    "redefined-variable-type",
-    "Moved from `505:16`-`505:47` to `507:16`-`507:43`."
-   ],
-   [
-    "pandas",
-    "changed",
-    "possibly-used-before-assignment",
-    "confidence: `HIGH` → `CONTROL_FLOW`"
-   ],
-   [
-    "pandas",
-    "changed",
-    "possibly-used-before-assignment",
-    "confidence: `HIGH` → `CONTROL_FLOW`"
-   ]
-  ],
-  "commit": "781961722"
  },
  "11789": {
   "date": "2026-11-08",
@@ -14471,13 +14754,13 @@
   "commit": "ab8b9a957"
  },
  "11832": {
-  "date": "2026-12-09",
+  "date": "2026-12-15",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "276c11a4f"
+  "commit": "e9918abf9"
  },
  "11835": {
   "date": "2026-11-17",
@@ -19983,15 +20266,6 @@
   "items": [],
   "commit": "749b6feb2"
  },
- "12005": {
-  "date": "2026-12-13",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "66bca2c10"
- },
  "12006": {
   "date": "2026-12-13",
   "added": 0,
@@ -20002,13 +20276,169 @@
   "commit": "c01d35f70"
  },
  "12013": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "edf0edc8d"
+  "commit": "23e8f0c0c"
+ },
+ "12017": {
+  "date": "2026-12-15",
+  "added": 20,
+  "removed": 0,
+  "changed": 0,
+  "projects": {
+   "astroid": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   },
+   "astropy": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   },
+   "django": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "home-assistant": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   },
+   "sentry": {
+    "added": 15,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "astroid",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'inference_tip' shadows the submodule 'astroid.inference_tip' of the package*"
+   ],
+   [
+    "astropy",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'convolve' shadows the submodule 'astropy.convolution.convolve' of the package*"
+   ],
+   [
+    "django",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'ogrinfo' shadows the submodule 'django.contrib.gis.utils.ogrinfo' of the package*"
+   ],
+   [
+    "django",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'ogrinspect' shadows the submodule 'django.contrib.gis.utils.ogrinspect' of the package*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'convert_config' shadows the submodule 'homeassistant.components.dynalite.convert_config' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'client' shadows the submodule 'sentry.api.client' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'link_all_repos' shadows the submodule 'sentry.integrations.github.tasks.link_all_repos' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'query_commit_author_public_emails' shadows the submodule 'sentry.integrations.github.tasks.query_commit_author_public_emails' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'sync_repos_on_install_change' shadows the submodule 'sentry.integrations.github.tasks.sync_repos_on_install_change' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'link_slack_user_identities' shadows the submodule 'sentry.integrations.slack.tasks.link_slack_user_identities' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'post_message' shadows the submodule 'sentry.integrations.slack.tasks.post_message' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'create_comment' shadows the submodule 'sentry.integrations.tasks.create_comment' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'kick_off_status_syncs' shadows the submodule 'sentry.integrations.tasks.kick_off_status_syncs' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'migrate_repo' shadows the submodule 'sentry.integrations.tasks.migrate_repo' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'sync_assignee_outbound' shadows the submodule 'sentry.integrations.tasks.sync_assignee_outbound' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'sync_status_inbound' shadows the submodule 'sentry.integrations.tasks.sync_status_inbound' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'sync_status_outbound' shadows the submodule 'sentry.integrations.tasks.sync_status_outbound' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'update_comment' shadows the submodule 'sentry.integrations.tasks.update_comment' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'code_owners_auto_sync' shadows the submodule 'sentry.tasks.codeowners.code_owners_auto_sync' of the package*"
+   ],
+   [
+    "sentry",
+    "added",
+    "shadowed-submodule-import",
+    "*Importing 'update_code_owners_schema' shadows the submodule 'sentry.tasks.codeowners.update_code_owners_schema' of the package*"
+   ]
+  ],
+  "commit": "71bc49589"
  },
  "12020": {
   "date": "2026-12-14",
@@ -20159,5 +20589,1827 @@
    ]
   ],
   "commit": "eee75cc45"
+ },
+ "12036": {
+  "date": "2026-12-15",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "b22c95457"
+ },
+ "12038": {
+  "date": "2026-12-15",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "2227aa4b2"
+ },
+ "12039": {
+  "date": "2026-12-15",
+  "added": 286,
+  "removed": 0,
+  "changed": 0,
+  "projects": {
+   "astroid": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "astropy": {
+    "added": 91,
+    "removed": 0,
+    "changed": 0
+   },
+   "black": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   },
+   "django": {
+    "added": 13,
+    "removed": 0,
+    "changed": 0
+   },
+   "home-assistant": {
+    "added": 6,
+    "removed": 0,
+    "changed": 0
+   },
+   "music21": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0
+   },
+   "pandas": {
+    "added": 117,
+    "removed": 0,
+    "changed": 0
+   },
+   "poetry-core": {
+    "added": 3,
+    "removed": 0,
+    "changed": 0
+   },
+   "pytest": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   },
+   "sentry": {
+    "added": 50,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "astroid",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astroid",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "astropy",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "black",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "django",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "django",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "django",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "django",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "django",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "django",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "django",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "django",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "django",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "django",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "django",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "django",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "django",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "home-assistant",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "music21",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "music21",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pandas",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "poetry-core",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "poetry-core",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "poetry-core",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "pytest",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ],
+   [
+    "sentry",
+    "added",
+    "comparison-with-callable",
+    "*Comparing against a callable, did you omit the parenthesis?*"
+   ]
+  ],
+  "commit": "930028586"
+ },
+ "12042": {
+  "date": "2026-12-15",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "28fda1b8f"
+ },
+ "12046": {
+  "date": "2026-12-15",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "ba8527222"
+ },
+ "12048": {
+  "date": "2026-12-15",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "4ac4a9107"
  }
 }

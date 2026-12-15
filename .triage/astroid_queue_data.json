@@ -2820,7 +2820,6 @@
      "title": "False positive: no-name-in-module error for some stdlib module imports",
      "state": "open",
      "labels": [
-      "Needs reproduction :mag:",
       "Needs triage :inbox_tray:",
       "False Positive 🦟"
      ],
@@ -2908,20 +2907,87 @@
    ]
   },
   {
-   "n": 3551,
-   "a": "Alb3e3",
-   "t": "Pin the PyPI and Sigstore actions in the release workflow",
+   "n": 3553,
+   "a": "aksbhaskar",
+   "t": "Fix the inferred ``__init__`` of dataclasses that redefine a field",
    "draft": false,
-   "labels": [
-    "Maintenance"
-   ],
+   "labels": [],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 4,
-   "created": "2026-12-14",
+   "size": 193,
+   "created": "2026-12-15",
    "updated": "2026-12-15",
-   "ci": "failing",
-   "cifail": 1,
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3554,
+   "a": "vinod-codes",
+   "t": "Fix qname() leaking private module names for datetime, collections.abc and decimal",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 223,
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/astroid#3255",
+     "title": "register_module_extender leaks _pydatetime / _collections_abc into qname() for star-import brains",
+     "state": "open",
+     "labels": [
+      "Bug 🪳",
+      "Brain 🧠"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3555,
+   "a": "aksbhaskar",
+   "t": "Find the attributes that a metaclass sets on its classes",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 136,
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#3339",
+     "title": "Attributes set in metaclass reported `no-member`",
+     "state": "open",
+     "labels": [
+      "False Positive 🦟",
+      "Needs PR"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3556,
+   "a": "aksbhaskar",
+   "t": "Inherit the default of a redefined dataclass field",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 160,
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "ci": "awaiting-approval",
+   "cifail": 0,
    "links": []
   }
  ]
