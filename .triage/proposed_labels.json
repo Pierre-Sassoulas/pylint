@@ -1,24 +1,4 @@
 {
- "astroid": {
-  "3552": {
-   "kind": "pr",
-   "labels": [
-    "Maintenance"
-   ]
-  }
- },
- "pylint": {
-  "12028": {
-   "kind": "pr",
-   "labels": [
-    "False Positive 🦟"
-   ]
-  },
-  "12034": {
-   "kind": "pr",
-   "labels": [
-    "False Positive 🦟"
-   ]
-  }
- }
+ "astroid": {},
+ "pylint": {}
 }
