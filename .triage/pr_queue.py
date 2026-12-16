@@ -1391,6 +1391,13 @@ V = {
         "Approve the run.",
     ),
     # ---- retrigger --------------------------------------------------------
+    11891: (
+        "retrigger",
+        "red",
+        "fn",
+        "Trusted (kasium). Pierre's review 15 December asked for the old check OR a namespace/option match; kasium proposed it, Pierre: 'Sounds good'. kasium merged main and pushed 4a7d2b43f 16 December; fragment now 10739.false_positive. Primer: no effect. CI on 4a7d2b43f: documentation job and codecov/patch red (new option: regenerate docs, cover the new branch). Needs specification label still on, though the approach is agreed. kasium pushed fb637a237 16 December: documentation and coverage fixed; all green except macOS 3.11 cancelled (known flake), so coverage combine skipped. Primer: no effect.",
+        "Rerun macOS 3.11, then review (trusted); remove Needs specification.",
+    ),
     11855: (
         "retrigger",
         "red",
@@ -1477,13 +1484,6 @@ V = {
         "Retrigger. The size needs a primer run before review.",
     ),
     # ---- author's move ----------------------------------------------------
-    11891: (
-        "author",
-        "red",
-        "fn",
-        "Trusted (kasium). Pierre's review 15 December asked for the old check OR a namespace/option match; kasium proposed it, Pierre: 'Sounds good'. kasium merged main and pushed 4a7d2b43f 16 December; fragment now 10739.false_positive. Primer: no effect. CI on 4a7d2b43f: documentation job and codecov/patch red (new option: regenerate docs, cover the new branch). Needs specification label still on, though the approach is agreed.",
-        "Wait for kasium (documentation, coverage); remove Needs specification.",
-    ),
     11989: (
         "author",
         "red",
