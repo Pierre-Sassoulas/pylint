@@ -1,42 +1,4 @@
 {
  "astroid": {},
- "pylint": {
-  "12050": {
-   "kind": "pr",
-   "labels": [
-    "False Negative 🦋"
-   ]
-  },
-  "12051": {
-   "kind": "pr",
-   "labels": [
-    "Bug :beetle:"
-   ]
-  },
-  "12052": {
-   "kind": "issue",
-   "labels": [
-    "Bug :beetle:"
-   ]
-  },
-  "12053": {
-   "kind": "pr",
-   "labels": [
-    "Bug :beetle:"
-   ]
-  },
-  "12054": {
-   "kind": "pr",
-   "labels": [
-    "False Negative 🦋"
-   ]
-  },
-  "12055": {
-   "kind": "pr",
-   "labels": [
-    "Crash 💥",
-    "pyreverse"
-   ]
-  }
- }
+ "pylint": {}
 }
