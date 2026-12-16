@@ -21,11 +21,31 @@ TRUSTED_FILE = HERE / "trusted.json"
 TRUSTED = {login for login, date in json.loads(TRUSTED_FILE.read_text()).items() if date} if TRUSTED_FILE.exists() else set()
 OWNER = "Pierre-Sassoulas"
 E = html.escape
-KIND_NAMES = ("crash / perf", "bug", "false positive", "false negative", "enhancement", "other")
+KIND_NAMES = (
+    "crash",
+    "bug / perf",
+    "false positive",
+    "false negative",
+    "enhancement",
+    "polishing",
+    "discussion",
+    "other",
+)
 # Substrings looked for in the lowercased labels of the PR and of its linked
 # issues, by rank. "Bug" yields to a false positive or negative, which is the
 # more precise kind for an issue labelled with both.
-KIND_KEYS = (("crash", "performance"), ("bug",), ("false positive",), ("false negative",), ("enhancement", "brain"))
+# Same type order as pr_queue.KIND_NAMES: crash, bug (performance counts as
+# one), false positive, false negative, new feature, polishing; a discussion
+# label puts the PR after all of them.
+KIND_KEYS = (
+    ("crash",),
+    ("bug", "performance"),
+    ("false positive",),
+    ("false negative",),
+    ("enhancement", "brain"),
+    ("maintenance", "documentation", "skip news", "dependency"),
+)
+DISCUSSION_KEYS = ("needs decision", "needs specification", "needs design proposal", "discussion")
 
 # lane -> (title, stripe, rubric, next move)
 LANES = {
@@ -107,13 +127,17 @@ def priority(p: dict) -> tuple:
     }
     if found & {2, 3}:
         found.discard(1)
-    category = min(found, default=len(KIND_KEYS))
+    category = min(found, default=len(KIND_KEYS) + 1)
+    if any(key in name for key in DISCUSSION_KEYS for name in names):
+        category = len(KIND_KEYS)
+    regression = any("regression" in name for name in names)
     high = any(name.startswith("high priority") for name in names)
     reactions = sum(linked["reactions"] for linked in p["links"] if linked["state"] == "open")
     # A trusted contributor's PR goes first: it costs far less to review.
     # Then the PRs in the next release's milestone: that release waits on them.
     return (
         p["a"] not in TRUSTED,
+        not regression,
         p.get("milestone") != NEXT_MILESTONE,
         category,
         not high,
@@ -124,8 +148,8 @@ def priority(p: dict) -> tuple:
 
 def worth(p: dict) -> bool:
     """Worth a maintainer's time now: crash, bug, High priority or two reactions."""
-    _untrusted, not_next, category, not_high, minus_reactions, _ = priority(p)
-    return not not_next or category <= 1 or not not_high or minus_reactions <= -2
+    _untrusted, not_regression, not_next, category, not_high, minus_reactions, _ = priority(p)
+    return not not_regression or not not_next or category <= 1 or not not_high or minus_reactions <= -2
 
 
 # Waiting on the author although GitHub shows no requested changes: a
@@ -169,7 +193,7 @@ def needs_takeover(p: dict) -> bool:
 
 
 def why(p: dict) -> str:
-    untrusted, not_next, category, not_high, minus_reactions, _ = priority(p)
+    untrusted, _not_regression, not_next, category, not_high, minus_reactions, _ = priority(p)
     parts = [KIND_NAMES[category]]
     if not not_next:
         parts.insert(0, f"next release {NEXT_MILESTONE}")

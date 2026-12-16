@@ -86,6 +86,13 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    11775: (
+        "review",
+        "yours",
+        "confirmed",
+        "New, 282 lines by TohruSu (first PR) for issue 9633 (FP, Needs PR): <code>undefined-variable</code> / <code>used-before-assignment</code> after <code>if \"name\" not in globals(): name = ...</code>, which binds <code>name</code> on every path. Part 1 (recognise that guard, at module level or with <code>global</code>, no <code>del</code>) fits the issue. Part 2 changes which message a name assigned in one <code>if</code> branch gets (<code>possibly-used-before-assignment</code> instead of <code>undefined-variable</code>): a separate behaviour change that should be its own PR. Not run locally. 8 November: new commit 6094235 counts a one-branch definition only when it comes before the use (same position check as #11788), after chrikrah's two counter-examples; both now report what main reports. 8 November: 43 green. Primer: ansible/astropy <code>undefined-variable</code> → <code>possibly-used-before-assignment</code> plus E0601 → E0606 moves, all from part 2, none from the <code>globals()</code> guard. Pierre reviewed 15 December 19:57: LGTM but asks to split, or at least two fragments and two commits. TohruSu 16 December: split done locally (two fixes, two fragments, NAME_BINDING_STATEMENTS); asks whether to rewrite the PR branch and where your _has_uncertain_definition_before_use refactor goes.",
+        "Answer TohruSu (force-push the split to this PR; your refactor as its own commit).",
+    ),
     12020: (
         "review",
         "running",
@@ -105,13 +112,6 @@ V = {
         "running",
         "fp",
         "New by Yahiro025 for issue 8301 (useless-suppression on a disable at the closing quotes of a multiline docstring, only open PR): use the previous token's start line in message_state_handler. +14/-8, fragment, functional test. Diff read clean, ASCII only. Runs held. Runs approved 15 December evening.",
-        "Wait for CI, then review.",
-    ),
-    12043: (
-        "review",
-        "running",
-        "fp",
-        "New by aksbhaskar for issue 8486: used-before-assignment ignores that the value of an assignment is evaluated before its targets. variables.py +78/-1. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening.",
         "Wait for CI, then review.",
     ),
     12044: (
@@ -478,6 +478,48 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    12043: (
+        "approve",
+        "held",
+        "fp",
+        "New by aksbhaskar for issue 8486: used-before-assignment ignores that the value of an assignment is evaluated before its targets. variables.py +78/-1. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening. Author pushed bdd4caa14 16 December: docstring quoting only, interdiff read clean. Runs held again.",
+        "Approve the runs, then review.",
+    ),
+    12054: (
+        "approve",
+        "held",
+        "fn",
+        "New by mayoka0 for issue 9928: no-member for __annotations__ when py-version is below 3.10 (astroid adds a synthetic local). typecheck.py +142/-0 mostly tests. Diff read 16 December: clean, ASCII only, no CI or config files.",
+        "Approve the runs, then review.",
+    ),
+    12050: (
+        "approve",
+        "held",
+        "fn",
+        "New by yxshee for issue 2620: no-member missed for a private (mangled) attribute defined only on a base class. typecheck.py +49/-3. Diff read 16 December: clean, ASCII only, no CI or config files.",
+        "Approve the runs, then review (check primer).",
+    ),
+    12051: (
+        "approve",
+        "held",
+        "bug",
+        "New by vinod-codes, companion to astroid 3554 (qname of collections.abc classes): four checks hardcode _collections_abc.* names; accept both spellings. +63/-2, no test of its own. Diff read 16 December: clean, ASCII only, no CI or config files.",
+        "Approve the runs; review with astroid 3554.",
+    ),
+    12053: (
+        "approve",
+        "held",
+        "bug",
+        "New by stordkled for issue 12052: unnecessary-negation suggestion drops operand parentheses and changes meaning (not (a or b) == 1 -> a or b != 1). not_checker.py +32/-4. Diff read 16 December: clean, ASCII only, no CI or config files.",
+        "Approve the runs, then review.",
+    ),
+    12055: (
+        "approve",
+        "held",
+        "crash",
+        "New by mayoka0 for issue 7389: pyreverse extract_classes RecursionError on deep class graphs (-c); made iterative. diadefslib.py +45/-10, unit test. Diff read 16 December: clean, ASCII only, no CI or config files.",
+        "Approve the runs, then review (crash).",
+    ),
     12017: (
         "approve",
         "held",
@@ -1435,12 +1477,12 @@ V = {
         "Retrigger. The size needs a primer run before review.",
     ),
     # ---- author's move ----------------------------------------------------
-    11775: (
+    11891: (
         "author",
-        "split",
-        "confirmed",
-        "New, 282 lines by TohruSu (first PR) for issue 9633 (FP, Needs PR): <code>undefined-variable</code> / <code>used-before-assignment</code> after <code>if \"name\" not in globals(): name = ...</code>, which binds <code>name</code> on every path. Part 1 (recognise that guard, at module level or with <code>global</code>, no <code>del</code>) fits the issue. Part 2 changes which message a name assigned in one <code>if</code> branch gets (<code>possibly-used-before-assignment</code> instead of <code>undefined-variable</code>): a separate behaviour change that should be its own PR. Not run locally. 8 November: new commit 6094235 counts a one-branch definition only when it comes before the use (same position check as #11788), after chrikrah's two counter-examples; both now report what main reports. 8 November: 43 green. Primer: ansible/astropy <code>undefined-variable</code> → <code>possibly-used-before-assignment</code> plus E0601 → E0606 moves, all from part 2, none from the <code>globals()</code> guard. Pierre reviewed 15 December 19:57: LGTM but asks to split, or at least two fragments and two commits.",
-        "Wait for author (split or two fragments).",
+        "red",
+        "fn",
+        "Trusted (kasium). Pierre's review 15 December asked for the old check OR a namespace/option match; kasium proposed it, Pierre: 'Sounds good'. kasium merged main and pushed 4a7d2b43f 16 December; fragment now 10739.false_positive. Primer: no effect. CI on 4a7d2b43f: documentation job and codecov/patch red (new option: regenerate docs, cover the new branch). Needs specification label still on, though the approach is agreed.",
+        "Wait for kasium (documentation, coverage); remove Needs specification.",
     ),
     11989: (
         "author",
@@ -1636,13 +1678,6 @@ V = {
         "Ask for a rebase onto #11011, keeping only the package-root fix.",
     ),
     # ---- decide first -----------------------------------------------------
-    11891: (
-        "decide",
-        "yours",
-        "confirmed",
-        "Trusted (kasium), 34/-49 lines for kasium's issue 10739 (Needs decision): <code>import-private-name</code>'s <code>same_root_dir</code> checked whether the imported top-level package name appears among the importing file's <em>directory</em> names, so the result depended on the checkout folder name (a clone folder named like the package hid the message). Now compares the top-level package of the two modules. Fragment says false negative: can add messages, never removes a real one. Diff read 1 December: no CI or config files, no risky calls, ASCII only. Green. Your review (request changes: it does not fix 10739) is drafted, not posted. Pierre rebased 15 December (bc99669b9); green; primer adds import-private-name in poetry-core. Pierre posted review 15 December 07:05 (Needs specification: module-name match is wrong more often; doesn't close 10739; fragment type; primer FPs in pygame/poetry; suggests namespace-aware match or an option). kasium 07:15 proposes keeping the old check OR a new option listing root packages.",
-        "Answer kasium's proposal (old check OR root-packages option).",
-    ),
     11996: (
         "decide",
         "design",
@@ -1879,13 +1914,32 @@ def issue_cell(links: list) -> str:
 # Category first, then High priority, then reactions on the open linked
 # issues, then the most recently updated. Read from the PR labels, falling
 # back to the labels of its linked issues.
+# Type order, after trust and regression: crash, bug (performance counts as
+# one), false positive, false negative, new feature, polishing, then a
+# discussion or controversial topic, whatever its type.
 CATEGORIES = (
     "Crash",
-    "performance",
     "Bug",
     "False Positive",
     "False Negative",
     "Enhancement",
+)
+KIND_NAMES = (
+    "crash",
+    "bug / perf",
+    "false positive",
+    "false negative",
+    "enhancement",
+    "polishing",
+    "discussion",
+    "other",
+)
+POLISHING = ("Documentation", "Maintenance", "Skip news")
+DISCUSSION = (
+    "Needs decision",
+    "Needs specification",
+    "Needs design proposal",
+    "Discussion",
 )
 
 
@@ -1952,20 +2006,39 @@ def primer_words(n: int) -> str:
     return f"primer: {' '.join(parts)} ({effect['date']})"
 
 
+def all_labels(n: int) -> list[str]:
+    labels = list(rows[n]["labels"])
+    for number, _state, _labels in rows[n]["links"]:
+        labels.extend(issues.get(number, {}).get("labels", []))
+    return labels
+
+
+def kind(n: int) -> int:
+    """Index in KIND_NAMES of the PR's type, discussion labels ignored."""
+    labels = all_labels(n)
+    found = {c for c in CATEGORIES for name in labels if name.startswith(c)}
+    if any(name.startswith("performance") for name in labels):
+        found.add("Bug")
+    # Many false-positive issues also carry "Bug": the FP/FN label is the
+    # more precise kind, so "Bug" only counts when neither is present.
+    if found & {"False Positive", "False Negative"}:
+        found.discard("Bug")
+    if found:
+        return min(CATEGORIES.index(c) for c in found)
+    if any(name.startswith(POLISHING) for name in labels):
+        return KIND_NAMES.index("polishing")
+    return KIND_NAMES.index("other")
+
+
 def priority(n: int) -> tuple:
     r = rows[n]
     linked = [issues.get(number, {}) for number, _state, _labels in r["links"]]
     labels = list(r["labels"])
     for info in linked:
         labels.extend(info.get("labels", []))
-    found = {c for c in CATEGORIES for name in labels if name.startswith(c)}
-    # Many false-positive issues also carry "Bug": the FP/FN label is the
-    # more precise kind, so "Bug" only counts when neither is present.
-    if found & {"False Positive", "False Negative"}:
-        found.discard("Bug")
-    category = min((CATEGORIES.index(c) for c in found), default=len(CATEGORIES))
-    # Crash and performance share the top rank.
-    category = max(category - 1, 0)
+    category = kind(n)
+    if any(name.startswith(DISCUSSION) for name in labels):
+        category = KIND_NAMES.index("discussion")
     high = any(name.startswith("High priority") for name in labels)
     reactions = sum(
         info.get("reactions", 0) for info in linked if info.get("state") == "open"
@@ -2032,15 +2105,7 @@ TESTED.update({n: "2026-10-26" for n in (11711, 11715)})
 
 
 def category_name(n: int) -> str:
-    rank = priority(n)[2]
-    return (
-        "crash / perf",
-        "bug",
-        "false positive",
-        "false negative",
-        "enhancement",
-        "other",
-    )[rank]
+    return KIND_NAMES[priority(n)[2]]
 
 
 CI_WORDS = {
@@ -2128,14 +2193,6 @@ def worth_a_run(n: int) -> bool:
     return not untrusted or not not_regression or category <= 1 or not not_high or minus_reactions <= -2
 
 
-KIND_NAMES = (
-    "crash / perf",
-    "bug",
-    "false positive",
-    "false negative",
-    "enhancement",
-    "other",
-)
 
 
 def why(
@@ -2343,7 +2400,7 @@ if RELEASE:
         todo.append(f"<h4>Into astroid {E(astroid_v)} before the gate</h4><ol>")
         for p in ready:
             release_astroid_shown.add(p["n"])
-            category = astroid_queue.priority(p)[2]
+            category = astroid_queue.priority(p)[3]
             action = RELEASE["astroid_notes"].get(p["n"]) or (
                 TAKEOVER_ACTION
                 if astroid_queue.needs_takeover(p)
@@ -2510,7 +2567,7 @@ for title, items in (
     ("3. Approve the run", todo_approve),
     (
         "4. Decide (crash or bug)",
-        [n for n in lane_members("decide") if priority(n)[2] <= 1],
+        [n for n in lane_members("decide") if kind(n) <= 1],
     ),
 ):
     if not items:
@@ -2542,7 +2599,7 @@ if ASTROID_FILE.exists():
     prs = sorted(ASTROID["prs"], key=astroid_queue.priority)
 
     def astroid_item(p: dict) -> str:
-        category = astroid_queue.priority(p)[2]
+        category = astroid_queue.priority(p)[3]
         return (
             f'<li><a href="https://github.com/pylint-dev/astroid/pull/{p["n"]}">astroid #{p["n"]}</a> '
             f'<span class="k">{E(KIND_NAMES[category])}</span>{E(p["t"])} '

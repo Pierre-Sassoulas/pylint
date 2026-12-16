@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-15",
+ "snapshot": "2026-12-16",
  "prs": [
   {
    "n": 2965,
@@ -906,35 +906,6 @@
       "Bug :beetle:",
       "False Positive 🦟",
       "dataclasses"
-     ],
-     "reactions": 0,
-     "pr": false
-    }
-   ]
-  },
-  {
-   "n": 3358,
-   "a": "charan-rathore",
-   "t": "Mark factory class attribute calls as uncertain inference (#3210)",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "inference"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "",
-   "size": 130,
-   "created": "2026-10-06",
-   "updated": "2026-10-08",
-   "ci": "green",
-   "cifail": 0,
-   "links": [
-    {
-     "ref": "pylint-dev/astroid#3210",
-     "title": "Attribute assigned through an overridable factory class attribute infers to the base class (new no-member false positives in the pylint primer)",
-     "state": "open",
-     "labels": [
-      "Bug 🪳"
      ],
      "reactions": 0,
      "pr": false
@@ -2859,9 +2830,9 @@
    "milestone": "",
    "size": 22,
    "created": "2026-12-14",
-   "updated": "2026-12-14",
-   "ci": "awaiting-approval",
-   "cifail": 0,
+   "updated": "2026-12-15",
+   "ci": "failing",
+   "cifail": 1,
    "links": [
     {
      "ref": "pylint-dev/pylint#12019",
@@ -2890,7 +2861,7 @@
    "size": 202,
    "created": "2026-12-14",
    "updated": "2026-12-15",
-   "ci": "awaiting-approval",
+   "ci": "green",
    "cifail": 0,
    "links": [
     {
@@ -2911,13 +2882,17 @@
    "a": "aksbhaskar",
    "t": "Fix the inferred ``__init__`` of dataclasses that redefine a field",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠",
+    "dataclasses"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 193,
    "created": "2026-12-15",
    "updated": "2026-12-15",
-   "ci": "awaiting-approval",
+   "ci": "green",
    "cifail": 0,
    "links": []
   },
@@ -2926,10 +2901,13 @@
    "a": "vinod-codes",
    "t": "Fix qname() leaking private module names for datetime, collections.abc and decimal",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 223,
+   "size": 271,
    "created": "2026-12-15",
    "updated": "2026-12-15",
    "ci": "awaiting-approval",
@@ -2953,12 +2931,15 @@
    "a": "aksbhaskar",
    "t": "Find the attributes that a metaclass sets on its classes",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 136,
+   "size": 145,
    "created": "2026-12-15",
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -2980,15 +2961,52 @@
    "a": "aksbhaskar",
    "t": "Inherit the default of a redefined dataclass field",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠",
+    "dataclasses"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 160,
+   "size": 169,
    "created": "2026-12-15",
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": []
+  },
+  {
+   "n": 3557,
+   "a": "Pierre-Sassoulas",
+   "t": "Match module names case-sensitively, like the import system",
+   "draft": false,
+   "labels": [
+    "Bug 🪳",
+    "backport maintenance/4.4.x"
+   ],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "4.4.2",
+   "size": 96,
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "ci": "green",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#9168",
+     "title": "Inconsistent behavior with circular import on MacOS",
+     "state": "open",
+     "labels": [
+      "Bug :beetle:",
+      "Help wanted 🙏",
+      "Import system",
+      "Needs investigation 🔬",
+      "macOS"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
   }
  ]
 }
