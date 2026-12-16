@@ -40,11 +40,16 @@ jobs:
             markers:
               not wall_clock and not workers and not numpy_pandas and not one_checker
             track-subprocess: false
-          # One benchmark per checker, in their own job: with the others they
-          # went over the timeout.
-          - name: simulation (one checker)
+          # One benchmark per checker, in their own jobs: with the others they
+          # went over the timeout. In two halves, by checker name, that take
+          # about the same time: one job took 40 minutes.
+          - name: simulation (one checker, A to M)
             mode: simulation
-            markers: one_checker
+            markers: one_checker_a_to_m
+            track-subprocess: false
+          - name: simulation (one checker, N to Z)
+            mode: simulation
+            markers: one_checker_n_to_z
             track-subprocess: false
           # The slowest benchmarks in simulation, in their own job to stay far
           # from the timeout.
