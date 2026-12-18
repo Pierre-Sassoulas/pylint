@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-16",
+ "snapshot": "2026-12-18",
  "prs": [
   {
    "n": 2965,
@@ -1491,7 +1491,7 @@
    "milestone": "",
    "size": 307,
    "created": "2026-10-23",
-   "updated": "2026-10-24",
+   "updated": "2026-12-18",
    "ci": "green",
    "cifail": 0,
    "links": [
@@ -2302,7 +2302,7 @@
    "milestone": "",
    "size": 201,
    "created": "2026-12-04",
-   "updated": "2026-12-05",
+   "updated": "2026-12-17",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -2407,7 +2407,7 @@
    "milestone": "",
    "size": 204,
    "created": "2026-12-07",
-   "updated": "2026-12-11",
+   "updated": "2026-12-17",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -2437,7 +2437,7 @@
    "milestone": "",
    "size": 101,
    "created": "2026-12-07",
-   "updated": "2026-12-07",
+   "updated": "2026-12-18",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -2780,9 +2780,9 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 91,
+   "size": 133,
    "created": "2026-12-13",
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -3002,6 +3002,188 @@
       "Import system",
       "Needs investigation 🔬",
       "macOS"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3559,
+   "a": "barust-a",
+   "t": "Recognize attrs.Factory defaults in the attrs brain",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 25,
+   "created": "2026-12-16",
+   "updated": "2026-12-16",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3560,
+   "a": "baimocn",
+   "t": "Infer constant str/bytes method calls to their actual value",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 258,
+   "created": "2026-12-16",
+   "updated": "2026-12-16",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3561,
+   "a": "Pierre-Sassoulas",
+   "t": "Support the None-coalescing operator (PEP 824) and the current version of python 3.16",
+   "draft": false,
+   "labels": [
+    "Enhancement ✨",
+    "python 3.16"
+   ],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "4.5.0",
+   "size": 191,
+   "created": "2026-12-17",
+   "updated": "2026-12-17",
+   "ci": "failing",
+   "cifail": 1,
+   "links": []
+  },
+  {
+   "n": 3562,
+   "a": "Pierre-Sassoulas",
+   "t": "Support packages whose __init__ is an extension module",
+   "draft": false,
+   "labels": [
+    "Bug 🪳",
+    "python 3.16"
+   ],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "4.5.0",
+   "size": 40,
+   "created": "2026-12-17",
+   "updated": "2026-12-17",
+   "ci": "green",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3563,
+   "a": "Pierre-Sassoulas",
+   "t": "Isolate test_oserror and test the unknown truthiness of 'and' and 'or'",
+   "draft": false,
+   "labels": [
+    "Skip news :mute:"
+   ],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 25,
+   "created": "2026-12-17",
+   "updated": "2026-12-17",
+   "ci": "green",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3564,
+   "a": "barust-a",
+   "t": "Add a brain for plistlib so FMT_XML and FMT_BINARY are inferred",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 83,
+   "created": "2026-12-17",
+   "updated": "2026-12-17",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#3348",
+     "title": "Importing FMT_BINARY from plistlib yields no-name-in-module ",
+     "state": "open",
+     "labels": [
+      "Needs astroid Brain 🧠",
+      "False Positive 🦟",
+      "Lib specific 💅",
+      "Needs PR"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3565,
+   "a": "barust-a",
+   "t": "Treat annotated attributes of `attr.s(auto_attribs=True)` classes as instance attributes",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 84,
+   "created": "2026-12-17",
+   "updated": "2026-12-17",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#3801",
+     "title": "Function on attrs object mistaken for bound method",
+     "state": "open",
+     "labels": [
+      "False Positive 🦟",
+      "Needs PR"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3566,
+   "a": "barust-a",
+   "t": "Add a brain for the inspect CO_* code flags",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 65,
+   "created": "2026-12-17",
+   "updated": "2026-12-17",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3567,
+   "a": "ChihebBENCHEIKH1",
+   "t": "Fix method inference when a decorator factory returns a partial",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 29,
+   "created": "2026-12-18",
+   "updated": "2026-12-18",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/pylint#5441",
+     "title": "False positive: decorating an instance func raises `bad-staticmethod-argument`",
+     "state": "open",
+     "labels": [
+      "Decorators",
+      "False Positive 🦟",
+      "Needs PR"
      ],
      "reactions": 0,
      "pr": false

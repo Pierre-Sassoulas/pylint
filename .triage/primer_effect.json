@@ -11442,106 +11442,18 @@
   "commit": "24dfce8ba"
  },
  "11654": {
-  "date": "2026-12-15",
-  "added": 62,
+  "date": "2026-12-16",
+  "added": 2,
   "removed": 0,
   "changed": 0,
   "projects": {
-   "ansible": {
-    "added": 2,
-    "removed": 0,
-    "changed": 0
-   },
-   "astropy": {
-    "added": 1,
-    "removed": 0,
-    "changed": 0
-   },
-   "coverage": {
-    "added": 1,
-    "removed": 0,
-    "changed": 0
-   },
-   "django": {
-    "added": 4,
-    "removed": 0,
-    "changed": 0
-   },
    "home-assistant": {
-    "added": 6,
-    "removed": 0,
-    "changed": 0
-   },
-   "music21": {
     "added": 2,
-    "removed": 0,
-    "changed": 0
-   },
-   "pandas": {
-    "added": 38,
-    "removed": 0,
-    "changed": 0
-   },
-   "psycopg": {
-    "added": 2,
-    "removed": 0,
-    "changed": 0
-   },
-   "sentry": {
-    "added": 6,
     "removed": 0,
     "changed": 0
    }
   },
   "items": [
-   [
-    "ansible",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden '__new__' method*"
-   ],
-   [
-    "ansible",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden '__new__' method*"
-   ],
-   [
-    "astropy",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden '_wrap_function' method*"
-   ],
-   [
-    "coverage",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'get' method*"
-   ],
-   [
-    "django",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'save' method*"
-   ],
-   [
-    "django",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden '_create_index_sql' method*"
-   ],
-   [
-    "django",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden '__new__' method*"
-   ],
-   [
-    "django",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'formfield' method*"
-   ],
    [
     "home-assistant",
     "added",
@@ -11552,322 +11464,10 @@
     "home-assistant",
     "added",
     "signature-differs",
-    "*Signature differs from overridden 'send_device_command' method*"
-   ],
-   [
-    "home-assistant",
-    "added",
-    "signature-differs",
     "*Signature differs from overridden 'async_create_entry' method*"
-   ],
-   [
-    "home-assistant",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden '__new__' method*"
-   ],
-   [
-    "home-assistant",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden '__init_subclass__' method*"
-   ],
-   [
-    "home-assistant",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'shutdown' method*"
-   ],
-   [
-    "music21",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'makeNotation' method*"
-   ],
-   [
-    "music21",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'makeNotation' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'argsort' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden '_accumulate' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'any' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'all' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'prod' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'mean' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'median' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'std' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'var' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'sem' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'skew' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'kurt' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'all' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'min' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'max' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'sum' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'prod' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'mean' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'median' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'sem' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'var' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'std' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'skew' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'kurt' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'apply' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden '_get_values_for_csv' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'all' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'min' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'max' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'sum' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'prod' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'mean' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'median' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'sem' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'var' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'std' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'skew' method*"
-   ],
-   [
-    "pandas",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'kurt' method*"
-   ],
-   [
-    "psycopg",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'execute' method*"
-   ],
-   [
-    "psycopg",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'execute' method*"
-   ],
-   [
-    "sentry",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'update_subscription' method*"
-   ],
-   [
-    "sentry",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'update_subscriptions' method*"
-   ],
-   [
-    "sentry",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden '_build_session_settings' method*"
-   ],
-   [
-    "sentry",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'get_tag_keys' method*"
-   ],
-   [
-    "sentry",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'make_request' method*"
-   ],
-   [
-    "sentry",
-    "added",
-    "signature-differs",
-    "*Signature differs from overridden 'save' method*"
    ]
   ],
-  "commit": "175126eba"
+  "commit": "e0ab604db"
  },
  "11655": {
   "date": "2026-10-22",
@@ -12308,13 +11908,13 @@
   "commit": "3cf911738"
  },
  "11667": {
-  "date": "2026-10-22",
+  "date": "2026-12-18",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "6ca7b8abe"
+  "commit": "1e4a45e2d"
  },
  "11671": {
   "date": "2026-12-15",
@@ -13740,26 +13340,13 @@
   "commit": "6c145753a"
  },
  "11736": {
-  "date": "2026-10-24",
+  "date": "2026-12-18",
   "added": 0,
   "removed": 0,
-  "changed": 1,
-  "projects": {
-   "pandas": {
-    "added": 0,
-    "removed": 0,
-    "changed": 1
-   }
-  },
-  "items": [
-   [
-    "pandas",
-    "changed",
-    "redefined-variable-type",
-    "Moved from `505:16`-`505:47` to `507:16`-`507:43`."
-   ]
-  ],
-  "commit": "542ab4ae0"
+  "changed": 0,
+  "projects": {},
+  "items": [],
+  "commit": "0abc44de4"
  },
  "11743": {
   "date": "2026-10-27",
@@ -19196,13 +18783,13 @@
   "commit": "3fc6e4b4e"
  },
  "11963": {
-  "date": "2026-12-13",
+  "date": "2026-12-16",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "3dd3f0db4"
+  "commit": "8e9dee2b7"
  },
  "11967": {
   "date": "2026-12-10",

@@ -1,4 +1,188 @@
 {
- "astroid": {},
- "pylint": {}
+ "astroid": {
+  "3559": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ]
+  },
+  "3560": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ]
+  },
+  "3564": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ]
+  },
+  "3565": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ]
+  },
+  "3566": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨",
+    "Brain 🧠"
+   ]
+  },
+  "3567": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ]
+  }
+ },
+ "pylint": {
+  "12056": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "12057": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "12058": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋"
+   ]
+  },
+  "12059": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:"
+   ]
+  },
+  "12060": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:"
+   ]
+  },
+  "12061": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋"
+   ]
+  },
+  "12062": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:",
+    "pyreverse"
+   ]
+  },
+  "12063": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:",
+    "pyreverse"
+   ]
+  },
+  "12064": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟",
+    "C: used-before-assignment"
+   ]
+  },
+  "12065": {
+   "kind": "pr",
+   "labels": [
+    "Documentation :green_book:",
+    "Skip news :mute:"
+   ]
+  },
+  "12066": {
+   "kind": "pr",
+   "labels": [
+    "Documentation :green_book:",
+    "Skip news :mute:"
+   ]
+  },
+  "12067": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "12068": {
+   "kind": "pr",
+   "labels": [
+    "Crash 💥",
+    "Regression",
+    "pyreverse"
+   ]
+  },
+  "12069": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:"
+   ]
+  },
+  "12071": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨"
+   ]
+  },
+  "12072": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨"
+   ]
+  },
+  "12073": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨"
+   ]
+  },
+  "12074": {
+   "kind": "issue",
+   "labels": [
+    "Bug :beetle:"
+   ]
+  },
+  "12075": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:"
+   ]
+  },
+  "12076": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:",
+    "Configuration"
+   ]
+  },
+  "12077": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "12078": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋"
+   ]
+  }
+ }
 }
