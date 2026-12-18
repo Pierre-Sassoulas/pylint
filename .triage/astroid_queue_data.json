@@ -2782,9 +2782,9 @@
    "milestone": "",
    "size": 133,
    "created": "2026-12-13",
-   "updated": "2026-12-17",
-   "ci": "awaiting-approval",
-   "cifail": 0,
+   "updated": "2026-12-18",
+   "ci": "failing",
+   "cifail": 1,
    "links": [
     {
      "ref": "pylint-dev/pylint#11955",
@@ -2910,8 +2910,8 @@
    "size": 271,
    "created": "2026-12-15",
    "updated": "2026-12-15",
-   "ci": "awaiting-approval",
-   "cifail": 0,
+   "ci": "failing",
+   "cifail": 8,
    "links": [
     {
      "ref": "pylint-dev/astroid#3255",
@@ -2939,9 +2939,9 @@
    "milestone": "",
    "size": 145,
    "created": "2026-12-15",
-   "updated": "2026-12-16",
-   "ci": "awaiting-approval",
-   "cifail": 0,
+   "updated": "2026-12-18",
+   "ci": "failing",
+   "cifail": 1,
    "links": [
     {
      "ref": "pylint-dev/pylint#3339",
@@ -2970,9 +2970,9 @@
    "milestone": "",
    "size": 169,
    "created": "2026-12-15",
-   "updated": "2026-12-16",
-   "ci": "awaiting-approval",
-   "cifail": 0,
+   "updated": "2026-12-18",
+   "ci": "failing",
+   "cifail": 3,
    "links": []
   },
   {
@@ -2988,7 +2988,7 @@
    "milestone": "4.4.2",
    "size": 96,
    "created": "2026-12-15",
-   "updated": "2026-12-15",
+   "updated": "2026-12-18",
    "ci": "green",
    "cifail": 0,
    "links": [
@@ -3013,14 +3013,17 @@
    "a": "barust-a",
    "t": "Recognize attrs.Factory defaults in the attrs brain",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 25,
    "created": "2026-12-16",
-   "updated": "2026-12-16",
-   "ci": "awaiting-approval",
-   "cifail": 0,
+   "updated": "2026-12-18",
+   "ci": "failing",
+   "cifail": 3,
    "links": []
   },
   {
@@ -3028,14 +3031,17 @@
    "a": "baimocn",
    "t": "Infer constant str/bytes method calls to their actual value",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 258,
    "created": "2026-12-16",
-   "updated": "2026-12-16",
-   "ci": "awaiting-approval",
-   "cifail": 0,
+   "updated": "2026-12-18",
+   "ci": "failing",
+   "cifail": 17,
    "links": []
   },
   {
@@ -3096,13 +3102,16 @@
    "a": "barust-a",
    "t": "Add a brain for plistlib so FMT_XML and FMT_BINARY are inferred",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 83,
    "created": "2026-12-17",
-   "updated": "2026-12-17",
-   "ci": "awaiting-approval",
+   "updated": "2026-12-18",
+   "ci": "green",
    "cifail": 0,
    "links": [
     {
@@ -3125,13 +3134,16 @@
    "a": "barust-a",
    "t": "Treat annotated attributes of `attr.s(auto_attribs=True)` classes as instance attributes",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 84,
    "created": "2026-12-17",
-   "updated": "2026-12-17",
-   "ci": "awaiting-approval",
+   "updated": "2026-12-18",
+   "ci": "green",
    "cifail": 0,
    "links": [
     {
@@ -3152,12 +3164,15 @@
    "a": "barust-a",
    "t": "Add a brain for the inspect CO_* code flags",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Enhancement ✨",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 65,
    "created": "2026-12-17",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": []
@@ -3167,14 +3182,17 @@
    "a": "ChihebBENCHEIKH1",
    "t": "Fix method inference when a decorator factory returns a partial",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "inference"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 29,
    "created": "2026-12-18",
    "updated": "2026-12-18",
-   "ci": "awaiting-approval",
-   "cifail": 0,
+   "ci": "failing",
+   "cifail": 2,
    "links": [
     {
      "ref": "pylint-dev/pylint#5441",

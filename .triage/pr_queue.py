@@ -86,18 +86,32 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    12051: (
+        "review",
+        "green",
+        "bug",
+        "New by vinod-codes, companion to astroid 3554 (qname of collections.abc classes): four checks hardcode _collections_abc.* names; accept both spellings. +63/-2, no test of its own. Diff read 16 December: clean, ASCII only, no CI or config files. Runs approved, green.",
+        "Review with astroid 3554.",
+    ),
+    12081: (
+        "review",
+        "running",
+        "fp",
+        "New by sohan-bhat for issue 10348 (2 earlier attempts closed: 11326, 11401): too-few-public-methods counts names bound to property(...), a property factory, or a descriptor. design_analysis.py +39/-1, tests +85.",
+        "Review when green (check primer, earlier attempts' astropy changes).",
+    ),
+    12080: (
+        "review",
+        "running",
+        "fp",
+        "New by parabol123654 (2 merged PRs): unnecessary-list/dict-index-lookup when the iterated name is rebound inside the loop. refactoring_checker.py +24/-3, tests. No linked issue.",
+        "Review when green.",
+    ),
     12056: (
         "review",
         "running",
         "fp",
         "New by SomSamantray for issue 8327: isinstance-second-argument-not-valid-type on a functional Enum (astroid models it as an instance). typecheck.py +43/-6. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December.",
-        "Review.",
-    ),
-    12043: (
-        "review",
-        "running",
-        "fp",
-        "New by aksbhaskar for issue 8486: used-before-assignment ignores that the value of an assignment is evaluated before its targets. variables.py +78/-1. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening. Author pushed bdd4caa14 16 December: docstring quoting only, interdiff read clean. Runs held again. Runs approved 18 December.",
         "Review.",
     ),
     12064: (
@@ -112,13 +126,6 @@ V = {
         "running",
         "fp",
         "New by AnshulDesai for issue 8394: undefined-loop-variable after an emptiness check on an uninferable iterable. variables.py +82/-0 (mostly tests). Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December.",
-        "Review.",
-    ),
-    12077: (
-        "review",
-        "running",
-        "fp",
-        "New by shahdevansh, refs 7911: line-too-long suppression drops an inline comment from the length. format.py +44/-7. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December.",
         "Review.",
     ),
     12067: (
@@ -176,13 +183,6 @@ V = {
         "confirmed",
         "Block pragma on a backslash continuation line only covered the first physical line. Closes 9834. Touches file_state.py and message_state_handler.py like 11996 (Needs decision): overlap. +106/-31, diff read clean (BOM in the test file). Runs approved 14 December. Changelog Entry Check red: no fragment. Author added fragment 9834.bugfix 15 December; interdiff read, fragment only. Runs held again. Runs approved 15 December evening. Author force-pushed 17 December (rebase + fragment trailing newline, 9b4a523ae); interdiff read, fragment only. Runs held again. Runs approved 18 December.",
         "Review with 11996.",
-    ),
-    12076: (
-        "review",
-        "running",
-        "bug",
-        "New by erkekin: pre-processable option abbreviations matched non-prefixes (option_name[:to_match]). config/utils.py +16/-1, test. No fragment. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December.",
-        "Ask for a fragment.",
     ),
     12075: (
         "review",
@@ -604,6 +604,55 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11951: (
+        "approve",
+        "held",
+        "confirmed",
+        "New (9 December), +64/-26 by NieZhuZhu for issue 7853 (FP): <code>assignment-from-none</code>/<code>assignment-from-no-return</code> were decided on the first inferred call target; with a conditional picking between a function returning None and one returning a value, it warned. Now checks every inferred target and warns only when all agree. Removes false positives. Diff read 9 December: no CI or config files, no risky calls, ASCII only. Runs held. Runs approved 10 December. CI green 10 December (CodSpeed noise). Primer: 1 <code>assignment-from-none</code> false positive removed in sentry. Diff read 19 December: clean, ASCII only (11858: subprocess only runs python -m pylint in a test).",
+        "Review (FP, 4.3.0; backport candidate).",
+    ),
+    11883: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 246 lines by saruk-vedant for issue 8460 (Configuration, Good first issue): <code>store_true</code> options ignore <code>false</code> in ini/toml config. Earlier attempts 10903 and 11540 were closed on 4 October; this is the only open one. Config functional tests for true/false/invalid. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held. Diff read 19 December: clean, ASCII only (11858: subprocess only runs python -m pylint in a test).",
+        "Approve the run, then review against the reasons 10903/11540 were closed.",
+    ),
+    11859: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 395 lines by Y2XNishan for issue 945 (bug, Minor): <code># pylint: disable=wrong-spelling-in-comment</code> on a trailing comment does not suppress the message for that comment. Touches <code>message_state_handler</code> and <code>file_state</code>: core pragma handling, big for a Minor issue. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held. Diff read 19 December: clean, ASCII only (11858: subprocess only runs python -m pylint in a test).",
+        "Approve the run, then review carefully: core pragma state.",
+    ),
+    11858: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 74 lines by a3ylf for issue 8050 (bug): an extensionless script named like its parent directory is not linted. Fix in <code>expand_modules</code>, unit test plus a CLI test that runs <code>python -m pylint</code> in a subprocess (same as existing tests). Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held. Diff read 19 December: clean, ASCII only (11858: subprocess only runs python -m pylint in a test).",
+        "Approve the run, then review.",
+    ),
+    11869: (
+        "approve",
+        "held",
+        "confirmed",
+        "Trusted (grayjk). Issue 9058 (High priority, 22 reactions): no <code>too-many-instance-attributes</code> on dataclasses and NamedTuple classes without public methods. Option 1 from 9058 (your pick). chrikrah approved 26 November after the description was fixed to match the code; an inherited public method is not counted, documented in <code>details.rst</code>. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held. Diff read 19 December: clean, ASCII only (11858: subprocess only runs python -m pylint in a test).",
+        "Approve the run; merge when green (4.2.0 ride-along).",
+    ),
+    12076: (
+        "approve",
+        "held",
+        "bug",
+        "New by erkekin: pre-processable option abbreviations matched non-prefixes (option_name[:to_match]). config/utils.py +16/-1, test. No fragment. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December. Author pushed 18 December: the fragment you asked for (interdiff read, fragment only). Runs held again.",
+        "Approve the runs, then review.",
+    ),
+    12079: (
+        "approve",
+        "held",
+        "maintenance",
+        "New by shaurya-8055 for issue 10670: regression test only (too-many-function-args on a C type __new__, fixed by astroid 3238 in 4.4.0). Test +33 and a false_positive fragment for a fix pylint did not make. URL only in the test docstring. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held.",
+        "Approve the runs; ask to drop the fragment (skip news), then merge.",
+    ),
     12078: (
         "approve",
         "held",
@@ -673,13 +722,6 @@ V = {
         "fn",
         "New by yxshee for issue 2620: no-member missed for a private (mangled) attribute defined only on a base class. typecheck.py +49/-3. Diff read 16 December: clean, ASCII only, no CI or config files.",
         "Approve the runs, then review (check primer).",
-    ),
-    12051: (
-        "approve",
-        "held",
-        "bug",
-        "New by vinod-codes, companion to astroid 3554 (qname of collections.abc classes): four checks hardcode _collections_abc.* names; accept both spellings. +63/-2, no test of its own. Diff read 16 December: clean, ASCII only, no CI or config files.",
-        "Approve the runs; review with astroid 3554.",
     ),
     12017: (
         "approve",
@@ -827,13 +869,6 @@ V = {
         'feature',
         'New (9 December), +111/-17 by s-pace for issue 9873: new <code>implicit-reimport</code> (W0417) for <code>import a</code> in the same block as <code>import a.b</code> (which already binds <code>a</code>). Removes 9 such imports in pylint itself (touches async_checker, typecheck, variables, pylinter, ...), disables it in tests importing on purpose. Arguable: <code>import a</code> next to <code>import a.b</code> is often written on purpose for clarity; style message, wants a primer look and a naming/category opinion. Diff read 9 December: <code>urllib</code> only in the functional test, no CI or config files, ASCII only. Runs held. New check: 4.3.0. Runs approved 10 December. CI 10 December: generated docs not committed (<code>tox -e docs</code>: new message page missing), <code>pylint</code> and <code>codecov/patch</code> red. Primer: new <code>implicit-reimport</code> messages in ansible (6+).',
         'Wait for the author (regenerate docs, coverage); then decide whether the message is wanted.',
-    ),
-    11951: (
-        'review',
-        'green',
-        'confirmed',
-        'New (9 December), +64/-26 by NieZhuZhu for issue 7853 (FP): <code>assignment-from-none</code>/<code>assignment-from-no-return</code> were decided on the first inferred call target; with a conditional picking between a function returning None and one returning a value, it warned. Now checks every inferred target and warns only when all agree. Removes false positives. Diff read 9 December: no CI or config files, no risky calls, ASCII only. Runs held. Runs approved 10 December. CI green 10 December (CodSpeed noise). Primer: 1 <code>assignment-from-none</code> false positive removed in sentry.',
-        'Review (FP, 4.3.0; backport candidate).',
     ),
     11949: (
         'review',
@@ -995,34 +1030,6 @@ V = {
         "confirmed",
         "New, 140 lines by StrikeRougeAgent for issue 8443 (enhancement, 3 reactions): new <code>cache-dir</code> option to set where persistent data (stats cache) is stored, instead of only <code>PYLINT_HOME</code>. Touches <code>caching.py</code>, right after the GHSA-r376 symlink fix there: check it keeps the symlink refusal and the 0700 mode. Diff read 29 November: no CI or config files, no risky calls, ASCII only. 3 December: merged main (10 commits, conflicts with the GHSA-r376 fix in caching.py resolved) and added a commit: the crash report directory is created with mode 0700 under <code>cache-dir</code>. New <code>get_pylint_home(cache_dir)</code> in constants.py; the symlink refusal stays in <code>save_results</code>. Diff re-read 3 December: no CI or config files, no risky calls, ASCII only. Runs held. Enhancement: 4.3.0.",
         "Approve the run, then review against the 4.1.5 security fix in caching.py (4.3.0).",
-    ),
-    11883: (
-        "approve",
-        "held",
-        "confirmed",
-        "New, 246 lines by saruk-vedant for issue 8460 (Configuration, Good first issue): <code>store_true</code> options ignore <code>false</code> in ini/toml config. Earlier attempts 10903 and 11540 were closed on 4 October; this is the only open one. Config functional tests for true/false/invalid. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held.",
-        "Approve the run, then review against the reasons 10903/11540 were closed.",
-    ),
-    11859: (
-        "approve",
-        "held",
-        "confirmed",
-        "New, 395 lines by Y2XNishan for issue 945 (bug, Minor): <code># pylint: disable=wrong-spelling-in-comment</code> on a trailing comment does not suppress the message for that comment. Touches <code>message_state_handler</code> and <code>file_state</code>: core pragma handling, big for a Minor issue. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held.",
-        "Approve the run, then review carefully: core pragma state.",
-    ),
-    11858: (
-        "approve",
-        "held",
-        "confirmed",
-        "New, 74 lines by a3ylf for issue 8050 (bug): an extensionless script named like its parent directory is not linted. Fix in <code>expand_modules</code>, unit test plus a CLI test that runs <code>python -m pylint</code> in a subprocess (same as existing tests). Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held.",
-        "Approve the run, then review.",
-    ),
-    11869: (
-        "approve",
-        "held",
-        "confirmed",
-        "Trusted (grayjk). Issue 9058 (High priority, 22 reactions): no <code>too-many-instance-attributes</code> on dataclasses and NamedTuple classes without public methods. Option 1 from 9058 (your pick). chrikrah approved 26 November after the description was fixed to match the code; an inherited public method is not counted, documented in <code>details.rst</code>. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held.",
-        "Approve the run; merge when green (4.2.0 ride-along).",
     ),
     11824: (
         "review",
@@ -1541,6 +1548,20 @@ V = {
         "Approve the run.",
     ),
     # ---- retrigger --------------------------------------------------------
+    12077: (
+        "retrigger",
+        "infra",
+        "fp",
+        "New by shahdevansh, refs 7911: line-too-long suppression drops an inline comment from the length. format.py +44/-7. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December. 18 December failures are git checkout exit 128 (runner), not the change.",
+        "Rerun failed jobs, then review.",
+    ),
+    12043: (
+        "retrigger",
+        "infra",
+        "fp",
+        "New by aksbhaskar for issue 8486: used-before-assignment ignores that the value of an assignment is evaluated before its targets. variables.py +78/-1. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening. Author pushed bdd4caa14 16 December: docstring quoting only, interdiff read clean. Runs held again. Runs approved 18 December. 18 December failures are git checkout exit 128 (runner), not the change.",
+        "Rerun failed jobs, then review.",
+    ),
     11855: (
         "retrigger",
         "red",

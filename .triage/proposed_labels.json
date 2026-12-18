@@ -1,4 +1,31 @@
 {
- "astroid": {},
- "pylint": {}
+ "astroid": {
+  "3525": {
+   "kind": "issue",
+   "labels": [
+    "Crash 💥",
+    "Brain 🧠"
+   ]
+  }
+ },
+ "pylint": {
+  "12079": {
+   "kind": "pr",
+   "labels": [
+    "Maintenance"
+   ]
+  },
+  "12080": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "12081": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  }
+ }
 }
