@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-18",
+ "snapshot": "2026-12-19",
  "prs": [
   {
    "n": 2965,
@@ -1594,14 +1594,15 @@
    "t": "avoid importing setuptools when resolving distutils submodules",
    "draft": false,
    "labels": [
-    "Bug 🪳"
+    "Bug 🪳",
+    "backport maintenance/4.4.x"
    ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "",
-   "size": 90,
+   "rd": "APPROVED",
+   "milestone": "4.4.2",
+   "size": 88,
    "created": "2026-10-27",
-   "updated": "2026-12-16",
-   "ci": "green",
+   "updated": "2026-12-19",
+   "ci": "running",
    "cifail": 0,
    "links": [
     {
@@ -2515,7 +2516,10 @@
      "ref": "pylint-dev/astroid#3525",
      "title": "`TypeError: NotImplemented should not be used in a boolean context` in namedtuple brain",
      "state": "open",
-     "labels": [],
+     "labels": [
+      "Brain 🧠",
+      "Crash 💥"
+     ],
      "reactions": 0,
      "pr": false
     }
@@ -2712,14 +2716,15 @@
    "draft": false,
    "labels": [
     "Bug 🪳",
-    "Brain 🧠"
+    "Brain 🧠",
+    "backport maintenance/4.4.x"
    ],
    "rd": "REVIEW_REQUIRED",
-   "milestone": "",
+   "milestone": "4.4.2",
    "size": 27,
    "created": "2026-12-12",
-   "updated": "2026-12-12",
-   "ci": "green",
+   "updated": "2026-12-19",
+   "ci": "running",
    "cifail": 0,
    "links": []
   },
@@ -2806,14 +2811,15 @@
    "draft": false,
    "labels": [
     "Bug 🪳",
-    "inference"
+    "inference",
+    "backport maintenance/4.4.x"
    ],
    "rd": "REVIEW_REQUIRED",
-   "milestone": "",
-   "size": 83,
+   "milestone": "4.4.2",
+   "size": 85,
    "created": "2026-12-13",
-   "updated": "2026-12-15",
-   "ci": "green",
+   "updated": "2026-12-19",
+   "ci": "running",
    "cifail": 0,
    "links": []
   },
@@ -2976,39 +2982,6 @@
    "links": []
   },
   {
-   "n": 3557,
-   "a": "Pierre-Sassoulas",
-   "t": "Match module names case-sensitively, like the import system",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "backport maintenance/4.4.x"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "4.4.2",
-   "size": 96,
-   "created": "2026-12-15",
-   "updated": "2026-12-18",
-   "ci": "green",
-   "cifail": 0,
-   "links": [
-    {
-     "ref": "pylint-dev/pylint#9168",
-     "title": "Inconsistent behavior with circular import on MacOS",
-     "state": "open",
-     "labels": [
-      "Bug :beetle:",
-      "Help wanted 🙏",
-      "Import system",
-      "Needs investigation 🔬",
-      "macOS"
-     ],
-     "reactions": 0,
-     "pr": false
-    }
-   ]
-  },
-  {
    "n": 3559,
    "a": "barust-a",
    "t": "Recognize attrs.Factory defaults in the attrs brain",
@@ -3037,11 +3010,11 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 258,
+   "size": 266,
    "created": "2026-12-16",
    "updated": "2026-12-18",
-   "ci": "failing",
-   "cifail": 17,
+   "ci": "awaiting-approval",
+   "cifail": 0,
    "links": []
   },
   {

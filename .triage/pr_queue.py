@@ -78,6 +78,13 @@ LANES = {
 # n: (lane, verdict-chip-text, chip-class, finding, action)
 V = {
     # ---- merge lane -------------------------------------------------------
+    12013: (
+        "merge",
+        "approved",
+        "fp",
+        "Follow-up to 12001: the four consider-using-any-or-all cases Pierre listed in the 12001 review. for_any_all extension. +74/-10, diff read clean. Runs approved 14 December. CI green 15 December. Pierre pushed 23e8f0c0c 15 December (dead guard removed); CI queued. Green 15 December after Pierre's push. You approved 19 December.",
+        "Merge when green; backport 4.2.x. Then 12048.",
+    ),
     11640: (
         "author",
         "changes",
@@ -86,6 +93,27 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    12080: (
+        "review",
+        "green",
+        "fp",
+        "New by parabol123654 (2 merged PRs): unnecessary-list/dict-index-lookup when the iterated name is rebound inside the loop. refactoring_checker.py +24/-3, tests. No linked issue. Author 19 December: only regressed benchmark is ModifiedIterationChecker -2.1%, not touched by the PR (CodSpeed noise).",
+        "Review.",
+    ),
+    12060: (
+        "review",
+        "green",
+        "bug",
+        "New by ano543: consider-math-not-float suggests math.inf for float(' -Infinity ') (sign lost with padding). code_style.py +7/-1. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December. DebasishKaran-1 checked 8 spellings 19 December: three padded negative infinities now suggest -math.inf, NaN and positive cases unchanged.",
+        "Review (behaviour confirmed by an outside tester).",
+    ),
+    12048: (
+        "review",
+        "green",
+        "bug",
+        "New by shashank11yadav for issue 12047: consider-using-any-or-all suggests a behaviour-changing rewrite when the if and the final return give the same bool. for_any_all.py +23/-2. Same extension as 12013: merge 12013 first, check for conflict. Diff read 15 December: clean, ASCII only, no CI or config files. CI running. You pushed dc6ea39e9 19 December: fragment type false_positive for 12047.",
+        "Review after 12013 is merged.",
+    ),
     12051: (
         "review",
         "green",
@@ -99,13 +127,6 @@ V = {
         "fp",
         "New by sohan-bhat for issue 10348 (2 earlier attempts closed: 11326, 11401): too-few-public-methods counts names bound to property(...), a property factory, or a descriptor. design_analysis.py +39/-1, tests +85.",
         "Review when green (check primer, earlier attempts' astropy changes).",
-    ),
-    12080: (
-        "review",
-        "running",
-        "fp",
-        "New by parabol123654 (2 merged PRs): unnecessary-list/dict-index-lookup when the iterated name is rebound inside the loop. refactoring_checker.py +24/-3, tests. No linked issue.",
-        "Review when green.",
     ),
     12056: (
         "review",
@@ -161,13 +182,6 @@ V = {
         "running",
         "bug",
         "New by mayoka0 for issue 6683: pyreverse PlantUML aliases with non-identifier characters give invalid output; sanitize them. plantuml_printer.py +94/-3. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December.",
-        "Review.",
-    ),
-    12060: (
-        "review",
-        "running",
-        "bug",
-        "New by ano543: consider-math-not-float suggests math.inf for float(' -Infinity ') (sign lost with padding). code_style.py +7/-1. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December.",
         "Review.",
     ),
     12059: (
@@ -261,13 +275,6 @@ V = {
         "New by aksbhaskar: regression in 4.2.0, a pragma in an indented comment-only line no longer counts the text before it for line-too-long. format.py +44/-1, fragment, functional test. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening.",
         "Wait for CI, then review (regression, backport 4.2.x).",
     ),
-    12013: (
-        "review",
-        "green",
-        "fp",
-        "Follow-up to 12001: the four consider-using-any-or-all cases Pierre listed in the 12001 review. for_any_all extension. +74/-10, diff read clean. Runs approved 14 December. CI green 15 December. Pierre pushed 23e8f0c0c 15 December (dead guard removed); CI queued. Green 15 December after Pierre's push.",
-        "Approve (draft review-12013.md), merge before 12048.",
-    ),
     11747: (
         "review",
         "green",
@@ -302,13 +309,6 @@ V = {
         "fp",
         "New by shashank11yadav for issue 12041: unreachable after a match whose case guard calls a terminating function; follow-up of merged 11982. checkers/utils.py +42/-4, unit and functional tests. Diff read 15 December: clean, ASCII only, no CI or config files. Green.",
         "Review.",
-    ),
-    12048: (
-        "review",
-        "running",
-        "bug",
-        "New by shashank11yadav for issue 12047: consider-using-any-or-all suggests a behaviour-changing rewrite when the if and the final return give the same bool. for_any_all.py +23/-2. Same extension as 12013: merge 12013 first, check for conflict. Diff read 15 December: clean, ASCII only, no CI or config files. CI running.",
-        "Review when green, after 12013.",
     ),
     12046: (
         "review",
@@ -2121,6 +2121,24 @@ TRUSTED = (
     else set()
 )
 PRIMER = json.loads(PRIMER_FILE.read_text()) if PRIMER_FILE.exists() else {}
+AI_REVIEWS_FILE = HERE / "ai_reviews.json"
+AI_REVIEWS = (
+    {int(k): v for k, v in json.loads(AI_REVIEWS_FILE.read_text()).items()}
+    if AI_REVIEWS_FILE.exists()
+    else {}
+)
+AI_REVIEW_WORDS = {
+    "ready": ("AI review draft ready to post", "no"),
+    "stale": ("AI review draft stale: pushed since", "yes"),
+    "posted": ("your review posted, no push since", "na"),
+    "rereview": ("pushed since your review: AI re-review", "yes"),
+    "none": ("no AI review yet", "na"),
+}
+
+
+def ai_review(n: int) -> str:
+    """Offline AI review state of a PR (see ai_review_fetch.py)."""
+    return AI_REVIEWS.get(n, {}).get("status", "none")
 _seen: dict = {}
 for _effect in PRIMER.values():
     for _item in {tuple(i) for i in _effect["items"]}:
@@ -2327,6 +2345,8 @@ for lane in LANE_ORDER:
             )
             + f'<span class="repro {ci_dot}">CI {ci_word}{fails}</span>'
             f'<span class="repro na">reviewed by {E(reviewers)}</span>'
+            f'<span class="repro {AI_REVIEW_WORDS[ai_review(n)][1]}">'
+            f"{E(AI_REVIEW_WORDS[ai_review(n)][0])}</span>"
             f'{issue_cell(r["links"])}</td>'
             f'<td class="finding">{finding}</td>'
             f'<td class="action">{action}</td>'
