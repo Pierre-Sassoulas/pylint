@@ -80,10 +80,10 @@ V = {
     # ---- merge lane -------------------------------------------------------
     12013: (
         "merge",
-        "approved",
+        "rebased",
         "fp",
-        "Follow-up to 12001: the four consider-using-any-or-all cases Pierre listed in the 12001 review. for_any_all extension. +74/-10, diff read clean. Runs approved 14 December. CI green 15 December. Pierre pushed 23e8f0c0c 15 December (dead guard removed); CI queued. Green 15 December after Pierre's push. You approved 19 December.",
-        "Merge when green; backport 4.2.x. Then 12048.",
+        "Follow-up to 12001: the four consider-using-any-or-all cases Pierre listed in the 12001 review. for_any_all extension. +74/-10, diff read clean. Runs approved 14 December. CI green 15 December. Pierre pushed 23e8f0c0c 15 December (dead guard removed); CI queued. Green 15 December after Pierre's push. You approved 19 December. parabol123654 rebased on main 19 December after 12048 (test blocks both kept, your guard-removal commit kept); the rebase dismissed your approval.",
+        "Re-approve and merge when green; backport 4.2.x.",
     ),
     11640: (
         "author",
@@ -93,6 +93,13 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    11664: (
+        "review",
+        "green",
+        "feature",
+        "New, 426 lines by Julfried: directory-based pyreverse functional tests (regular and namespace packages), sharing the config parsing with the single-file tests. Only the changelog check is red. 8 November: DudeNr33 requested changes (split a test with/without config, reword the <code>.rc</code> paragraph, explain <code>packages</code> vs <code>package_diagrams</code> dirs). Pyreverse primer no effect. DudeNr33 19 December: looks really clean, does not mind the size; only 11881, 11205, 11789 touch pyreverse functional tests.",
+        "Post your approval (draft ready), then rebase 11789.",
+    ),
     12080: (
         "review",
         "green",
@@ -106,13 +113,6 @@ V = {
         "bug",
         "New by ano543: consider-math-not-float suggests math.inf for float(' -Infinity ') (sign lost with padding). code_style.py +7/-1. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December. DebasishKaran-1 checked 8 spellings 19 December: three padded negative infinities now suggest -math.inf, NaN and positive cases unchanged.",
         "Review (behaviour confirmed by an outside tester).",
-    ),
-    12048: (
-        "review",
-        "green",
-        "bug",
-        "New by shashank11yadav for issue 12047: consider-using-any-or-all suggests a behaviour-changing rewrite when the if and the final return give the same bool. for_any_all.py +23/-2. Same extension as 12013: merge 12013 first, check for conflict. Diff read 15 December: clean, ASCII only, no CI or config files. CI running. You pushed dc6ea39e9 19 December: fragment type false_positive for 12047.",
-        "Review after 12013 is merged.",
     ),
     12051: (
         "review",
@@ -505,13 +505,6 @@ V = {
         "the exact case of the issue.",
         "Review. Clean primer, confirmed issue.",
     ),
-    11664: (
-        "author",
-        "changes",
-        "feature",
-        "New, 426 lines by Julfried: directory-based pyreverse functional tests (regular and namespace packages), sharing the config parsing with the single-file tests. Only the changelog check is red. 8 November: DudeNr33 requested changes (split a test with/without config, reword the <code>.rc</code> paragraph, explain <code>packages</code> vs <code>package_diagrams</code> dirs). Pyreverse primer no effect.",
-        "Wait for Julfried; #11789 follows it.",
-    ),
     11833: (
         "review",
         "docs",
@@ -604,6 +597,27 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11858: (
+        "approve",
+        "held",
+        "confirmed",
+        "New, 74 lines by a3ylf for issue 8050 (bug): an extensionless script named like its parent directory is not linted. Fix in <code>expand_modules</code>, unit test plus a CLI test that runs <code>python -m pylint</code> in a subprocess (same as existing tests). Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held. Diff read 19 December: clean, ASCII only (11858: subprocess only runs python -m pylint in a test). a3ylf rebased 19 December and kept the namespace-shadow guard; diff re-read, only context changed. Runs held again on ad8408542.",
+        "Approve the runs, then post your draft.",
+    ),
+    12086: (
+        "approve",
+        "held",
+        "fn",
+        "New by SynthReaper for issue 3641: undefined-variable missed for a method referencing its own name in its decorators (@prop.getter def prop). variables.py +6/-1, tests +50. No fragment. URL only in a test comment. Diff read 19 December: clean, ASCII only, no CI or config files. Runs held.",
+        "Approve the runs; ask for a fragment.",
+    ),
+    12084: (
+        "approve",
+        "held",
+        "fp",
+        "New by Tuhin-SnapD for issue 11910 (claimed same day): unbalanced-tuple-unpacking when the called function returns sequences of different lengths on different paths (jnp.split). variables.py +15/-0, test. Author asks for the run approval. Diff read 19 December: clean, ASCII only, no CI or config files. Runs held.",
+        "Approve the runs, then review.",
+    ),
     11951: (
         "approve",
         "held",
@@ -624,13 +638,6 @@ V = {
         "confirmed",
         "New, 395 lines by Y2XNishan for issue 945 (bug, Minor): <code># pylint: disable=wrong-spelling-in-comment</code> on a trailing comment does not suppress the message for that comment. Touches <code>message_state_handler</code> and <code>file_state</code>: core pragma handling, big for a Minor issue. Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held. Diff read 19 December: clean, ASCII only (11858: subprocess only runs python -m pylint in a test).",
         "Approve the run, then review carefully: core pragma state.",
-    ),
-    11858: (
-        "approve",
-        "held",
-        "confirmed",
-        "New, 74 lines by a3ylf for issue 8050 (bug): an extensionless script named like its parent directory is not linted. Fix in <code>expand_modules</code>, unit test plus a CLI test that runs <code>python -m pylint</code> in a subprocess (same as existing tests). Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held. Diff read 19 December: clean, ASCII only (11858: subprocess only runs python -m pylint in a test).",
-        "Approve the run, then review.",
     ),
     11869: (
         "approve",
@@ -659,13 +666,6 @@ V = {
         "fn",
         "New by shahdevansh for issue 8012: str.format count through the highest positional index ('{1}'.format(20)). strings.py, utils.py +70/-26; non-ASCII only in a test string. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held.",
         "Approve the runs, then review.",
-    ),
-    12073: (
-        "approve",
-        "held",
-        "feature",
-        "New by hybridBangali for issue 8693: new redundant-type-conversion (R1740) refactoring check; also touches imports.py and utils.py. +265/-23. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held.",
-        "Approve the runs, then review (new check: scope, primer).",
     ),
     12072: (
         "approve",
@@ -974,13 +974,6 @@ V = {
         "confirmed",
         "New, 23 lines by Taylor15200: docs on exempting framework subclasses from R0903, plus an option help tweak in <code>design_analysis.py</code>. Runs held.",
         "Approve the run, then review: docs.",
-    ),
-    11881: (
-        "approve",
-        "held",
-        "confirmed",
-        "New, 99 lines by dualfroz for issue 8776 (enhancement, pyreverse): <code>--no-sort-members</code> keeps attribute and method order as in the source. Runs held.",
-        "Approve the run, then review with DudeNr33.",
     ),
     11864: (
         "approve",
@@ -1648,6 +1641,20 @@ V = {
         "Retrigger. The size needs a primer run before review.",
     ),
     # ---- author's move ----------------------------------------------------
+    12073: (
+        "author",
+        "changes",
+        "feature",
+        "New by hybridBangali for issue 8693: new redundant-type-conversion (R1740) refactoring check; also touches imports.py and utils.py. +265/-23. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. worstwoof 19 December: false positive on one-argument round(x) and math.ceil/floor/trunc (__round__ need not return int).",
+        "Wait for the author on the round() false positive.",
+    ),
+    11881: (
+        "author",
+        "changes",
+        "confirmed",
+        "New, 99 lines by dualfroz for issue 8776 (enhancement, pyreverse): <code>--no-sort-members</code> keeps attribute and method order as in the source. Runs held. DudeNr33 19 December: questions the option name --no-sort-members, asks for a reassigned class attribute test.",
+        "Wait for the author on DudeNr33's points.",
+    ),
     11989: (
         "author",
         "red",

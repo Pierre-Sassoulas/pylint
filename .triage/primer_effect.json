@@ -3566,13 +3566,56 @@
   "commit": "a5bc435fd"
  },
  "11048": {
-  "date": "2026-12-15",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "9df863b3f"
+  "date": "2026-12-19",
+  "added": 2,
+  "removed": 3,
+  "changed": 1,
+  "projects": {
+   "django": {
+    "added": 2,
+    "removed": 3,
+    "changed": 1
+   }
+  },
+  "items": [
+   [
+    "django",
+    "changed",
+    "invalid-name",
+    "confidence: `INFERENCE_FAILURE` → `INFERENCE`"
+   ],
+   [
+    "django",
+    "added",
+    "no-member",
+    "*Instance of 'DeleteProtectedModelForm' has no '_meta' member*"
+   ],
+   [
+    "django",
+    "added",
+    "no-member",
+    "*Instance of 'DeleteProtectedModelForm' has no '_meta' member*"
+   ],
+   [
+    "django",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "django",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ],
+   [
+    "django",
+    "removed",
+    "missing-function-docstring",
+    "*Missing function or method docstring*"
+   ]
+  ],
+  "commit": "3b562d07f"
  },
  "11194": {
   "date": "2026-07-27",
@@ -16896,6 +16939,28 @@
   ],
   "commit": "45f78a3a4"
  },
+ "11881": {
+  "date": "2026-12-19",
+  "added": 1,
+  "removed": 0,
+  "changed": 0,
+  "projects": {
+   "astropy": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "astropy",
+    "added",
+    "no-member",
+    "*Instance of 'ndarray' has no 'mask' member*"
+   ]
+  ],
+  "commit": "c9651b510"
+ },
  "11885": {
   "date": "2026-11-29",
   "added": 0,
@@ -19788,13 +19853,13 @@
   "commit": "c01d35f70"
  },
  "12013": {
-  "date": "2026-12-15",
+  "date": "2026-12-19",
   "added": 0,
   "removed": 0,
   "changed": 0,
   "projects": {},
   "items": [],
-  "commit": "23e8f0c0c"
+  "commit": "fb941fbec"
  },
  "12017": {
   "date": "2026-12-15",
@@ -21932,15 +21997,6 @@
   "projects": {},
   "items": [],
   "commit": "ba8527222"
- },
- "12048": {
-  "date": "2026-12-15",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "4ac4a9107"
  },
  "12051": {
   "date": "2026-12-16",

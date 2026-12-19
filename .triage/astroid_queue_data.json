@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-19",
+ "snapshot": "2026-12-20",
  "prs": [
   {
    "n": 2965,
@@ -564,7 +564,7 @@
    "milestone": "",
    "size": 933,
    "created": "2026-09-21",
-   "updated": "2026-11-14",
+   "updated": "2026-12-19",
    "ci": "green",
    "cifail": 0,
    "links": [
@@ -1471,11 +1471,11 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 101,
+   "size": 111,
    "created": "2026-10-23",
-   "updated": "2026-11-30",
-   "ci": "green",
-   "cifail": 0,
+   "updated": "2026-12-19",
+   "ci": "failing",
+   "cifail": 1,
    "links": []
   },
   {
@@ -1584,37 +1584,6 @@
       "dataclasses"
      ],
      "reactions": 3,
-     "pr": false
-    }
-   ]
-  },
-  {
-   "n": 3448,
-   "a": "kali834x",
-   "t": "avoid importing setuptools when resolving distutils submodules",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "backport maintenance/4.4.x"
-   ],
-   "rd": "APPROVED",
-   "milestone": "4.4.2",
-   "size": 88,
-   "created": "2026-10-27",
-   "updated": "2026-12-19",
-   "ci": "running",
-   "cifail": 0,
-   "links": [
-    {
-     "ref": "pylint-dev/pylint#5645",
-     "title": "[2.12.x] false positives: no-name-in-module, import-error",
-     "state": "closed",
-     "labels": [
-      "Regression",
-      "False Positive 🦟",
-      "Needs astroid update"
-     ],
-     "reactions": 0,
      "pr": false
     }
    ]
@@ -1850,24 +1819,6 @@
    ]
   },
   {
-   "n": 3465,
-   "a": "kennywu411-dev",
-   "t": "Keep operand order when inferring a reflected binary operation on a constant",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "inference"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "",
-   "size": 50,
-   "created": "2026-11-07",
-   "updated": "2026-12-11",
-   "ci": "green",
-   "cifail": 0,
-   "links": []
-  },
-  {
    "n": 3477,
    "a": "mohsinaliwork686-rgb",
    "t": "Infer Annotated[X, ...] as X instead of Annotated",
@@ -2002,7 +1953,7 @@
    "milestone": "",
    "size": 17424,
    "created": "2026-11-23",
-   "updated": "2026-12-10",
+   "updated": "2026-12-19",
    "ci": "failing",
    "cifail": 1,
    "links": []
@@ -2206,11 +2157,11 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 368,
+   "size": 465,
    "created": "2026-12-02",
-   "updated": "2026-12-03",
-   "ci": "green",
-   "cifail": 0,
+   "updated": "2026-12-19",
+   "ci": "failing",
+   "cifail": 1,
    "links": [
     {
      "ref": "pylint-dev/astroid#1007",
@@ -2344,7 +2295,7 @@
    "milestone": "",
    "size": 23,
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-19",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -2710,25 +2661,6 @@
    ]
   },
   {
-   "n": 3543,
-   "a": "LJimmy007",
-   "t": "Keep ordinary parents tuples out of pathlib inference on Python 3.13",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "Brain 🧠",
-    "backport maintenance/4.4.x"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "4.4.2",
-   "size": 27,
-   "created": "2026-12-12",
-   "updated": "2026-12-19",
-   "ci": "running",
-   "cifail": 0,
-   "links": []
-  },
-  {
    "n": 3544,
    "a": "Pierre-Sassoulas",
    "t": "Keep the inference cache when a transform returns the same node",
@@ -2785,11 +2717,11 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 133,
+   "size": 166,
    "created": "2026-12-13",
-   "updated": "2026-12-18",
-   "ci": "failing",
-   "cifail": 1,
+   "updated": "2026-12-19",
+   "ci": "awaiting-approval",
+   "cifail": 0,
    "links": [
     {
      "ref": "pylint-dev/pylint#11955",
@@ -2803,25 +2735,6 @@
      "pr": false
     }
    ]
-  },
-  {
-   "n": 3547,
-   "a": "vinod-codes",
-   "t": "Keep uninferable plain items when inferring a Dict with unpacking",
-   "draft": false,
-   "labels": [
-    "Bug 🪳",
-    "inference",
-    "backport maintenance/4.4.x"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "4.4.2",
-   "size": 85,
-   "created": "2026-12-13",
-   "updated": "2026-12-19",
-   "ci": "running",
-   "cifail": 0,
-   "links": []
   },
   {
    "n": 3549,
@@ -3010,9 +2923,9 @@
    ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 266,
+   "size": 268,
    "created": "2026-12-16",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": []
@@ -3030,7 +2943,7 @@
    "milestone": "4.5.0",
    "size": 191,
    "created": "2026-12-17",
-   "updated": "2026-12-17",
+   "updated": "2026-12-19",
    "ci": "failing",
    "cifail": 1,
    "links": []
@@ -3065,7 +2978,7 @@
    "milestone": "",
    "size": 25,
    "created": "2026-12-17",
-   "updated": "2026-12-17",
+   "updated": "2026-12-19",
    "ci": "green",
    "cifail": 0,
    "links": []
@@ -3180,6 +3093,55 @@
      "pr": false
     }
    ]
+  },
+  {
+   "n": 3574,
+   "a": "loaff123",
+   "t": "Avoid inferring the bytes representation for str() with an encoding",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 28,
+   "created": "2026-12-19",
+   "updated": "2026-12-19",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3575,
+   "a": "Honorllq",
+   "t": "Document where function annotations and type comments are stored",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 45,
+   "created": "2026-12-19",
+   "updated": "2026-12-19",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3576,
+   "a": "Pierre-Sassoulas",
+   "t": "Stop the class type from recursing through its own bases",
+   "draft": false,
+   "labels": [
+    "topic-performance",
+    "Crash 💥",
+    "backport maintenance/4.4.x"
+   ],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "4.4.3",
+   "size": 60,
+   "created": "2026-12-19",
+   "updated": "2026-12-19",
+   "ci": "green",
+   "cifail": 0,
+   "links": []
   }
  ]
 }
