@@ -1,32 +1,4 @@
 {
- "astroid": {
-  "3574": {
-   "kind": "pr",
-   "labels": [
-    "Bug 🪳",
-    "Brain 🧠"
-   ]
-  },
-  "3575": {
-   "kind": "pr",
-   "labels": [
-    "Documentation :green_book:"
-   ]
-  }
- },
- "pylint": {
-  "12084": {
-   "kind": "pr",
-   "labels": [
-    "False Positive 🦟"
-   ]
-  },
-  "12086": {
-   "kind": "pr",
-   "labels": [
-    "False Negative 🦋",
-    "C: undefined-variable"
-   ]
-  }
- }
+ "astroid": {},
+ "pylint": {}
 }
