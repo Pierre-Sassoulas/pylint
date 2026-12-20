@@ -2889,7 +2889,7 @@
    "milestone": "",
    "size": 169,
    "created": "2026-12-15",
-   "updated": "2026-12-18",
+   "updated": "2026-12-20",
    "ci": "failing",
    "cifail": 3,
    "links": []
@@ -2962,23 +2962,6 @@
    "size": 40,
    "created": "2026-12-17",
    "updated": "2026-12-17",
-   "ci": "green",
-   "cifail": 0,
-   "links": []
-  },
-  {
-   "n": 3563,
-   "a": "Pierre-Sassoulas",
-   "t": "Isolate test_oserror and test the unknown truthiness of 'and' and 'or'",
-   "draft": false,
-   "labels": [
-    "Skip news :mute:"
-   ],
-   "rd": "REVIEW_REQUIRED",
-   "milestone": "",
-   "size": 25,
-   "created": "2026-12-17",
-   "updated": "2026-12-19",
    "ci": "green",
    "cifail": 0,
    "links": []
@@ -3099,12 +3082,15 @@
    "a": "loaff123",
    "t": "Avoid inferring the bytes representation for str() with an encoding",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 28,
    "created": "2026-12-19",
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": []
@@ -3114,12 +3100,14 @@
    "a": "Honorllq",
    "t": "Document where function annotations and type comments are stored",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Documentation :green_book:"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 45,
    "created": "2026-12-19",
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": []

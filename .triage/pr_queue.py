@@ -78,13 +78,6 @@ LANES = {
 # n: (lane, verdict-chip-text, chip-class, finding, action)
 V = {
     # ---- merge lane -------------------------------------------------------
-    12013: (
-        "merge",
-        "rebased",
-        "fp",
-        "Follow-up to 12001: the four consider-using-any-or-all cases Pierre listed in the 12001 review. for_any_all extension. +74/-10, diff read clean. Runs approved 14 December. CI green 15 December. Pierre pushed 23e8f0c0c 15 December (dead guard removed); CI queued. Green 15 December after Pierre's push. You approved 19 December. parabol123654 rebased on main 19 December after 12048 (test blocks both kept, your guard-removal commit kept); the rebase dismissed your approval.",
-        "Re-approve and merge when green; backport 4.2.x.",
-    ),
     11640: (
         "author",
         "changes",
@@ -161,13 +154,6 @@ V = {
         "running",
         "bug",
         "New by stordkled for issue 12052: unnecessary-negation suggestion drops operand parentheses and changes meaning (not (a or b) == 1 -> a or b != 1). not_checker.py +32/-4. Diff read 16 December: clean, ASCII only, no CI or config files. Runs approved 18 December.",
-        "Review.",
-    ),
-    12069: (
-        "review",
-        "running",
-        "bug",
-        "New by barust-a for issue 7957: preferred-modules used a substring match (re:regex flagged). imports.py +22/-6. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December.",
         "Review.",
     ),
     12063: (
@@ -267,13 +253,6 @@ V = {
         "fp",
         "New by Yahiro025 for issue 8301 (useless-suppression on a disable at the closing quotes of a multiline docstring, only open PR): use the previous token's start line in message_state_handler. +14/-8, fragment, functional test. Diff read clean, ASCII only. Runs held. Runs approved 15 December evening.",
         "Wait for CI, then review.",
-    ),
-    12044: (
-        "review",
-        "running",
-        "bug",
-        "New by aksbhaskar: regression in 4.2.0, a pragma in an indented comment-only line no longer counts the text before it for line-too-long. format.py +44/-1, fragment, functional test. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening.",
-        "Wait for CI, then review (regression, backport 4.2.x).",
     ),
     11747: (
         "review",
@@ -597,12 +576,54 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    12084: (
+        "approve",
+        "held",
+        "fp",
+        "New by Tuhin-SnapD for issue 11910 (claimed same day): unbalanced-tuple-unpacking when the called function returns sequences of different lengths on different paths (jnp.split). variables.py +15/-0, test. Author asks for the run approval. Diff read 19 December: clean, ASCII only, no CI or config files. Runs held. Author asks 20 December what else is needed before it lands.",
+        "Approve the runs, then review.",
+    ),
     11858: (
         "approve",
         "held",
         "confirmed",
-        "New, 74 lines by a3ylf for issue 8050 (bug): an extensionless script named like its parent directory is not linted. Fix in <code>expand_modules</code>, unit test plus a CLI test that runs <code>python -m pylint</code> in a subprocess (same as existing tests). Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held. Diff read 19 December: clean, ASCII only (11858: subprocess only runs python -m pylint in a test). a3ylf rebased 19 December and kept the namespace-shadow guard; diff re-read, only context changed. Runs held again on ad8408542.",
-        "Approve the runs, then post your draft.",
+        "New, 74 lines by a3ylf for issue 8050 (bug): an extensionless script named like its parent directory is not linted. Fix in <code>expand_modules</code>, unit test plus a CLI test that runs <code>python -m pylint</code> in a subprocess (same as existing tests). Diff read 29 November: no CI or config files, no risky calls, ASCII only. Runs held. Diff read 19 December: clean, ASCII only (11858: subprocess only runs python -m pylint in a test). a3ylf rebased 19 December and kept the namespace-shadow guard; diff re-read, only context changed. Runs held again on ad8408542. p0oru tested on Windows 20 December: fixes the extensionless script case.",
+        "Approve the runs, then check your draft against the rebased version.",
+    ),
+    12073: (
+        "approve",
+        "held",
+        "feature",
+        "New by hybridBangali for issue 8693: new redundant-type-conversion (R1740) refactoring check; also touches imports.py and utils.py. +265/-23. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. worstwoof 19 December: false positive on one-argument round(x) and math.ceil/floor/trunc (__round__ need not return int). Author pushed 20 December (7d41ccd6c): rounding check restricted to exact numeric argument types, answering worstwoof. Runs held.",
+        "Approve the runs, then review (new check).",
+    ),
+    12069: (
+        "approve",
+        "held",
+        "bug",
+        "New by barust-a for issue 7957: preferred-modules used a substring match (re:regex flagged). imports.py +22/-6. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December. barust-a force-pushed 20 December (ec79a554f): match the module or its submodules (mod == k or startswith k.), os.path:pathlib now flags from os.path import join; full diff re-read, clean. DebasishKaran-1 tested before/after. Runs held.",
+        "Approve the runs, then review.",
+    ),
+    12089: (
+        "approve",
+        "held",
+        "fp",
+        "New by xerxes0001 for issue 10074: await-outside-async (E1142) ignored comprehension scopes (FP and FN). typecheck.py +18/-1, unit test only (no functional test). Diff read 20 December: clean, ASCII only, no CI or config files. Runs held.",
+        "Approve the runs, then review (ask for a functional test).",
+    ),
+    12088: (
+        "approve",
+        "held",
+        "fp",
+        "New by beaterai for issue 5889: try-except-raise when a later handler would catch the raised exception through another base (diamond inheritance). exceptions.py +21/-0, tests. Diff read 20 December: clean, ASCII only, no CI or config files. Runs held.",
+        "Approve the runs, then review.",
+    ),
+    12087: (
+        "approve",
+        "held",
+        "fn",
+        "New by beaterai for issue 8495: possibly-used-before-assignment when a nested function reading a captured name is called before the enclosing function binds it. variables.py +48/-0, tests +78. Diff read 20 December: clean, ASCII only, no CI or config files. Runs held.",
+        "Approve the runs, then review (check primer: new emissions).",
     ),
     12086: (
         "approve",
@@ -610,13 +631,6 @@ V = {
         "fn",
         "New by SynthReaper for issue 3641: undefined-variable missed for a method referencing its own name in its decorators (@prop.getter def prop). variables.py +6/-1, tests +50. No fragment. URL only in a test comment. Diff read 19 December: clean, ASCII only, no CI or config files. Runs held.",
         "Approve the runs; ask for a fragment.",
-    ),
-    12084: (
-        "approve",
-        "held",
-        "fp",
-        "New by Tuhin-SnapD for issue 11910 (claimed same day): unbalanced-tuple-unpacking when the called function returns sequences of different lengths on different paths (jnp.split). variables.py +15/-0, test. Author asks for the run approval. Diff read 19 December: clean, ASCII only, no CI or config files. Runs held.",
-        "Approve the runs, then review.",
     ),
     11951: (
         "approve",
@@ -1541,6 +1555,13 @@ V = {
         "Approve the run.",
     ),
     # ---- retrigger --------------------------------------------------------
+    12044: (
+        "retrigger",
+        "macOS",
+        "bug",
+        "New by aksbhaskar: regression in 4.2.0, a pragma in an indented comment-only line no longer counts the text before it for line-too-long. format.py +44/-1, fragment, functional test. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening. Author asks 20 December for a rerun of the cancelled macOS 3.11 job.",
+        "Rerun the macOS job, then review (regression, backport 4.2.x).",
+    ),
     12077: (
         "retrigger",
         "infra",
@@ -1641,13 +1662,6 @@ V = {
         "Retrigger. The size needs a primer run before review.",
     ),
     # ---- author's move ----------------------------------------------------
-    12073: (
-        "author",
-        "changes",
-        "feature",
-        "New by hybridBangali for issue 8693: new redundant-type-conversion (R1740) refactoring check; also touches imports.py and utils.py. +265/-23. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. worstwoof 19 December: false positive on one-argument round(x) and math.ceil/floor/trunc (__round__ need not return int).",
-        "Wait for the author on the round() false positive.",
-    ),
     11881: (
         "author",
         "changes",
