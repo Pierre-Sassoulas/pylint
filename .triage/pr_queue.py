@@ -86,6 +86,20 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    12044: (
+        "review",
+        "running",
+        "bug",
+        "New by aksbhaskar: regression in 4.2.0, a pragma in an indented comment-only line no longer counts the text before it for line-too-long. format.py +44/-1, fragment, functional test. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening. Author asks 20 December for a rerun of the cancelled macOS 3.11 job. macOS job rerun 21 December.",
+        "Review once green (regression, backport 4.2.x).",
+    ),
+    12043: (
+        "review",
+        "running",
+        "fp",
+        "New by aksbhaskar for issue 8486: used-before-assignment ignores that the value of an assignment is evaluated before its targets. variables.py +78/-1. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening. Author pushed bdd4caa14 16 December: docstring quoting only, interdiff read clean. Runs held again. Runs approved 18 December. 18 December failures are git checkout exit 128 (runner), not the change. Failed jobs rerun 21 December.",
+        "Review once green.",
+    ),
     12075: (
         "review",
         "green",
@@ -1618,20 +1632,6 @@ V = {
         "Approve the run.",
     ),
     # ---- retrigger --------------------------------------------------------
-    12044: (
-        "retrigger",
-        "macOS",
-        "bug",
-        "New by aksbhaskar: regression in 4.2.0, a pragma in an indented comment-only line no longer counts the text before it for line-too-long. format.py +44/-1, fragment, functional test. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening. Author asks 20 December for a rerun of the cancelled macOS 3.11 job.",
-        "Rerun the macOS job, then review (regression, backport 4.2.x).",
-    ),
-    12043: (
-        "retrigger",
-        "infra",
-        "fp",
-        "New by aksbhaskar for issue 8486: used-before-assignment ignores that the value of an assignment is evaluated before its targets. variables.py +78/-1. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening. Author pushed bdd4caa14 16 December: docstring quoting only, interdiff read clean. Runs held again. Runs approved 18 December. 18 December failures are git checkout exit 128 (runner), not the change.",
-        "Rerun failed jobs, then review.",
-    ),
     11855: (
         "retrigger",
         "red",
