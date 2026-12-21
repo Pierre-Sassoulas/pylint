@@ -1,5 +1,27 @@
 {
- "astroid": {},
+ "astroid": {
+  "3579": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ]
+  },
+  "3580": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ]
+  },
+  "3581": {
+   "kind": "pr",
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ]
+  }
+ },
  "pylint": {
   "12087": {
    "kind": "pr",
@@ -19,6 +41,79 @@
    "labels": [
     "False Positive 🦟",
     "False Negative 🦋"
+   ]
+  },
+  "12100": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋"
+   ]
+  },
+  "12101": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋",
+    "C: used-before-assignment"
+   ]
+  },
+  "12102": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟",
+    "C: used-before-assignment",
+    "C: undefined-variable"
+   ]
+  },
+  "12103": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟",
+    "dataclasses"
+   ]
+  },
+  "12104": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋",
+    "C: used-before-assignment"
+   ]
+  },
+  "12105": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:"
+   ]
+  },
+  "12106": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:"
+   ]
+  },
+  "12107": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟",
+    "Needs decision :lock:"
+   ]
+  },
+  "12108": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟",
+    "Needs decision :lock:"
+   ]
+  },
+  "12109": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "12110": {
+   "kind": "pr",
+   "labels": [
+    "Bug :beetle:"
    ]
   }
  }

@@ -3565,58 +3565,6 @@
   "items": [],
   "commit": "a5bc435fd"
  },
- "11048": {
-  "date": "2026-12-20",
-  "added": 2,
-  "removed": 3,
-  "changed": 1,
-  "projects": {
-   "django": {
-    "added": 2,
-    "removed": 3,
-    "changed": 1
-   }
-  },
-  "items": [
-   [
-    "django",
-    "changed",
-    "invalid-name",
-    "confidence: `INFERENCE_FAILURE` → `INFERENCE`"
-   ],
-   [
-    "django",
-    "added",
-    "no-member",
-    "*Instance of 'DeleteProtectedModelForm' has no '_meta' member*"
-   ],
-   [
-    "django",
-    "added",
-    "no-member",
-    "*Instance of 'DeleteProtectedModelForm' has no '_meta' member*"
-   ],
-   [
-    "django",
-    "removed",
-    "missing-function-docstring",
-    "*Missing function or method docstring*"
-   ],
-   [
-    "django",
-    "removed",
-    "missing-function-docstring",
-    "*Missing function or method docstring*"
-   ],
-   [
-    "django",
-    "removed",
-    "missing-function-docstring",
-    "*Missing function or method docstring*"
-   ]
-  ],
-  "commit": "e83b81e50"
- },
  "11194": {
   "date": "2026-07-27",
   "added": 4,
@@ -13994,50 +13942,6 @@
   ],
   "commit": "84c463a6a"
  },
- "11775": {
-  "date": "2026-12-15",
-  "added": 0,
-  "removed": 0,
-  "changed": 3,
-  "projects": {
-   "ansible": {
-    "added": 0,
-    "removed": 0,
-    "changed": 1
-   },
-   "astropy": {
-    "added": 0,
-    "removed": 0,
-    "changed": 1
-   },
-   "home-assistant": {
-    "added": 0,
-    "removed": 0,
-    "changed": 1
-   }
-  },
-  "items": [
-   [
-    "ansible",
-    "changed",
-    "possibly-used-before-assignment",
-    "confidence: `UNDEFINED` → `CONTROL_FLOW`"
-   ],
-   [
-    "astropy",
-    "changed",
-    "possibly-used-before-assignment",
-    "confidence: `UNDEFINED` → `CONTROL_FLOW`"
-   ],
-   [
-    "home-assistant",
-    "changed",
-    "possibly-used-before-assignment",
-    "confidence: `UNDEFINED` → `CONTROL_FLOW`"
-   ]
-  ],
-  "commit": "3fd233f6c"
- },
  "11778": {
   "date": "2026-11-08",
   "added": 0,
@@ -22415,5 +22319,49 @@
    ]
   ],
   "commit": "adbf253e4"
+ },
+ "12101": {
+  "date": "2026-12-21",
+  "added": 0,
+  "removed": 0,
+  "changed": 3,
+  "projects": {
+   "ansible": {
+    "added": 0,
+    "removed": 0,
+    "changed": 1
+   },
+   "astropy": {
+    "added": 0,
+    "removed": 0,
+    "changed": 1
+   },
+   "home-assistant": {
+    "added": 0,
+    "removed": 0,
+    "changed": 1
+   }
+  },
+  "items": [
+   [
+    "ansible",
+    "changed",
+    "possibly-used-before-assignment",
+    "confidence: `UNDEFINED` → `CONTROL_FLOW`"
+   ],
+   [
+    "astropy",
+    "changed",
+    "possibly-used-before-assignment",
+    "confidence: `UNDEFINED` → `CONTROL_FLOW`"
+   ],
+   [
+    "home-assistant",
+    "changed",
+    "possibly-used-before-assignment",
+    "confidence: `UNDEFINED` → `CONTROL_FLOW`"
+   ]
+  ],
+  "commit": "75cade156"
  }
 }

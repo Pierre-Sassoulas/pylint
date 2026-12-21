@@ -86,6 +86,13 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    12075: (
+        "review",
+        "green",
+        "bug",
+        "New by jackpenna7-lab for issue 12074: singleton-comparison and implicit-booleaness suggestions drop parentheses. +61/-6. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December. DebasishKaran-1 tested 21 December: #12074 cases fixed; C1805 quote still drops parentheses (second half of 12074), Lambda branch untested, fragment mentions -to-string without test, duplicated helper.",
+        "Review (tester points are valid change requests).",
+    ),
     11664: (
         "review",
         "green",
@@ -184,13 +191,6 @@ V = {
         "Block pragma on a backslash continuation line only covered the first physical line. Closes 9834. Touches file_state.py and message_state_handler.py like 11996 (Needs decision): overlap. +106/-31, diff read clean (BOM in the test file). Runs approved 14 December. Changelog Entry Check red: no fragment. Author added fragment 9834.bugfix 15 December; interdiff read, fragment only. Runs held again. Runs approved 15 December evening. Author force-pushed 17 December (rebase + fragment trailing newline, 9b4a523ae); interdiff read, fragment only. Runs held again. Runs approved 18 December.",
         "Review with 11996.",
     ),
-    12075: (
-        "review",
-        "running",
-        "bug",
-        "New by jackpenna7-lab for issue 12074: singleton-comparison and implicit-booleaness suggestions drop parentheses. +61/-6. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December.",
-        "Review.",
-    ),
     12055: (
         "review",
         "running",
@@ -232,13 +232,6 @@ V = {
         "fn",
         "Trusted (kasium). Pierre's review 15 December asked for the old check OR a namespace/option match; kasium proposed it, Pierre: 'Sounds good'. kasium merged main and pushed 4a7d2b43f 16 December; fragment now 10739.false_positive. Primer: no effect. CI on 4a7d2b43f: documentation job and codecov/patch red (new option: regenerate docs, cover the new branch). Needs specification label still on, though the approach is agreed. kasium pushed fb637a237 16 December: documentation and coverage fixed; all green except macOS 3.11 cancelled (known flake), so coverage combine skipped. Primer: no effect. macOS rerun green 17 December.",
         "Review (trusted); remove Needs specification.",
-    ),
-    11775: (
-        "review",
-        "yours",
-        "confirmed",
-        "New, 282 lines by TohruSu (first PR) for issue 9633 (FP, Needs PR): <code>undefined-variable</code> / <code>used-before-assignment</code> after <code>if \"name\" not in globals(): name = ...</code>, which binds <code>name</code> on every path. Part 1 (recognise that guard, at module level or with <code>global</code>, no <code>del</code>) fits the issue. Part 2 changes which message a name assigned in one <code>if</code> branch gets (<code>possibly-used-before-assignment</code> instead of <code>undefined-variable</code>): a separate behaviour change that should be its own PR. Not run locally. 8 November: new commit 6094235 counts a one-branch definition only when it comes before the use (same position check as #11788), after chrikrah's two counter-examples; both now report what main reports. 8 November: 43 green. Primer: ansible/astropy <code>undefined-variable</code> → <code>possibly-used-before-assignment</code> plus E0601 → E0606 moves, all from part 2, none from the <code>globals()</code> guard. Pierre reviewed 15 December 19:57: LGTM but asks to split, or at least two fragments and two commits. TohruSu 16 December: split done locally (two fixes, two fragments, NAME_BINDING_STATEMENTS); asks whether to rewrite the PR branch and where your _has_uncertain_definition_before_use refactor goes.",
-        "Answer TohruSu (force-push the split to this PR; your refactor as its own commit).",
     ),
     11995: (
         "review",
@@ -302,13 +295,6 @@ V = {
         "confirmed",
         "New, 42 lines by vidigoat for issue 8129 (FP, <em>Needs PR</em>): <code>expression-not-assigned</code> on <code>f1() if test else f2()</code> as a statement. New <code>_is_call_await_or_yield()</code> accepts an <code>IfExp</code> whose every branch is a call, an <code>await</code> or a <code>yield</code>. Small, matches the issue discussion. Only PR. Not run locally. 8 November: 46 green; primer removes the one sentry <code>expression-not-assigned</code> on <code>a.append(x) if c else a.append(y)</code>, the issue's exact case. sohan-bhat review 15 December: 17 variants tested, one case loses a warning that looks real.",
         "Review (read sohan-bhat's lost-warning case).",
-    ),
-    11826: (
-        "review",
-        "green",
-        "confirmed",
-        "New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, \"List of rules requiring file traversal\"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the 'pylint features' page; you asked for a human-written rework that fits the whole documentation. 8 December 09:05 the author reworked it: features-page link removed, guidance moved next to the cyclic-import and duplicate-code message details, the run and FAQ pages (+44/-2, 5 .rst files, plus a fragment). Diff read 8 December: docs only, no risky content. Runs held again after the push. Runs approved 9 December. Green 9 December. Author merged main 20:56 keeping both duplicate-code doc sections, after Pierre's change request; readthedocs pending. Merge of main 13 December (c48abf077), doc only, read clean; runs held. Runs approved 14 December. CI green 15 December.",
-        "Review (draft review-11826.md: drop the fragment).",
     ),
     12028: (
         "review",
@@ -576,6 +562,90 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    11942: (
+        "approve",
+        "held",
+        "feature",
+        "New (8 December), 576 lines by Valexander7 (first PR) for issue 9977 (no other PR): <code>wrong-import-order</code>/<code>ungrouped-imports</code> now follow custom isort sections (e.g. <code>PLATFORMS</code>) when the project config defines them, via <code>isort.place_module</code>. Large change to the imports checker with new config-dependent behaviour. Diff read 8 December: no CI or config files, no risky calls, ASCII only. Runs held. Runs approved 10 December. Pushed again 10 December 01:32, so runs held again. The previous run's primer: new <code>wrong-import-order</code> messages in pandas (its custom isort sections). New head 93ab1ef14 ran green 10 December (approved). Primer (last posted for f620ab9): 3 new <code>wrong-import-order</code> in pandas, all from pandas' own isort sections (pre_core, dtypes, post_core), so the PR now honours them; 3 <code>ungrouped-imports</code> removed. Author pushed 21 December (401727782) and marked ready: isort skips and import-block boundaries (TYPE_CHECKING guard starts new ordering context). Interdiff imports.py +43/-5, tests +64, read clean. Runs held.",
+        "Approve the runs, then review.",
+    ),
+    12110: (
+        "approve",
+        "held",
+        "bug",
+        "New by mayoka0, closes 2145: duplicate-code report ambiguous when the same module appears under distinct paths. symilar.py +29/-5, unit tests. Diff read 21 December: clean, ASCII only, no CI or config files. Part of a burst (21 December, 00:49-05:48): mayoka0 opened 4 PRs, plalwani5 3 pylint + 3 astroid in the same minute; check for AI-generated churn. Runs held.",
+        "Approve the runs, then review.",
+    ),
+    12109: (
+        "approve",
+        "held",
+        "fp",
+        "New by plalwani5, closes 9162 (consider-using-with regression on ExitStack, Discussion label): accept <code>stack.enter_context(...)</code> on a caller-supplied ExitStack. refactoring_checker.py +11/-4. Diff read 21 December: clean, ASCII only, no CI or config files. Part of a burst (21 December, 00:49-05:48): mayoka0 opened 4 PRs, plalwani5 3 pylint + 3 astroid in the same minute; check for AI-generated churn. Runs held.",
+        "Approve the runs, then review.",
+    ),
+    12106: (
+        "approve",
+        "held",
+        "bug",
+        "New by mayoka0, closes 8315 (same-named packages share astroid cache): per-file reorders sys.path and evicts astroid cache entries of other package roots, clears <code>MANAGER._mod_file_cache</code> and private astroid <code>_find_spec</code>/<code>_SPEC_FINDERS</code> caches. Only when several package roots. pylinter.py +30, unit tests +140. Diff read 21 December: clean, ASCII only, no CI or config files. Part of a burst (21 December, 00:49-05:48): mayoka0 opened 4 PRs, plalwani5 3 pylint + 3 astroid in the same minute; check for AI-generated churn. Touches astroid private internals; perf cost on multi-root runs.",
+        "Approve the runs, then review with care (design: private astroid API, cache thrash).",
+    ),
+    12105: (
+        "approve",
+        "held",
+        "bug",
+        "New by mayoka0, refs 4961: unpacking-non-sequence message no longer shows an empty module location. variables.py +1/-1. Diff read 21 December: clean, ASCII only, no CI or config files. Part of a burst (21 December, 00:49-05:48): mayoka0 opened 4 PRs, plalwani5 3 pylint + 3 astroid in the same minute; check for AI-generated churn. Runs held.",
+        "Approve the runs, then review (tiny).",
+    ),
+    12104: (
+        "approve",
+        "held",
+        "fn",
+        "New by mayoka0, closes 2835 (FN, Needs PR): possibly-used-before-assignment for names defined in try and used after an except that falls through. variables.py +95/-36, changes expected output of 3 existing tests (issue85, issue2615, wrong_import_position). Diff read 21 December: clean, ASCII only, no CI or config files. Part of a burst (21 December, 00:49-05:48): mayoka0 opened 4 PRs, plalwani5 3 pylint + 3 astroid in the same minute; check for AI-generated churn. Runs held.",
+        "Approve the runs, then review (primer: new emissions, check FP risk).",
+    ),
+    12103: (
+        "approve",
+        "held",
+        "fp",
+        "New by mayoka0, closes 9183: no-member on synthesized dataclass <code>__dataclass_fields__</code>/<code>__dataclass_params__</code>. typecheck.py +14. Diff read 21 December: clean, ASCII only, no CI or config files. Part of a burst (21 December, 00:49-05:48): mayoka0 opened 4 PRs, plalwani5 3 pylint + 3 astroid in the same minute; check for AI-generated churn. Runs held. Arguably belongs in astroid's dataclass brain.",
+        "Approve the runs, then review (astroid brain instead?).",
+    ),
+    12101: (
+        "approve",
+        "held",
+        "fn",
+        "TohruSu, part 2 of closed 11775, refs 9633: possibly-used-before-assignment for <code>x += 1</code> / <code>del x</code> after a one-branch assignment; your helper refactor included (Co-authored-by). variables.py +31/-5. Fragment typed bugfix but is a false negative. Diff read 21 December: clean, ASCII only, no CI or config files. Runs held.",
+        "Approve the runs, then review (primer: new emissions).",
+    ),
+    12102: (
+        "approve",
+        "held",
+        "fp",
+        "TohruSu, part 1 of closed 11775 (split as you asked), closes 9633: undefined-variable / used-before-assignment after <code>if \"name\" not in globals(): name = ...</code>. variables.py +56, functional test. Diff read 21 December: clean, ASCII only, no CI or config files. Runs held. Your 11775 notes apply.",
+        "Approve the runs, then review.",
+    ),
+    11826: (
+        "approve",
+        "held",
+        "confirmed",
+        "New (14 November), 44 lines by umrndem (first PR) for issue 10143 (question/docs, \"List of rules requiring file traversal\"): new <code>checks-across-modules</code> section in <code>usage/run.rst</code> listing <code>cyclic-import</code> and <code>duplicate-code</code>, how to run them on the whole package, and how to skip them for changed-file runs, with a clear warning that the list is not exhaustive (inference reads other modules too). Linked from the FAQ and the generated features page (via <code>doc/exts/pylint_features.py</code>). Has an <code>other</code> fragment with Refs. Diff read 14 November: docs only, ASCII. Check: the CI already builds the docs; whether the features-page sentence belongs at the top of every generated page. 15 November CI at 24de45fc8: green, docs build passes. 5 December you asked for an exhaustive list; the author checked every bundled checker: only <code>cyclic-import</code> and <code>duplicate-code</code> aggregate across files. Scope made explicit, non-exhaustive wording removed, a <code>no-member</code> example added for inference reading imported modules. New commits since: diff re-read 6 December, docs only (the Python file touched is the Sphinx extension text), ASCII. Runs held. Runs approved 6 December: green. 7 December you requested changes: the new section is placed and weighted oddly in the 'pylint features' page; you asked for a human-written rework that fits the whole documentation. 8 December 09:05 the author reworked it: features-page link removed, guidance moved next to the cyclic-import and duplicate-code message details, the run and FAQ pages (+44/-2, 5 .rst files, plus a fragment). Diff read 8 December: docs only, no risky content. Runs held again after the push. Runs approved 9 December. Green 9 December. Author merged main 20:56 keeping both duplicate-code doc sections, after Pierre's change request; readthedocs pending. Merge of main 13 December (c48abf077), doc only, read clean; runs held. Runs approved 14 December. CI green 15 December. Author pushed 20 December (44428b78c): per-check pointers in cyclic-import and duplicate-code details, \"third-party plugins may add more\" instead of not-exhaustive warning. Docs only, read clean. Runs held. Your draft predates the push.",
+        "Approve the runs, re-check draft against the push.",
+    ),
+    12077: (
+        "approve",
+        "held",
+        "fp",
+        "New by shahdevansh, refs 7911: line-too-long suppression drops an inline comment from the length. format.py +44/-7. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December. 18 December failures are git checkout exit 128 (runner), not the change. Author force-pushed 20 December (50d3f908b): keep_inline_comment only when the directive disables, rfind the '#' before 'pylint:', new cases (pragma, issue ref, enable). Full diff re-read 21 December, clean. Runs held again.",
+        "Approve the runs, then review.",
+    ),
+    12100: (
+        "approve",
+        "held",
+        "fn",
+        "New by aaditaggarwal26 for issue 8923 (FN, Needs PR; hereiszepedro claim 5 December expired, said in body): redefined-outer-name now fires when a dummy name like _ shadows an import (gettext _). variables.py +5/-1, functional test. Primer per author: Django +13 (all gettext _), stdlib +1 argparse. Diff read 21 December: clean, ASCII only, no CI or config files. Runs held.",
+        "Approve the runs, then review (check primer).",
+    ),
     12084: (
         "approve",
         "held",
@@ -897,13 +967,6 @@ V = {
         'confirmed',
         'New (8 December), 64/-32 lines by fitzss (first PR) for issue 9118: with <code>logging-format-style=new</code>, a <code>%</code>-style message (or <code>{}</code> under <code>old</code>) parses to zero placeholders, so <code>logging-too-many-args</code> fired. When the configured style finds none, the other style is tried. Trade-off: a real mismatch in a mixed codebase may now go unreported. Diff read 9 December: no CI or config files, no risky calls, ASCII only. Runs held. Runs approved 10 December. CI 10 December: <code>tests/config/test_argparse_config.py::test_logger_without_options</code> fails on every Python (<code>assert 0 == 2</code>): the fallback to the other format style hides the two messages that test expects. Primer: 1 <code>logging-too-many-args</code> removed in sentry.',
         'Wait for the author (test broken by the fallback; also the trade-off).',
-    ),
-    11942: (
-        'review',
-        'green',
-        'feature',
-        "New (8 December), 576 lines by Valexander7 (first PR) for issue 9977 (no other PR): <code>wrong-import-order</code>/<code>ungrouped-imports</code> now follow custom isort sections (e.g. <code>PLATFORMS</code>) when the project config defines them, via <code>isort.place_module</code>. Large change to the imports checker with new config-dependent behaviour. Diff read 8 December: no CI or config files, no risky calls, ASCII only. Runs held. Runs approved 10 December. Pushed again 10 December 01:32, so runs held again. The previous run's primer: new <code>wrong-import-order</code> messages in pandas (its custom isort sections). New head 93ab1ef14 ran green 10 December (approved). Primer (last posted for f620ab9): 3 new <code>wrong-import-order</code> in pandas, all from pandas' own isort sections (pre_core, dtypes, post_core), so the PR now honours them; 3 <code>ungrouped-imports</code> removed.",
-        "Review (FP, 4.3.0): check the pandas hits match pandas' isort config.",
     ),
     11941: (
         "approve",
@@ -1562,13 +1625,6 @@ V = {
         "New by aksbhaskar: regression in 4.2.0, a pragma in an indented comment-only line no longer counts the text before it for line-too-long. format.py +44/-1, fragment, functional test. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening. Author asks 20 December for a rerun of the cancelled macOS 3.11 job.",
         "Rerun the macOS job, then review (regression, backport 4.2.x).",
     ),
-    12077: (
-        "retrigger",
-        "infra",
-        "fp",
-        "New by shahdevansh, refs 7911: line-too-long suppression drops an inline comment from the length. format.py +44/-7. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December. 18 December failures are git checkout exit 128 (runner), not the change.",
-        "Rerun failed jobs, then review.",
-    ),
     12043: (
         "retrigger",
         "infra",
@@ -1863,6 +1919,20 @@ V = {
         "Ask for a rebase onto #11011, keeping only the package-root fix.",
     ),
     # ---- decide first -----------------------------------------------------
+    12108: (
+        "decide",
+        "issue",
+        "fp",
+        "New by plalwani5, closes 8179 (Proposal, Needs decision): consider-using-augmented-assign skips % string formatting. code_style.py +12/-7. Diff read 21 December: clean, ASCII only, no CI or config files. Part of a burst (21 December, 00:49-05:48): mayoka0 opened 4 PRs, plalwani5 3 pylint + 3 astroid in the same minute; check for AI-generated churn.",
+        "Decide 8179 first, then approve the runs.",
+    ),
+    12107: (
+        "decide",
+        "issue",
+        "fp",
+        "New by plalwani5, closes 5091 (FP, Needs decision): invalid-envvar-value/default accept inferred str instances. stdlib.py +5/-13. Diff read 21 December: clean, ASCII only, no CI or config files. Part of a burst (21 December, 00:49-05:48): mayoka0 opened 4 PRs, plalwani5 3 pylint + 3 astroid in the same minute; check for AI-generated churn.",
+        "Decide 5091 first (accept builtins.str instances?), then approve the runs.",
+    ),
     11996: (
         "decide",
         "design",

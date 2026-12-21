@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-20",
+ "snapshot": "2026-12-21",
  "prs": [
   {
    "n": 2965,
@@ -3128,6 +3128,69 @@
    "created": "2026-12-19",
    "updated": "2026-12-19",
    "ci": "green",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3578,
+   "a": "Pierre-Sassoulas",
+   "t": "Know the truthiness of 'and' and 'or' when their value is unknown",
+   "draft": true,
+   "labels": [
+    "Enhancement ✨",
+    "Blocked 🚧"
+   ],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "5.0.0",
+   "size": 179,
+   "created": "2026-12-20",
+   "updated": "2026-12-20",
+   "ci": "failing",
+   "cifail": 2,
+   "links": []
+  },
+  {
+   "n": 3579,
+   "a": "plalwani5",
+   "t": "Preserve the explicit default when inferring dict.fromkeys",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 17,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3580,
+   "a": "plalwani5",
+   "t": "Treat the single argument of slice as the stop bound",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 7,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3581,
+   "a": "plalwani5",
+   "t": "Preserve unique keys when inferring lists and tuples from dictionaries",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 22,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "ci": "awaiting-approval",
    "cifail": 0,
    "links": []
   }
