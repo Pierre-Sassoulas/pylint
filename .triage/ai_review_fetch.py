@@ -11,8 +11,8 @@ modification time, the owner's last review and the head commit date:
 - ``rereview``: the author pushed after the owner's last review.
 
 Open PRs absent from the output have no AI review yet. Writes ``ai_reviews.json``
-(pylint) and ``ai_reviews_astroid.json`` (astroid; only PRs with a draft, since
-the astroid data has no reviewer list).
+(pylint) and ``ai_reviews_astroid.json`` (astroid; its data has no reviewer
+list, so the owner's reviews come from one ``gh pr list`` call).
 """
 
 from __future__ import annotations
@@ -44,7 +44,11 @@ def pr_dates(repo: str, number: int) -> tuple[str, str]:
     ).stdout
     data = json.loads(out)
     commit = data["commits"][-1]["committedDate"] if data["commits"] else ""
-    mine = [r["submittedAt"] for r in data["reviews"] if r["author"]["login"] == OWNER]
+    mine = [
+        r["submittedAt"]
+        for r in data["reviews"]
+        if r["author"]["login"] == OWNER and r["submittedAt"]
+    ]
     return commit, max(mine, default="")
 
 
@@ -54,17 +58,32 @@ def status(draft: str, commit: str, mine: str) -> str:
     return "ready" if draft >= commit else "stale"
 
 
+def reviewed_by_owner(repo: str) -> set[int]:
+    out = subprocess.run(
+        ["gh", "pr", "list", "-R", f"pylint-dev/{repo}", "--state", "open", "--limit", "500",
+         "--json", "number,reviews"],
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout
+    return {
+        pr["number"] for pr in json.loads(out)
+        if any(r["author"]["login"] == OWNER for r in pr["reviews"])
+    }
+
+
 def fetch(repo: str) -> None:
     data_file, out_file = REPOS[repo]
     drafts = Path.home() / "git" / repo
     prs = json.loads((HERE / data_file).read_text(encoding="utf-8"))["prs"]
+    reviewed = reviewed_by_owner(repo) if repo == "astroid" else set()
     result: dict[str, dict[str, str]] = {}
     for pr in prs:
         number = pr["n"]
         if pr["a"] == OWNER:
             continue
         path = drafts / f"review-{number}.md"
-        if not path.exists() and OWNER not in pr.get("mrev", ()):
+        if not path.exists() and OWNER not in pr.get("mrev", ()) and number not in reviewed:
             continue
         draft = iso_mtime(path) if path.exists() else ""
         commit, mine = pr_dates(repo, number)
