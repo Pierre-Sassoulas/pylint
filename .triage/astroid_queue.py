@@ -236,6 +236,22 @@ def links_cell(p: dict) -> str:
     return "<br>".join(out) or '<span style="color:var(--ink-faint)">no linked issue</span>'
 
 
+AI_REVIEWS_FILE = HERE / "ai_reviews_astroid.json"
+AI_REVIEWS = json.loads(AI_REVIEWS_FILE.read_text()) if AI_REVIEWS_FILE.exists() else {}
+AI_REVIEW_WORDS = {
+    "ready": ("AI review draft ready to post", "no"),
+    "stale": ("AI review draft stale: pushed since", "yes"),
+    "posted": ("your review posted, no push since", "na"),
+    "rereview": ("pushed since your review: AI re-review", "yes"),
+    "none": ("no AI review yet", "na"),
+}
+
+
+def ai_review(n: int) -> str:
+    """Offline AI review state of a PR (see ai_review_fetch.py)."""
+    return AI_REVIEWS.get(str(n), {}).get("status", "none")
+
+
 def load_data() -> dict:
     """The fetched data, with this pass's proposed labels merged in (categorize, then rank)."""
     data = json.loads((HERE / "astroid_queue_data.json").read_text())
@@ -269,7 +285,9 @@ def main() -> None:
                 "<tr>"
                 f'<td class="id"><a href="https://github.com/pylint-dev/astroid/pull/{p["n"]}">#{p["n"]}</a>'
                 f'<span class="date">{E(p["a"])}{" · trusted" if p["a"] in TRUSTED else ""}</span>'
-                f'<span class="date">{E(p["created"])} → {E(p["updated"])}</span></td>'
+                f'<span class="date">{E(p["created"])} → {E(p["updated"])}</span>'
+                f'<span class="repro {AI_REVIEW_WORDS[ai_review(p["n"])][1]}">'
+                f"{E(AI_REVIEW_WORDS[ai_review(p['n'])][0])}</span></td>"
                 f'<td class="what"><span class="t">{E(p["t"])}</span>'
                 f'<span class="msg">{" · ".join(E(label) for label in p["labels"]) or "no label"}</span></td>'
                 f'<td class="finding">{E(why(p))}</td>'
