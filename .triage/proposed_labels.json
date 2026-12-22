@@ -1,4 +1,31 @@
 {
  "astroid": {},
- "pylint": {}
+ "pylint": {
+  "12126": {
+   "kind": "pr",
+   "labels": [
+    "False Negative 🦋",
+    "C: Pragma's"
+   ]
+  },
+  "12129": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "12130": {
+   "kind": "pr",
+   "labels": [
+    "False Positive 🦟"
+   ]
+  },
+  "12133": {
+   "kind": "pr",
+   "labels": [
+    "Enhancement ✨",
+    "Needs decision :lock:"
+   ]
+  }
+ }
 }
