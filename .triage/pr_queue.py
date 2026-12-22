@@ -86,6 +86,27 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    12130: (
+        "review",
+        "new",
+        "fp",
+        "consider-using-namedtuple-or-dataclass on dict entries unpacked as **kwargs. code_style +19-1. Closes #10478, only PR.",
+        "Review.",
+    ),
+    12129: (
+        "review",
+        "new",
+        "fp",
+        "consider-using-any-or-all suggested nested any()/all() when the loop condition already calls them. Refs #10052, only PR.",
+        "Review; sibling of 12013/12048 any-or-all FPs.",
+    ),
+    12126: (
+        "review",
+        "new",
+        "fn",
+        "line-too-long disable at end of a comment line silenced the rest of the block; message_state_handler +22-1, functional test. Closes #3367, only PR.",
+        "Review: pragma scope change, check other messages and block pragmas unaffected.",
+    ),
     12044: (
         "review",
         "running",
@@ -99,13 +120,6 @@ V = {
         "fp",
         "New by aksbhaskar for issue 8486: used-before-assignment ignores that the value of an assignment is evaluated before its targets. variables.py +78/-1. Diff read 15 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 15 December evening. Author pushed bdd4caa14 16 December: docstring quoting only, interdiff read clean. Runs held again. Runs approved 18 December. 18 December failures are git checkout exit 128 (runner), not the change. Failed jobs rerun 21 December.",
         "Review once green.",
-    ),
-    12075: (
-        "review",
-        "green",
-        "bug",
-        "New by jackpenna7-lab for issue 12074: singleton-comparison and implicit-booleaness suggestions drop parentheses. +61/-6. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December. DebasishKaran-1 tested 21 December: #12074 cases fixed; C1805 quote still drops parentheses (second half of 12074), Lambda branch untested, fragment mentions -to-string without test, duplicated helper.",
-        "Review (tester points are valid change requests).",
     ),
     11664: (
         "review",
@@ -569,19 +583,19 @@ V = {
         "Approve the runs at 3424bc826, then review: primer decides (new hits on inferred lists can be noisy).",
     ),
     # ---- approve the workflow run ----------------------------------------
+    12127: (
+        "approve",
+        "AI ready",
+        "fp",
+        "unnecessary-dunder-call on descriptor __get__/__set__/__delete__ (pluggy getattr_static). Closes #8265. AI review 22 December (review-12127.md): approve + dead lambda-exception entries nit.",
+        "Approve runs, post review-12127.md, merge; backport label already set.",
+    ),
     12115: (
         "approve",
         "held",
         "feature",
         "New by k9ddo for issue 5391: consider-using-f-string suggests intermediate variables for multiline conversions. recommendation_checker.py +10/-5. Overlaps 12116 (same checker, same author). Diff read 22 December: clean, ASCII only, no CI or config files. Runs held.",
         "Approve the runs, then review with 12116.",
-    ),
-    12113: (
-        "approve",
-        "held",
-        "bug",
-        "New by mayoka0 for issue 3888: a disable pragma on a function header leaked to the whole body; now scoped to the header. message_state_handler.py +12/-7, file_state.py +14. Pragma scoping touches every disable: primer decides. Diff read 22 December: clean, ASCII only, no CI or config files. Runs held.",
-        "Approve the runs, then review (check primer).",
     ),
     12112: (
         "approve",
@@ -1212,13 +1226,6 @@ V = {
         "confirmed",
         "New, 60 lines by chrikrah (active reviewer here) as a follow-up to your unreleased b58ab46 (async dunders in <code>bad-dunder-name</code>): adds six dunders that fail when <code>async</code> (<code>__getstate__</code>, <code>__reduce_ex__</code>, <code>__getnewargs__</code> ...) to <code>ASYNC_INCOMPATIBLE_DUNDER_METHODS</code> and removes <code>__reversed__</code>, which <code>reversed()</code> returns unchanged. Each claim backed by a runtime probe on 3.12/3.13. Unreleased code, so no changelog needed. 10 November CI: everything green except the changelog check, which ran before the <code>Skip news</code> label was added; rerun that one job. 12 November: the rerun failed again because a rerun replays the original <code>opened</code> event, whose label list had no <code>Skip news</code>; the <code>labeled</code> run already skipped the job. The red check is stale, not a real failure.",
         "Review (your own code, quick); ignore the stale changelog check.",
-    ),
-    11797: (
-        "approve",
-        "held",
-        "confirmed",
-        "New, 19 lines by PDGGK (no issue): <code>undefined-all-variable</code> on names in <code>__all__</code> served by a module-level PEP 562 <code>__getattr__</code> (lazy re-exports, deprecation shims). Skips the check when the module defines <code>__getattr__</code>. Related to issue 4300 (the same PEP 562 gap for <code>no-name-in-module</code>). Not run locally.",
-        "Approve the run; review (decide whether any <code>__getattr__</code> silences every name, the simple choice).",
     ),
     11796: (
         "approve",
@@ -1975,6 +1982,20 @@ V = {
         "Ask for a rebase onto #11011, keeping only the package-root fix.",
     ),
     # ---- decide first -----------------------------------------------------
+    12133: (
+        "decide",
+        "breaking",
+        "bug",
+        "Exit 32 for an unrecognized option in a config file (now exit 0 + unrecognized-option). Fragment 7170.breaking. Same family as 12114 (non-zero exit for unknown-option-value, #8457).",
+        "Decide with 12114: breaking exit-code change in 4.3 or 5.0.",
+    ),
+    12113: (
+        "decide",
+        "scope",
+        "bug",
+        "New by mayoka0 for issue 3888: a disable pragma on a function header leaked to the whole body; now scoped to the header. message_state_handler.py +12/-7, file_state.py +14. Pragma scoping touches every disable: primer decides. Diff read 22 December: clean, ASCII only, no CI or config files. Runs held. AI review 22 December (review-12113.md): main is inconsistent (def g(): header only; def f(\n): whole body); PR makes all function headers header-only, which un-silences body messages on ): lines and adds useless-suppression, while class and if headers stay block-wide. 52 primer files with such pragmas: zero diff.",
+        "Decide: header-only for functions and classes, or whole block like classes.",
+    ),
     12117: (
         "decide",
         "new check",

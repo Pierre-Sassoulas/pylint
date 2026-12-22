@@ -1924,7 +1924,7 @@
    "size": 70,
    "created": "2026-11-22",
    "updated": "2026-11-29",
-   "ci": "awaiting-approval",
+   "ci": "green",
    "cifail": 0,
    "links": [
     {
@@ -1953,7 +1953,7 @@
    "milestone": "",
    "size": 17424,
    "created": "2026-11-23",
-   "updated": "2026-12-19",
+   "updated": "2026-12-22",
    "ci": "failing",
    "cifail": 1,
    "links": []
@@ -3223,12 +3223,15 @@
    "a": "sinan234",
    "t": "Fix pathlib.Path.parents subscript inference for variable aliases",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 172,
    "created": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": [
@@ -3251,13 +3254,15 @@
    "a": "vetoul",
    "t": "Avoid exhausting the inference budget when unpacking large literal dictionaries",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "topic-performance"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 92,
    "created": "2026-12-21",
-   "updated": "2026-12-21",
-   "ci": "awaiting-approval",
+   "updated": "2026-12-22",
+   "ci": "green",
    "cifail": 0,
    "links": []
   },
@@ -3266,7 +3271,10 @@
    "a": "jedfoong",
    "t": "Isolate the Pydantic dataclass fallback test",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Maintenance",
+    "Skip news :mute:"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
    "size": 16,
@@ -3286,6 +3294,23 @@
      "pr": false
     }
    ]
+  },
+  {
+   "n": 3591,
+   "a": "Pierre-Sassoulas",
+   "t": "Narrow values through ``and`` when an operand is about another variable",
+   "draft": false,
+   "labels": [
+    "Enhancement ✨"
+   ],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "4.5.0",
+   "size": 109,
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
+   "ci": "running",
+   "cifail": 0,
+   "links": []
   }
  ]
 }

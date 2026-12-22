@@ -1,8 +1,8 @@
 {
  "snapshot": "2026-12-22",
  "owner": "Pierre-Sassoulas",
- "open_total": 303,
- "open_own": 24,
+ "open_total": 310,
+ "open_own": 27,
  "prs": [
   {
    "n": 5401,
@@ -3965,32 +3965,6 @@
    ]
   },
   {
-   "n": 11797,
-   "a": "PDGGK",
-   "t": "Fix undefined-all-variable false positive for a module level __getattr__",
-   "draft": false,
-   "size": 19,
-   "files": 3,
-   "created": "2026-11-09",
-   "updated": "2026-11-10",
-   "labels": [
-    "False Positive 🦟"
-   ],
-   "milestone": "",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "not-run",
-   "citot": 4,
-   "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
-   "links": [],
-   "lastcom": [
-    "-",
-    "-"
-   ]
-  },
-  {
    "n": 11800,
    "a": "chrikrah",
    "t": "Complete the list of dunder methods that cannot be async",
@@ -5056,7 +5030,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
+   "ci": "green",
    "citot": 6,
    "cifail": 0,
    "nrev": 0,
@@ -5088,7 +5062,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 4,
    "cifail": 0,
    "nrev": 0,
@@ -5156,7 +5130,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 5,
    "cifail": 0,
    "nrev": 0,
@@ -5189,7 +5163,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 5,
    "cifail": 0,
    "nrev": 0,
@@ -7135,7 +7109,7 @@
    "size": 65,
    "files": 4,
    "created": "2026-12-15",
-   "updated": "2026-12-16",
+   "updated": "2026-12-22",
    "labels": [
     "Bug :beetle:"
    ],
@@ -7737,38 +7711,6 @@
    "lastcom": [
     "hybridBangali",
     "2026-12-20"
-   ]
-  },
-  {
-   "n": 12075,
-   "a": "jackpenna7-lab",
-   "t": "Preserve parentheses in singleton-comparison and booleaness suggestions",
-   "draft": false,
-   "size": 67,
-   "files": 7,
-   "created": "2026-12-18",
-   "updated": "2026-12-21",
-   "labels": [
-    "Bug :beetle:"
-   ],
-   "milestone": "",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 44,
-   "cifail": 0,
-   "nrev": 1,
-   "mrev": [],
-   "links": [
-    [
-     12074,
-     "",
-     ""
-    ]
-   ],
-   "lastcom": [
-    "github-actions",
-    "2026-12-18"
    ]
   },
   {
@@ -8464,13 +8406,15 @@
    "size": 154,
    "files": 4,
    "created": "2026-12-21",
-   "updated": "2026-12-21",
-   "labels": [],
+   "updated": "2026-12-22",
+   "labels": [
+    "False Negative 🦋"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 4,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8488,13 +8432,16 @@
    "size": 154,
    "files": 5,
    "created": "2026-12-21",
-   "updated": "2026-12-21",
-   "labels": [],
+   "updated": "2026-12-22",
+   "labels": [
+    "Bug :beetle:",
+    "C: Pragma's"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 5,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8518,13 +8465,16 @@
    "size": 27,
    "files": 3,
    "created": "2026-12-21",
-   "updated": "2026-12-21",
-   "labels": [],
+   "updated": "2026-12-22",
+   "labels": [
+    "Enhancement ✨",
+    "Needs decision :lock:"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 5,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8548,13 +8498,15 @@
    "size": 34,
    "files": 4,
    "created": "2026-12-21",
-   "updated": "2026-12-21",
-   "labels": [],
+   "updated": "2026-12-22",
+   "labels": [
+    "Enhancement ✨"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 4,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8578,13 +8530,15 @@
    "size": 63,
    "files": 4,
    "created": "2026-12-21",
-   "updated": "2026-12-21",
-   "labels": [],
+   "updated": "2026-12-22",
+   "labels": [
+    "Enhancement ✨"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 2,
+   "citot": 3,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8608,13 +8562,16 @@
    "size": 41,
    "files": 7,
    "created": "2026-12-21",
-   "updated": "2026-12-21",
-   "labels": [],
+   "updated": "2026-12-22",
+   "labels": [
+    "Enhancement ✨",
+    "Needs decision :lock:"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 5,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8638,13 +8595,15 @@
    "size": 15,
    "files": 4,
    "created": "2026-12-21",
-   "updated": "2026-12-21",
-   "labels": [],
+   "updated": "2026-12-22",
+   "labels": [
+    "Bug :beetle:"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "green",
-   "citot": 50,
+   "citot": 52,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8662,13 +8621,16 @@
    "size": 38,
    "files": 2,
    "created": "2026-12-21",
-   "updated": "2026-12-21",
-   "labels": [],
+   "updated": "2026-12-22",
+   "labels": [
+    "Maintenance",
+    "Needs decision :lock:"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "failing",
-   "citot": 25,
+   "citot": 27,
    "cifail": 1,
    "nrev": 0,
    "mrev": [],
@@ -8686,13 +8648,15 @@
    "size": 37,
    "files": 4,
    "created": "2026-12-21",
-   "updated": "2026-12-21",
-   "labels": [],
+   "updated": "2026-12-22",
+   "labels": [
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 4,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8711,12 +8675,15 @@
    "files": 4,
    "created": "2026-12-22",
    "updated": "2026-12-22",
-   "labels": [],
+   "labels": [
+    "Bug :beetle:",
+    "pyreverse"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 2,
+   "citot": 4,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8735,12 +8702,14 @@
    "files": 4,
    "created": "2026-12-22",
    "updated": "2026-12-22",
-   "labels": [],
+   "labels": [
+    "False Negative 🦋"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 4,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8765,6 +8734,33 @@
    "files": 2,
    "created": "2026-12-22",
    "updated": "2026-12-22",
+   "labels": [
+    "tests",
+    "Skip news :mute:"
+   ],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 5,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12126,
+   "a": "sevenv1",
+   "t": "Limit a line-too-long disable after a comment to its own line",
+   "draft": false,
+   "size": 80,
+   "files": 5,
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
    "labels": [],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
@@ -8774,7 +8770,160 @@
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
+   "links": [
+    [
+     3367,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12127,
+   "a": "Pablo-aps",
+   "t": "Avoid unnecessary-dunder-call for descriptor methods",
+   "draft": false,
+   "size": 45,
+   "files": 4,
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
+   "labels": [
+    "False Positive 🦟",
+    "backport maintenance/4.2.x"
+   ],
+   "milestone": "4.2.2",
+   "rd": "APPROVED",
+   "merge": "MERGEABLE",
+   "ci": "green",
+   "citot": 44,
+   "cifail": 0,
+   "nrev": 2,
+   "mrev": [
+    "Pierre-Sassoulas"
+   ],
+   "links": [
+    [
+     8265,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "github-actions",
+    "2026-12-22"
+   ]
+  },
+  {
+   "n": 12128,
+   "a": "app/pylint-backport",
+   "t": "[Backport maintenance/4.2.x] Fix undefined-all-variable false positive for a module level __getattr__",
+   "draft": false,
+   "size": 19,
+   "files": 3,
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
+   "labels": [
+    "False Positive 🦟"
+   ],
+   "milestone": "4.2.2",
+   "rd": "APPROVED",
+   "merge": "MERGEABLE",
+   "ci": "green",
+   "citot": 22,
+   "cifail": 0,
+   "nrev": 1,
+   "mrev": [
+    "Pierre-Sassoulas"
+   ],
    "links": [],
+   "lastcom": [
+    "codspeed",
+    "2026-12-22"
+   ]
+  },
+  {
+   "n": 12129,
+   "a": "KassaSana",
+   "t": "Avoid suggesting nested any() or all() calls in for loops",
+   "draft": false,
+   "size": 40,
+   "files": 4,
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12130,
+   "a": "KassaSana",
+   "t": "Skip dataclass suggestions for dictionary entries unpacked as keyword arguments",
+   "draft": false,
+   "size": 40,
+   "files": 3,
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     10478,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12133,
+   "a": "Karunya-Py",
+   "t": "Exit with 32 for an unrecognized option in a config file",
+   "draft": false,
+   "size": 78,
+   "files": 7,
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     7170,
+     "",
+     ""
+    ]
+   ],
    "lastcom": [
     "-",
     "-"
@@ -9017,6 +9166,19 @@
    "state": "open",
    "state_reason": null,
    "title": "Branching mistake leading to unused variable: to be detected"
+  },
+  {
+   "comments": 9,
+   "labels": [
+    "False Positive 🦟",
+    "C: line-too-long",
+    "Needs PR"
+   ],
+   "number": 3367,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "Unexpected suppression of line-too-long messages"
   },
   {
    "comments": 0,
@@ -9542,6 +9704,18 @@
    "title": "False negative ``repeated-keyword`` for builtin functions"
   },
   {
+   "comments": 7,
+   "labels": [
+    "Bug :beetle:",
+    "Needs PR"
+   ],
+   "number": 7170,
+   "reactions": 1,
+   "state": "open",
+   "state_reason": null,
+   "title": "Option to regard invalid configuration as an error"
+  },
+  {
    "comments": 6,
    "labels": [
     "Bug :beetle:",
@@ -9964,6 +10138,18 @@
    "state": "open",
    "state_reason": null,
    "title": "Check for invocations of asyncio.create_task without assignment-of-the-result"
+  },
+  {
+   "comments": 10,
+   "labels": [
+    "False Positive 🦟",
+    "Needs PR"
+   ],
+   "number": 8265,
+   "reactions": 1,
+   "state": "open",
+   "state_reason": null,
+   "title": "False positive `C2801` `unnecessary-dunder-call` for descriptor binding `__get__`"
   },
   {
    "comments": 5,
@@ -11117,6 +11303,18 @@
    "title": "Using return value of a function that returns None is not always reported."
   },
   {
+   "comments": 0,
+   "labels": [
+    "Discussion 🤔",
+    "Optional Checkers"
+   ],
+   "number": 10478,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "false positive consider-using-namedtuple-or-dataclass"
+  },
+  {
    "comments": 2,
    "labels": [
     "Enhancement ✨",
@@ -11536,17 +11734,6 @@
    "state": "open",
    "state_reason": null,
    "title": "C0117 (unnecessary-negation) drops operand parentheses and changes expression semantics"
-  },
-  {
-   "comments": 0,
-   "labels": [
-    "Bug :beetle:"
-   ],
-   "number": 12074,
-   "reactions": 0,
-   "state": "open",
-   "state_reason": null,
-   "title": "singleton-comparison suggestion drops the parentheses around an operand"
   }
  ]
 }

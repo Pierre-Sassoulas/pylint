@@ -22023,15 +22023,6 @@
   "items": [],
   "commit": "bdf52ace2"
  },
- "12075": {
-  "date": "2026-12-18",
-  "added": 0,
-  "removed": 0,
-  "changed": 0,
-  "projects": {},
-  "items": [],
-  "commit": "81dc12fab"
- },
  "12076": {
   "date": "2026-12-18",
   "added": 0,
@@ -22871,5 +22862,125 @@
   "projects": {},
   "items": [],
   "commit": "1b0c7a05c"
+ },
+ "12127": {
+  "date": "2026-12-22",
+  "added": 0,
+  "removed": 6,
+  "changed": 0,
+  "projects": {
+   "astropy": {
+    "added": 0,
+    "removed": 4,
+    "changed": 0
+   },
+   "django": {
+    "added": 0,
+    "removed": 1,
+    "changed": 0
+   },
+   "home-assistant": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0
+   },
+   "pytest": {
+    "added": 0,
+    "removed": 1,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "astropy",
+    "removed",
+    "unnecessary-dunder-call",
+    "*Unnecessarily calls dunder method __set__. Use set method.*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "unnecessary-dunder-call",
+    "*Unnecessarily calls dunder method __set__. Use set method.*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "unnecessary-dunder-call",
+    "*Unnecessarily calls dunder method __set__. Use set method.*"
+   ],
+   [
+    "astropy",
+    "removed",
+    "unnecessary-dunder-call",
+    "*Unnecessarily calls dunder method __set__. Use set method.*"
+   ],
+   [
+    "django",
+    "removed",
+    "unnecessary-dunder-call",
+    "*Unnecessarily calls dunder method __get__. Use get method.*"
+   ],
+   [
+    "pytest",
+    "removed",
+    "unnecessary-dunder-call",
+    "*Unnecessarily calls dunder method __get__. Use get method.*"
+   ]
+  ],
+  "commit": "4d0ca060c"
+ },
+ "12131": {
+  "date": "2026-12-22",
+  "added": 0,
+  "removed": 2,
+  "changed": 0,
+  "projects": {
+   "ansible": {
+    "added": 0,
+    "removed": 1,
+    "changed": 0
+   },
+   "home-assistant": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0
+   },
+   "sentry": {
+    "added": 0,
+    "removed": 1,
+    "changed": 0
+   }
+  },
+  "items": [
+   [
+    "ansible",
+    "removed",
+    "consider-using-with",
+    "*Consider using 'with' for resource-allocating operations*"
+   ],
+   [
+    "sentry",
+    "removed",
+    "consider-using-with",
+    "*Consider using 'with' for resource-allocating operations*"
+   ]
+  ],
+  "commit": "2e01ef38d"
+ },
+ "12132": {
+  "date": "2026-12-22",
+  "added": 0,
+  "removed": 0,
+  "changed": 0,
+  "projects": {
+   "home-assistant": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0
+   }
+  },
+  "items": [],
+  "commit": "3680ace4e"
  }
 }
