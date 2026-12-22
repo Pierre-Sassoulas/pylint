@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-22",
+ "snapshot": "2026-12-23",
  "prs": [
   {
    "n": 2965,
@@ -3308,9 +3308,35 @@
    "size": 109,
    "created": "2026-12-22",
    "updated": "2026-12-22",
-   "ci": "running",
+   "ci": "green",
    "cifail": 0,
    "links": []
+  },
+  {
+   "n": 3592,
+   "a": "RaahilRussell",
+   "t": "Do not assert the base class for overridable factory class attributes",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 360,
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/astroid#3210",
+     "title": "Attribute assigned through an overridable factory class attribute infers to the base class (new no-member false positives in the pylint primer)",
+     "state": "open",
+     "labels": [
+      "Bug 🪳"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
   }
  ]
 }

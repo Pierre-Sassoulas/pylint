@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-22",
+ "snapshot": "2026-12-23",
  "owner": "Pierre-Sassoulas",
  "open_total": 310,
  "open_own": 27,
@@ -988,7 +988,7 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "not-run",
-   "citot": 2,
+   "citot": 0,
    "cifail": 0,
    "nrev": 2,
    "mrev": [
@@ -1346,7 +1346,7 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "not-run",
-   "citot": 5,
+   "citot": 3,
    "cifail": 0,
    "nrev": 1,
    "mrev": [],
@@ -2430,39 +2430,6 @@
    ]
   },
   {
-   "n": 11667,
-   "a": "summeriver13",
-   "t": "Fix function-redefined false positive in match cases",
-   "draft": false,
-   "size": 140,
-   "files": 4,
-   "created": "2026-10-15",
-   "updated": "2026-12-18",
-   "labels": [
-    "False Positive 🦟",
-    "Match case"
-   ],
-   "milestone": "",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 50,
-   "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
-   "links": [
-    [
-     7470,
-     "",
-     ""
-    ]
-   ],
-   "lastcom": [
-    "codspeed",
-    "2026-12-18"
-   ]
-  },
-  {
    "n": 11670,
    "a": "abdull-ah-med",
    "t": "Avoid shadowing warnings for equivalent module imports",
@@ -3173,39 +3140,6 @@
    "lastcom": [
     "-",
     "-"
-   ]
-  },
-  {
-   "n": 11735,
-   "a": "summeriver13",
-   "t": "Fix false positive for redefined-outer-name across modules",
-   "draft": false,
-   "size": 51,
-   "files": 5,
-   "created": "2026-10-24",
-   "updated": "2026-12-18",
-   "labels": [
-    "False Positive 🦟",
-    "multiprocessing"
-   ],
-   "milestone": "",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 43,
-   "cifail": 0,
-   "nrev": 0,
-   "mrev": [],
-   "links": [
-    [
-     8880,
-     "",
-     ""
-    ]
-   ],
-   "lastcom": [
-    "summeriver13",
-    "2026-12-18"
    ]
   },
   {
@@ -8276,7 +8210,7 @@
    "size": 35,
    "files": 3,
    "created": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "labels": [
     "False Positive 🦟",
     "Needs decision :lock:"
@@ -8297,8 +8231,8 @@
     ]
    ],
    "lastcom": [
-    "-",
-    "-"
+    "plalwani5",
+    "2026-12-22"
    ]
   },
   {
@@ -8761,12 +8695,15 @@
    "files": 5,
    "created": "2026-12-22",
    "updated": "2026-12-22",
-   "labels": [],
+   "labels": [
+    "False Negative 🦋",
+    "C: Pragma's"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 5,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8854,12 +8791,14 @@
    "files": 4,
    "created": "2026-12-22",
    "updated": "2026-12-22",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 2,
+   "citot": 3,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8878,12 +8817,14 @@
    "files": 3,
    "created": "2026-12-22",
    "updated": "2026-12-22",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 2,
+   "citot": 3,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8908,12 +8849,15 @@
    "files": 7,
    "created": "2026-12-22",
    "updated": "2026-12-22",
-   "labels": [],
+   "labels": [
+    "Enhancement ✨",
+    "Needs decision :lock:"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 5,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8924,6 +8868,60 @@
      ""
     ]
    ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12136,
+   "a": "ewwhardik",
+   "t": "Preserve operand parentheses in singleton-comparison and implicit-booleaness suggestions",
+   "draft": false,
+   "size": 153,
+   "files": 10,
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     12074,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12137,
+   "a": "RaahilRussell",
+   "t": "Fix a false positive for consider-swap-variables when the temporary is read later",
+   "draft": false,
+   "size": 41,
+   "files": 4,
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
    "lastcom": [
     "-",
     "-"
@@ -9818,19 +9816,6 @@
    "title": "False negative: expected undefined-variable when deleted variable used"
   },
   {
-   "comments": 2,
-   "labels": [
-    "Control flow",
-    "False Positive 🦟",
-    "Match case"
-   ],
-   "number": 7470,
-   "reactions": 1,
-   "state": "open",
-   "state_reason": null,
-   "title": "False positive with match/case for `function-redefined`"
-  },
-  {
    "comments": 6,
    "labels": [
     "Enhancement ✨",
@@ -10401,18 +10386,6 @@
    "state": "open",
    "state_reason": null,
    "title": "Issues with `invalid-name`"
-  },
-  {
-   "comments": 1,
-   "labels": [
-    "multiprocessing",
-    "Needs PR"
-   ],
-   "number": 8880,
-   "reactions": 0,
-   "state": "open",
-   "state_reason": null,
-   "title": "Redefined outer name not detected across modules when parallelization used"
   },
   {
    "comments": 2,
@@ -11734,6 +11707,17 @@
    "state": "open",
    "state_reason": null,
    "title": "C0117 (unnecessary-negation) drops operand parentheses and changes expression semantics"
+  },
+  {
+   "comments": 0,
+   "labels": [
+    "Bug :beetle:"
+   ],
+   "number": 12074,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "singleton-comparison suggestion drops the parentheses around an operand"
   }
  ]
 }
