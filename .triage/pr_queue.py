@@ -240,13 +240,6 @@ V = {
         "New by chrikrah: regression in 4.2.0 (since 11744, Run splits at the first --): pyreverse crashes when -- separates its options from the modules. pyreverse/main.py +26/-1, test, fragment 7003.bugfix. Diff read 18 December: clean, ASCII only, no CI or config files. Runs held. Runs approved 18 December.",
         "Review (crash regression, backport 4.2.x).",
     ),
-    11735: (
-        "review",
-        "green",
-        "confirmed",
-        "51 lines by summeriver13 for issue 8880 (FP, 0 reactions): <code>redefined-outer-name</code> in <code>demo.py</code> pointing at <code>demo.x = ...</code> in another linted file, only with <code>-j 1</code>. astroid puts that <code>AssignAttr</code> in <code>demo</code>'s locals; the fix keeps only definitions whose root is the module itself. Test fails on main, passes with the PR. Force-pushed 25 October: full CI and codecov green, primer no effect. summeriver13 asks for review 18 December: serial and parallel runs now agree.",
-        "Review.",
-    ),
     11654: (
         "review",
         "green",
@@ -1324,13 +1317,6 @@ V = {
         "duplicate",
         "49 lines by summeriver13 for issue 11734 (FP): <code>undefined-variable</code> on <code>def clone(self) -&gt; Local</code> in a class local to a function, with deferred annotations. Back after the account deletion. Same bug as 8145: #11694 (agustin18, green, in your review) fixes it in the guard this PR names as the root cause, and passes this PR's whole test file. #11759 is a third copy.",
         "Merge #11694, then close this and #11759 as duplicates.",
-    ),
-    11667: (
-        "review",
-        "ready",
-        "confirmed",
-        "New, 142 lines by summeriver13 for issue 7470 (FP, 1 reaction, re-confirmed by a user on 14 October): <code>function-redefined</code> for a function defined in two <code>case</code> branches of one <code>match</code>. Run released 22 October: green, primer clean.",
-        "Review.",
     ),
     11666: (
         "review",
