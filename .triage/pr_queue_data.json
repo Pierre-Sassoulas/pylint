@@ -1,7 +1,7 @@
 {
- "snapshot": "2026-12-21",
+ "snapshot": "2026-12-22",
  "owner": "Pierre-Sassoulas",
- "open_total": 292,
+ "open_total": 303,
  "open_own": 24,
  "prs": [
   {
@@ -498,7 +498,7 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "CONFLICTING",
    "ci": "not-run",
-   "citot": 1,
+   "citot": 0,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -760,7 +760,7 @@
    "milestone": "4.3.0",
    "rd": "CHANGES_REQUESTED",
    "merge": "CONFLICTING",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 2,
    "cifail": 0,
    "nrev": 4,
@@ -3753,9 +3753,9 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
+   "ci": "failing",
    "citot": 47,
-   "cifail": 0,
+   "cifail": 1,
    "nrev": 0,
    "mrev": [],
    "links": [
@@ -4591,7 +4591,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 2,
    "cifail": 0,
    "nrev": 0,
@@ -4783,7 +4783,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 5,
    "cifail": 0,
    "nrev": 0,
@@ -4816,7 +4816,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 5,
    "cifail": 0,
    "nrev": 0,
@@ -4842,7 +4842,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 4,
    "cifail": 0,
    "nrev": 0,
@@ -4869,7 +4869,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 5,
    "cifail": 0,
    "nrev": 0,
@@ -4896,7 +4896,7 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 5,
    "cifail": 0,
    "nrev": 0,
@@ -4923,7 +4923,7 @@
    "milestone": "4.3.0",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "awaiting-approval",
+   "ci": "not-run",
    "citot": 4,
    "cifail": 0,
    "nrev": 2,
@@ -7017,7 +7017,7 @@
    "size": 79,
    "files": 4,
    "created": "2026-12-15",
-   "updated": "2026-12-18",
+   "updated": "2026-12-21",
    "labels": [
     "False Positive 🦟",
     "C: used-before-assignment"
@@ -7025,15 +7025,15 @@
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "failing",
-   "citot": 41,
-   "cifail": 3,
+   "ci": "green",
+   "citot": 47,
+   "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [],
    "lastcom": [
     "github-actions",
-    "2026-12-15"
+    "2026-12-21"
    ]
   },
   {
@@ -7044,7 +7044,7 @@
    "size": 45,
    "files": 5,
    "created": "2026-12-15",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "labels": [
     "Bug :beetle:",
     "Regression"
@@ -7053,14 +7053,14 @@
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "green",
-   "citot": 35,
+   "citot": 41,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
    "links": [],
    "lastcom": [
-    "aksbhaskar",
-    "2026-12-20"
+    "codecov",
+    "2026-12-21"
    ]
   },
   {
@@ -7369,32 +7369,6 @@
    "links": [],
    "lastcom": [
     "codecov",
-    "2026-12-18"
-   ]
-  },
-  {
-   "n": 12060,
-   "a": "ano543",
-   "t": "Preserve the sign of padded negative infinity in consider-math-not-float",
-   "draft": true,
-   "size": 8,
-   "files": 4,
-   "created": "2026-12-17",
-   "updated": "2026-12-19",
-   "labels": [
-    "Bug :beetle:"
-   ],
-   "milestone": "",
-   "rd": "REVIEW_REQUIRED",
-   "merge": "MERGEABLE",
-   "ci": "green",
-   "citot": 48,
-   "cifail": 0,
-   "nrev": 1,
-   "mrev": [],
-   "links": [],
-   "lastcom": [
-    "github-actions",
     "2026-12-18"
    ]
   },
@@ -8045,13 +8019,16 @@
    "size": 132,
    "files": 4,
    "created": "2026-12-20",
-   "updated": "2026-12-20",
-   "labels": [],
+   "updated": "2026-12-21",
+   "labels": [
+    "False Negative 🦋",
+    "C: used-before-assignment"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 5,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8075,13 +8052,15 @@
    "size": 66,
    "files": 4,
    "created": "2026-12-20",
-   "updated": "2026-12-20",
-   "labels": [],
+   "updated": "2026-12-21",
+   "labels": [
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 4,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8105,13 +8084,16 @@
    "size": 44,
    "files": 3,
    "created": "2026-12-20",
-   "updated": "2026-12-20",
-   "labels": [],
+   "updated": "2026-12-21",
+   "labels": [
+    "False Positive 🦟",
+    "False Negative 🦋"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 2,
+   "citot": 4,
    "cifail": 0,
    "nrev": 1,
    "mrev": [],
@@ -8132,18 +8114,20 @@
    "a": "aaditaggarwal26",
    "t": "Emit redefined-outer-name when a dummy name shadows an import",
    "draft": false,
-   "size": 56,
-   "files": 4,
+   "size": 74,
+   "files": 7,
    "created": "2026-12-20",
-   "updated": "2026-12-20",
-   "labels": [],
+   "updated": "2026-12-22",
+   "labels": [
+    "False Negative 🦋"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 2,
    "cifail": 0,
-   "nrev": 0,
+   "nrev": 1,
    "mrev": [],
    "links": [
     [
@@ -8166,18 +8150,21 @@
    "files": 4,
    "created": "2026-12-21",
    "updated": "2026-12-21",
-   "labels": [],
+   "labels": [
+    "False Negative 🦋",
+    "C: used-before-assignment"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
-   "ci": "running",
-   "citot": 44,
+   "ci": "failing",
+   "citot": 47,
    "cifail": 1,
    "nrev": 0,
    "mrev": [],
    "links": [],
    "lastcom": [
-    "github-actions",
+    "codspeed",
     "2026-12-21"
    ]
   },
@@ -8190,12 +8177,16 @@
    "files": 4,
    "created": "2026-12-21",
    "updated": "2026-12-21",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟",
+    "C: used-before-assignment",
+    "C: undefined-variable"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 6,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8220,12 +8211,15 @@
    "files": 4,
    "created": "2026-12-21",
    "updated": "2026-12-21",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟",
+    "dataclasses"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 5,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8250,12 +8244,15 @@
    "files": 9,
    "created": "2026-12-21",
    "updated": "2026-12-21",
-   "labels": [],
+   "labels": [
+    "False Negative 🦋",
+    "C: used-before-assignment"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 2,
+   "citot": 4,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8280,12 +8277,14 @@
    "files": 4,
    "created": "2026-12-21",
    "updated": "2026-12-21",
-   "labels": [],
+   "labels": [
+    "Bug :beetle:"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 2,
+   "citot": 3,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8304,12 +8303,14 @@
    "files": 3,
    "created": "2026-12-21",
    "updated": "2026-12-21",
-   "labels": [],
+   "labels": [
+    "Bug :beetle:"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 2,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8321,8 +8322,8 @@
     ]
    ],
    "lastcom": [
-    "-",
-    "-"
+    "codspeed",
+    "2026-12-21"
    ]
   },
   {
@@ -8330,16 +8331,19 @@
    "a": "plalwani5",
    "t": "Accept inferred string instances in environment variable checks",
    "draft": false,
-   "size": 33,
+   "size": 35,
    "files": 3,
    "created": "2026-12-21",
    "updated": "2026-12-21",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟",
+    "Needs decision :lock:"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 2,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8360,16 +8364,19 @@
    "a": "plalwani5",
    "t": "Skip augmented assignment suggestions for percent formatting",
    "draft": false,
-   "size": 26,
+   "size": 28,
    "files": 3,
    "created": "2026-12-21",
    "updated": "2026-12-21",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟",
+    "Needs decision :lock:"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 2,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8390,16 +8397,18 @@
    "a": "plalwani5",
    "t": "Recognize enter_context on caller-supplied stacks",
    "draft": false,
-   "size": 29,
+   "size": 31,
    "files": 4,
    "created": "2026-12-21",
    "updated": "2026-12-21",
-   "labels": [],
+   "labels": [
+    "False Positive 🦟"
+   ],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
    "merge": "MERGEABLE",
    "ci": "awaiting-approval",
-   "citot": 3,
+   "citot": 2,
    "cifail": 0,
    "nrev": 0,
    "mrev": [],
@@ -8424,6 +8433,62 @@
    "files": 4,
    "created": "2026-12-21",
    "updated": "2026-12-21",
+   "labels": [
+    "Bug :beetle:"
+   ],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 4,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     2145,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12112,
+   "a": "mayoka0",
+   "t": "Check too-many-function-args on namedtuple and NamedTuple calls",
+   "draft": false,
+   "size": 154,
+   "files": 4,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12113,
+   "a": "mayoka0",
+   "t": "Keep function header disable pragmas scoped to the header",
+   "draft": false,
+   "size": 154,
+   "files": 5,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
    "labels": [],
    "milestone": "",
    "rd": "REVIEW_REQUIRED",
@@ -8435,11 +8500,281 @@
    "mrev": [],
    "links": [
     [
-     2145,
+     3888,
      "",
      ""
     ]
    ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12114,
+   "a": "k9ddo",
+   "t": "Return non-zero exit code for unknown-option-value",
+   "draft": false,
+   "size": 27,
+   "files": 3,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     8457,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12115,
+   "a": "k9ddo",
+   "t": "Suggest intermediate variables for multiline f-string conversions",
+   "draft": false,
+   "size": 34,
+   "files": 4,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     5391,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12116,
+   "a": "k9ddo",
+   "t": "Extend consider-using-f-string to string concatenations",
+   "draft": false,
+   "size": 63,
+   "files": 4,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     8969,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "codspeed",
+    "2026-12-21"
+   ]
+  },
+  {
+   "n": 12117,
+   "a": "k9ddo",
+   "t": "Detect constant boolean assignments with unreachable operands",
+   "draft": false,
+   "size": 41,
+   "files": 7,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     3215,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12118,
+   "a": "parabol123654",
+   "t": "Fix literal-comparison naming the wrong operator",
+   "draft": false,
+   "size": 15,
+   "files": 4,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "green",
+   "citot": 50,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "codspeed",
+    "2026-12-21"
+   ]
+  },
+  {
+   "n": 12119,
+   "a": "sandrobonazzola",
+   "t": "Update LICENSE to latest release",
+   "draft": false,
+   "size": 38,
+   "files": 2,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "failing",
+   "citot": 25,
+   "cifail": 1,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "codecov",
+    "2026-12-21"
+   ]
+  },
+  {
+   "n": 12120,
+   "a": "arturict",
+   "t": "Fix unnecessary-dunder-call false positive on type(obj) and obj.__class__",
+   "draft": false,
+   "size": 37,
+   "files": 4,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12123,
+   "a": "amalsaidov",
+   "t": "Fix pyreverse showing quoted annotations as ``str``",
+   "draft": false,
+   "size": 54,
+   "files": 4,
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 2,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12124,
+   "a": "n0-0ne-0",
+   "t": "Fix false negative: `assignment-from-no-return`/`assignment-from-none` not reported for calls in `not` expressions",
+   "draft": false,
+   "size": 64,
+   "files": 4,
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [
+    [
+     10476,
+     "",
+     ""
+    ]
+   ],
+   "lastcom": [
+    "-",
+    "-"
+   ]
+  },
+  {
+   "n": 12125,
+   "a": "TaylorFourier",
+   "t": "Test W1114 when a dataclass overrides its first inherited field",
+   "draft": false,
+   "size": 24,
+   "files": 2,
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
+   "labels": [],
+   "milestone": "",
+   "rd": "REVIEW_REQUIRED",
+   "merge": "MERGEABLE",
+   "ci": "awaiting-approval",
+   "citot": 3,
+   "cifail": 0,
+   "nrev": 0,
+   "mrev": [],
+   "links": [],
    "lastcom": [
     "-",
     "-"
@@ -8659,6 +8994,18 @@
    "title": "[Checker] Unnecessary encoding specification (PEP 263, 3120)"
   },
   {
+   "comments": 2,
+   "labels": [
+    "False Negative 🦋",
+    "Needs PR"
+   ],
+   "number": 3215,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "False negative when a non-trivial assignment always evaluates to True"
+  },
+  {
    "comments": 4,
    "labels": [
     "Enhancement ✨",
@@ -8791,6 +9138,20 @@
    "state": "open",
    "state_reason": "reopened",
    "title": "f-string-without-interpolation false negative (concatenation)"
+  },
+  {
+   "comments": 1,
+   "labels": [
+    "Bug :beetle:",
+    "Configuration",
+    "Minor 💅",
+    "C: Pragma's"
+   ],
+   "number": 3888,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "Block level disable comments depend on function formatting"
   },
   {
    "comments": 0,
@@ -8945,6 +9306,18 @@
    "state": "open",
    "state_reason": null,
    "title": "False positive ``subprocess-run-check`` when passing check = True by kwargs"
+  },
+  {
+   "comments": 11,
+   "labels": [
+    "Enhancement ✨",
+    "Needs PR"
+   ],
+   "number": 5391,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "``consider-using-f-string``'s message needs to hint at the possible solution"
   },
   {
    "comments": 13,
@@ -9680,6 +10053,19 @@
    "title": "Allow setting PYLINT_HOME via pyproject.toml"
   },
   {
+   "comments": 4,
+   "labels": [
+    "Enhancement ✨",
+    "Needs PR",
+    "Breaking changes 🦤"
+   ],
+   "number": 8457,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "unknown-option-value should result in non-zero exit code"
+  },
+  {
    "comments": 7,
    "labels": [
     "Configuration",
@@ -9889,6 +10275,18 @@
    "state": "open",
    "state_reason": null,
    "title": "W1404:  implicit-str-concat is not working with f strings  "
+  },
+  {
+   "comments": 0,
+   "labels": [
+    "False Negative 🦋",
+    "Needs PR"
+   ],
+   "number": 8969,
+   "reactions": 2,
+   "state": "open",
+   "state_reason": null,
+   "title": "Extend consider-using-f-string to string concatenations"
   },
   {
    "comments": 0,
@@ -10702,6 +11100,21 @@
    "state": "open",
    "state_reason": null,
    "title": "W1404: implicit-str-concat does not work for single-argument function calls"
+  },
+  {
+   "comments": 6,
+   "labels": [
+    "Help wanted 🙏",
+    "Good first issue",
+    "False Negative 🦋",
+    "Hacktoberfest",
+    "Needs specification :closed_lock_with_key:"
+   ],
+   "number": 10476,
+   "reactions": 0,
+   "state": "open",
+   "state_reason": null,
+   "title": "Using return value of a function that returns None is not always reported."
   },
   {
    "comments": 2,

@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-21",
+ "snapshot": "2026-12-22",
  "prs": [
   {
    "n": 2965,
@@ -323,9 +323,9 @@
    "milestone": "4.5.0",
    "size": 662,
    "created": "2026-08-08",
-   "updated": "2026-12-01",
-   "ci": "awaiting-approval",
-   "cifail": 0,
+   "updated": "2026-12-21",
+   "ci": "failing",
+   "cifail": 7,
    "links": [
     {
      "ref": "pylint-dev/pylint#10994",
@@ -1056,15 +1056,15 @@
    "n": 3392,
    "a": "Pierre-Sassoulas",
    "t": "Take the len constraints into account during inference",
-   "draft": true,
+   "draft": false,
    "labels": [
     "Enhancement ✨"
    ],
    "rd": "REVIEW_REQUIRED",
-   "milestone": "",
-   "size": 215,
+   "milestone": "4.5.0",
+   "size": 393,
    "created": "2026-10-13",
-   "updated": "2026-10-22",
+   "updated": "2026-12-21",
    "ci": "green",
    "cifail": 0,
    "links": [
@@ -2779,7 +2779,7 @@
    "milestone": "",
    "size": 202,
    "created": "2026-12-14",
-   "updated": "2026-12-15",
+   "updated": "2026-12-21",
    "ci": "green",
    "cifail": 0,
    "links": [
@@ -2858,9 +2858,9 @@
    "milestone": "",
    "size": 145,
    "created": "2026-12-15",
-   "updated": "2026-12-18",
-   "ci": "failing",
-   "cifail": 1,
+   "updated": "2026-12-21",
+   "ci": "green",
+   "cifail": 0,
    "links": [
     {
      "ref": "pylint-dev/pylint#3339",
@@ -3154,10 +3154,13 @@
    "a": "plalwani5",
    "t": "Preserve the explicit default when inferring dict.fromkeys",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 17,
+   "size": 19,
    "created": "2026-12-21",
    "updated": "2026-12-21",
    "ci": "awaiting-approval",
@@ -3169,10 +3172,13 @@
    "a": "plalwani5",
    "t": "Treat the single argument of slice as the stop bound",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 7,
+   "size": 9,
    "created": "2026-12-21",
    "updated": "2026-12-21",
    "ci": "awaiting-approval",
@@ -3184,15 +3190,102 @@
    "a": "plalwani5",
    "t": "Preserve unique keys when inferring lists and tuples from dictionaries",
    "draft": false,
-   "labels": [],
+   "labels": [
+    "Bug 🪳",
+    "Brain 🧠"
+   ],
    "rd": "REVIEW_REQUIRED",
    "milestone": "",
-   "size": 22,
+   "size": 24,
    "created": "2026-12-21",
    "updated": "2026-12-21",
    "ci": "awaiting-approval",
    "cifail": 0,
    "links": []
+  },
+  {
+   "n": 3583,
+   "a": "vinod-codes",
+   "t": "Fix f-string inference leaking the astroid node repr for non-constant values",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 93,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "ci": "green",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3585,
+   "a": "sinan234",
+   "t": "Fix pathlib.Path.parents subscript inference for variable aliases",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 172,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/astroid#2864",
+     "title": "pathlib.Path.parents brain doesn't handle when parents is assigned to a variable",
+     "state": "open",
+     "labels": [
+      "Bug 🪳",
+      "Brain 🧠",
+      "Needs PR"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
+  },
+  {
+   "n": 3587,
+   "a": "vetoul",
+   "t": "Avoid exhausting the inference budget when unpacking large literal dictionaries",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 92,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": []
+  },
+  {
+   "n": 3588,
+   "a": "jedfoong",
+   "t": "Isolate the Pydantic dataclass fallback test",
+   "draft": false,
+   "labels": [],
+   "rd": "REVIEW_REQUIRED",
+   "milestone": "",
+   "size": 16,
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
+   "ci": "awaiting-approval",
+   "cifail": 0,
+   "links": [
+    {
+     "ref": "pylint-dev/astroid#2392",
+     "title": "test_pydantic_field failes",
+     "state": "open",
+     "labels": [
+      "Needs investigation 🔬"
+     ],
+     "reactions": 0,
+     "pr": false
+    }
+   ]
   }
  ]
 }
