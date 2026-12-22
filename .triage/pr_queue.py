@@ -86,6 +86,20 @@ V = {
         "Wait for the author to apply DudeNr33's suggestion.",
     ),
     # ---- review now -------------------------------------------------------
+    12137: (
+        "review",
+        "FP",
+        "fp",
+        "consider-swap-variables no longer fires when the temporary is read after the swap",
+        "AI review",
+    ),
+    12136: (
+        "review",
+        "suggestion text",
+        "bug",
+        "Keeps parentheses around lower-precedence operands in singleton-comparison and implicit-booleaness suggestions (#12074)",
+        "AI review",
+    ),
     12130: (
         "review",
         "new",
