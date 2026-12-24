@@ -354,11 +354,8 @@ class ComparisonChecker(_BasicChecker):
                     inferred = inferred._proxied
             if not isinstance(inferred, nodes.FunctionDef):
                 continue
-            # Ignore callables that raise, as well as typing constants
-            # implemented as functions (that raise via their decorator)
-            if "typing._SpecialForm" not in inferred.decoratornames() and not any(
-                isinstance(x, nodes.Raise) for x in inferred.body
-            ):
+            # Ignore callables that raise
+            if not any(isinstance(x, nodes.Raise) for x in inferred.body):
                 number_of_bare_callables += 1
         if number_of_bare_callables == 1:
             self.add_message("comparison-with-callable", node=node)

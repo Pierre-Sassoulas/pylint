@@ -2222,12 +2222,13 @@ accessed. Python regular expressions are accepted.",
 
         If we are running under a Python 3.10+ runtime but configured for
         pre-3.10 compatibility then Astroid will have inferred the
-        existence of __or__ / __ror__ on builtins.type, but these aren't
-        available in the configured version of Python.
+        existence of __or__ / __ror__ on builtins.type and on the special
+        forms of typing, but these aren't available in the configured version
+        of Python.
         """
         is_py310_builtin = all(
             isinstance(attr, (nodes.FunctionDef, astroid.BoundMethod))
-            and attr.parent.qname() == "builtins.type"
+            and attr.parent.qname() in {"builtins.type", "typing._SpecialForm"}
             for attr in attrs
         )
         return not is_py310_builtin or self._py310_plus
@@ -2390,13 +2391,8 @@ accessed. Python regular expressions are accepted.",
         if inferred is None or isinstance(inferred, util.UninferableBase):
             return
 
-        if getattr(inferred, "decorators", None):
-            first_decorator = astroid.util.safe_infer(inferred.decorators.nodes[0])
-            if isinstance(first_decorator, nodes.ClassDef):
-                inferred = first_decorator.instantiate_class()
-            else:
-                return  # It would be better to handle function
-                # decorators, but let's start slow.
+        if isinstance(inferred, nodes.ClassDef) and inferred.decorators:
+            return  # astroid does not apply the decorators of a class.
 
         if (
             supported_protocol

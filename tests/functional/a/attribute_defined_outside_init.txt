@@ -9,3 +9,4 @@ attribute-defined-outside-init:269:8:269:18:ClassicPropertySetter.unrelated:Attr
 attribute-defined-outside-init:317:12:317:22:NestedAttributeAssignment.build._apply:Attribute 'extra' defined outside __init__:UNDEFINED
 attribute-defined-outside-init:349:8:349:23:EnumChild.later:Attribute 'later_attr' defined outside __init__:UNDEFINED
 attribute-defined-outside-init:358:8:358:19:ChildOfUninferableHookMeta.start:Attribute '_value' defined outside __init__:UNDEFINED
+attribute-defined-outside-init:396:8:396:17:Fruit.set_size:Attribute 'size' defined outside __init__:UNDEFINED

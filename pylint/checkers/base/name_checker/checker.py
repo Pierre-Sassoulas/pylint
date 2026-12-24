@@ -17,7 +17,7 @@ from re import Pattern
 from typing import TYPE_CHECKING
 
 import astroid
-from astroid import bases, nodes, util
+from astroid import bases, nodes, objects, util
 from astroid.typing import InferenceResult
 
 from pylint import constants, interfaces
@@ -548,7 +548,8 @@ class NameChecker(_BasicChecker):
                 elif (
                     not (redefines_import := _redefines_import(node))
                     and not isinstance(
-                        inferred_assign_type, (nodes.FunctionDef, nodes.Lambda)
+                        inferred_assign_type,
+                        (nodes.FunctionDef, nodes.Lambda, objects.SpecialForm),
                     )
                     and not utils.is_reassigned_before_or_after_current(node, node.name)
                     and not utils.get_node_first_ancestor_of_type(
@@ -668,7 +669,7 @@ class NameChecker(_BasicChecker):
             if inferred_assign_type._proxied.name == "TypedDict":
                 return True
         if (
-            isinstance(inferred_assign_type, nodes.FunctionDef)
+            isinstance(inferred_assign_type, objects.SpecialForm)
             and inferred_assign_type.qname() == "typing.Annotated"
         ):
             return True
@@ -790,6 +791,8 @@ class NameChecker(_BasicChecker):
                 # or as a type annotation. We only want to check the former.
                 assert node is not None
                 return not isinstance(node.parent, nodes.AnnAssign)
+        elif isinstance(inferred, objects.SpecialForm):
+            return bool(inferred.qname() == "typing.TypeAlias")
         elif isinstance(inferred, bases.Instance):
             # A 'type' statement or a 'TypeAliasType()' call. Used as an
             # annotation, it is the type of a variable, not a new type alias.
@@ -799,11 +802,6 @@ class NameChecker(_BasicChecker):
                     isinstance(node.parent, nodes.AnnAssign)
                     and node.parent.annotation is node
                 )
-        elif isinstance(inferred, nodes.FunctionDef):
-            # TODO: when py3.12 is minimum, remove this condition
-            # TypeAlias became a class in python 3.12
-            if inferred.qname() == "typing.TypeAlias":
-                return True
         return False
 
     def _check_typevar(self, name: str, node: nodes.AssignName) -> None:

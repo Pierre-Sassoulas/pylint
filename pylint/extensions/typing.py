@@ -360,7 +360,9 @@ class TypingChecker(BaseChecker):
         inferred = safe_infer(node)
         if not (
             (
-                isinstance(inferred, (nodes.FunctionDef, nodes.ClassDef))
+                isinstance(
+                    inferred, (nodes.FunctionDef, nodes.ClassDef, bases.Instance)
+                )
                 and inferred.qname() in {"typing.Optional", "typing.Union"}
             )
             or (
@@ -487,18 +489,13 @@ class TypingChecker(BaseChecker):
 
         for inferred in node.infer():
             # To deal with typing_extensions, don't use safe_infer
-            if (
-                (
-                    isinstance(inferred, (nodes.FunctionDef, nodes.ClassDef))
-                    and inferred.qname() in TYPING_NORETURN
-                )
-                # In Python 3.7 - 3.8, NoReturn is alias of '_SpecialForm'
-                or (
-                    isinstance(inferred, bases.BaseInstance)
-                    and isinstance(inferred._proxied, nodes.ClassDef)
-                    and inferred._proxied.qname() == "typing._SpecialForm"
-                )
-            ):
+            if isinstance(
+                inferred, (nodes.FunctionDef, nodes.ClassDef, bases.BaseInstance)
+            ) and inferred.qname() in {
+                *TYPING_NORETURN,
+                # A form created without a function has no name of its own.
+                "typing._SpecialForm",
+            }:
                 self.add_message("broken-noreturn", node=node, confidence=INFERENCE)
                 break
 
@@ -542,7 +539,9 @@ class TypingChecker(BaseChecker):
         inferred_parent = safe_infer(parent_subscript.value)
         if not (
             (
-                isinstance(inferred_parent, (nodes.FunctionDef, nodes.ClassDef))
+                isinstance(
+                    inferred_parent, (nodes.FunctionDef, nodes.ClassDef, bases.Instance)
+                )
                 and inferred_parent.qname() in {"typing.Optional", "typing.Union"}
             )
             or (

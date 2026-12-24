@@ -522,6 +522,13 @@ def _called_in_methods(
                     bound = next(call.func.infer())
                 except (astroid.InferenceError, StopIteration):
                     continue
+                if isinstance(bound, util.UninferableBase):
+                    # A method with an unknown decorator: rely on its name.
+                    match call.func:
+                        case nodes.Attribute(expr=nodes.Name(name="self"), attrname=n):
+                            if n == func.name:
+                                return True
+                    continue
                 if not isinstance(bound, astroid.BoundMethod):
                     continue
                 func_obj = bound._proxied

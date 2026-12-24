@@ -61,6 +61,8 @@ except PackageNotFoundError:
 
 from typing import Annotated
 IntWithAnnotation = Annotated[int, "anything"]
+from typing import Optional
+maybe = Optional
 
 
 # Regression test for #10719: module-level constants should not be incorrectly

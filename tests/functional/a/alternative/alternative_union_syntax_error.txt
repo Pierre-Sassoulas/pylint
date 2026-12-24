@@ -22,3 +22,4 @@ unsupported-binary-operation:88:12:88:21:CustomDataClass2:unsupported operand ty
 unsupported-binary-operation:92:12:92:21:CustomDataClass3:unsupported operand type(s) for |:INFERENCE
 unsupported-binary-operation:97:12:97:21:CustomDataClass4:unsupported operand type(s) for |:INFERENCE
 unsupported-binary-operation:119:31:119:61::unsupported operand type(s) for |:INFERENCE
+unsupported-binary-operation:140:8:140:30::unsupported operand type(s) for |:INFERENCE

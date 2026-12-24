@@ -72,7 +72,7 @@ class Foo:
     def method(self):  # E0202
         return self._baz
 
-    @method.setter
+    @method.setter  # [no-member]
     def method(self, value):
         self._baz = value
 

@@ -377,3 +377,20 @@ class PlainHookBase:
 class InheritedHookWithUninferableMeta(PlainHookBase, metaclass=UninferableHookMeta):
     def _init(self):
         self._value = 1
+
+
+class Fruit:
+    """The unknown decorator does not hide that ``__init__`` calls the method."""
+
+    def __init__(self, price):
+        self.set_color()
+        price.set_size()
+        price.unknown()()
+
+    @unknown_decorator  # pylint: disable=undefined-variable
+    def set_color(self):
+        self.color = "red"
+
+    @unknown_decorator  # pylint: disable=undefined-variable
+    def set_size(self):
+        self.size = 3  # [attribute-defined-outside-init]

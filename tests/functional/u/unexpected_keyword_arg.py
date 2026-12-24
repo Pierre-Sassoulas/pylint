@@ -93,7 +93,7 @@ def crash_test():
     pass
 
 
-crash_test(internal_arg=2)  # [unexpected-keyword-arg]
+crash_test(internal_arg=2)  # [not-callable]
 
 
 # Test that we don't emit a false positive for uninferable decorators
@@ -115,7 +115,7 @@ def test_no_return():
     pass
 
 
-test_no_return(internal_arg=2)  # [unexpected-keyword-arg]
+test_no_return(internal_arg=2)  # [not-callable]
 
 # Test that we don't crash when infer_call_result raises InferenceError
 @callable
@@ -123,7 +123,7 @@ def test_callable_decorator():
     pass
 
 
-test_callable_decorator(a=lambda: None)  # [unexpected-keyword-arg]
+test_callable_decorator(a=lambda: None)
 
 def ambiguous_func1(arg1):
     print(arg1)
@@ -274,7 +274,7 @@ def decorated_by_no_param_decorator(junk=None):
     print(junk)
 
 
-decorated_by_no_param_decorator(internal_arg=2)  # [unexpected-keyword-arg]
+decorated_by_no_param_decorator(internal_arg=2)  # [not-callable]
 
 
 # pylint: disable-next=undefined-variable
@@ -301,7 +301,7 @@ def decorated_by_pass_through_or_none(junk=None):
     print(junk)
 
 
-decorated_by_pass_through_or_none(internal_arg=2)  # [unexpected-keyword-arg]
+decorated_by_pass_through_or_none(internal_arg=2)
 
 
 def uninferable_or_non_param_decorator(func):
@@ -315,4 +315,4 @@ def decorated_by_uninferable_or_non_param(junk=None):
     print(junk)
 
 
-decorated_by_uninferable_or_non_param(internal_arg=2)  # [unexpected-keyword-arg]
+decorated_by_uninferable_or_non_param(internal_arg=2)

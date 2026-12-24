@@ -3051,18 +3051,12 @@ class VariablesChecker(BaseChecker):
                 ):
                     inferred_return = utils.safe_infer(inferred_func.returns)
                     if isinstance(
-                        inferred_return, nodes.FunctionDef
+                        inferred_return, (nodes.FunctionDef, bases.Instance)
                     ) and inferred_return.qname() in {
                         *TYPING_NORETURN,
                         *TYPING_NEVER,
                         "typing._SpecialForm",
                     }:
-                        return
-                    # typing_extensions.NoReturn returns a _SpecialForm
-                    if (
-                        isinstance(inferred_return, bases.Instance)
-                        and inferred_return.qname() == "typing._SpecialForm"
-                    ):
                         return
 
         maybe_walrus = utils.get_node_first_ancestor_of_type(node, nodes.NamedExpr)

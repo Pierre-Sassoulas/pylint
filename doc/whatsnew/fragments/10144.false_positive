@@ -1,0 +1,7 @@
+Fix false positives for ``not-an-iterable``, ``not-a-mapping``, ``unsupported-membership-test``,
+``unsubscriptable-object``, ``unpacking-non-sequence``, ``no-member`` and
+``no-value-for-parameter`` on functions and methods whose decorator replaces them, for example
+with a descriptor. Calling the result of a decorator that returns something that is not
+callable, such as ``None``, now raises ``not-callable``.
+
+Closes #10144

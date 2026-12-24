@@ -1,4 +1,5 @@
 method-hidden:20:4:20:12:Cdef.abcd:An attribute defined in functional.m.method_hidden line 14 hides this method:UNDEFINED
+no-member:75:5:75:18:Foo:Instance of 'CustomProperty' has no 'setter' member:INFERENCE
 method-hidden:88:4:88:11:One.one:An attribute defined in functional.m.method_hidden line 86 hides this method:UNDEFINED
 method-hidden:116:4:116:18:Child._protected:An attribute defined in functional.m.method_hidden line 111 hides this method:UNDEFINED
 method-hidden:159:4:159:12:BuiltinNameChild.help:An attribute defined in functional.m.method_hidden line 154 hides this method:UNDEFINED

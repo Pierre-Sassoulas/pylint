@@ -136,3 +136,5 @@ class WithSecondLevel(metaclass=SecondLevelMetaclass):
     pass
 
 class_list_with_second_level = [WithSecondLevel | DefaultMetaclass]
+
+Never = typing.NoReturn | None  # [unsupported-binary-operation]
