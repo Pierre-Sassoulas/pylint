@@ -1576,13 +1576,7 @@ a metaclass class method.",
         # check signature if the method overloads inherited method
         for overridden in klass.local_attr_ancestors(node.name):
             # get astroid for the searched method
-            try:
-                parent_function = overridden[node.name]
-            except KeyError:
-                # we have found the method but it's not in the local
-                # dictionary.
-                # This may happen with astroid build from living objects
-                continue
+            parent_function = overridden[node.name]
             if not isinstance(parent_function, nodes.FunctionDef):
                 continue
             if is_overload_stub(parent_function):
@@ -1606,9 +1600,6 @@ a metaclass class method.",
                         return
                     case nodes.Name(name="property"):
                         return
-                    case nodes.Attribute():
-                        if self._check_functools_or_not(decorator):
-                            return
 
                 # Infer the decorator and see if it returns something useful
                 inferred = safe_infer(decorator)
@@ -1696,13 +1687,7 @@ a metaclass class method.",
         meth_node = None
         for overridden in klass.local_attr_ancestors(function.name):
             # get astroid for the searched method
-            try:
-                meth_node = overridden[function.name]
-            except KeyError:
-                # we have found the method but it's not in the local
-                # dictionary.
-                # This may happen with astroid build from living objects
-                continue
+            meth_node = overridden[function.name]
             if (
                 not isinstance(meth_node, nodes.FunctionDef)
                 # If the method have an ancestor which is not a
@@ -1834,24 +1819,6 @@ a metaclass class method.",
                 args=(function_node.name, parent_function_node.parent.frame().name),
                 node=function_node,
             )
-
-    def _check_functools_or_not(self, decorator: nodes.Attribute) -> bool:
-        if decorator.attrname != "cached_property":
-            return False
-
-        if not isinstance(decorator.expr, nodes.Name):
-            return False
-
-        _, import_nodes = decorator.expr.lookup(decorator.expr.name)
-
-        if not import_nodes:
-            return False
-        import_node = import_nodes[0]
-
-        if not isinstance(import_node, (nodes.Import, nodes.ImportFrom)):
-            return False
-
-        return "functools" in dict(import_node.names)
 
     def _has_valid_slots(self, node: nodes.ClassDef) -> bool:
         if "__slots__" not in node.locals:
@@ -2117,21 +2084,13 @@ a metaclass class method.",
         ):
             return
 
-        # If 'typing.Generic' is a base of bases of klass, the cached version
-        # of 'slots()' might have been evaluated incorrectly, thus deleted cache entry.
-        if any(base.qname() == "typing.Generic" for base in safe_mro(klass)):
-            cache = getattr(klass, "__cache", None)
-            if cache and cache.get(klass.slots) is not None:
-                del cache[klass.slots]
-
         slots = safe_slots(klass)
         if slots is None:
             return
         # If any ancestor doesn't use slots, the slots
         # defined for this class are superfluous.
         if any(
-            "__slots__" not in ancestor.locals
-            and ancestor.name not in ("Generic", "object")
+            "__slots__" not in ancestor.locals and ancestor.name != "object"
             for ancestor in klass.ancestors()
         ):
             return
@@ -2352,9 +2311,7 @@ a metaclass class method.",
     @staticmethod
     def _is_classmethod(func: nodes.LocalsDictNodeNG) -> bool:
         """Check if the given *func* node is a class method."""
-        return isinstance(func, nodes.FunctionDef) and (
-            func.type == "classmethod" or func.name == "__class_getitem__"
-        )
+        return isinstance(func, nodes.FunctionDef) and func.type == "classmethod"
 
     @staticmethod
     def _is_inferred_instance(expr: nodes.NodeNG, klass: nodes.ClassDef) -> bool:
@@ -2539,7 +2496,7 @@ a metaclass class method.",
                     node.name,
                 )
         # regular class with class method
-        elif node.type == "classmethod" or node.name == "__class_getitem__":
+        elif node.type == "classmethod":
             self._check_first_arg_config(
                 first,
                 self.linter.config.valid_classmethod_first_arg,
@@ -2633,13 +2590,8 @@ a metaclass class method.",
                     # base = super()
                     # base.__init__(...)
 
-                    match klass:
-                        case astroid.Instance(
-                            _proxied=nodes.ClassDef(name="super") as p
-                        ) if is_builtin_object(p):
-                            return
-                        case objects.Super():
-                            return
+                    if isinstance(klass, objects.Super):
+                        return
                     try:
                         method = not_called_yet.pop(klass)
                         # Record that the class' init has been called

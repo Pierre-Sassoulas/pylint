@@ -334,21 +334,6 @@ def _find_frame_imports(name: str, frame: nodes.LocalsDictNodeNG) -> bool:
     return False
 
 
-def _import_name_is_global(
-    stmt: nodes.Global | _base_nodes.ImportNode,
-    global_names: set[str],
-) -> bool:
-    for import_name, import_alias in stmt.names:
-        # If the import uses an alias, check only that.
-        # Otherwise, check only the import name.
-        if import_alias:
-            if import_alias in global_names:
-                return True
-        elif import_name in global_names:
-            return True
-    return False
-
-
 def _flattened_scope_names(
     iterator: Iterator[nodes.Global | nodes.Nonlocal],
 ) -> set[str]:
@@ -1733,17 +1718,8 @@ class VariablesChecker(BaseChecker):
         self._check_metaclass(node)
         self._to_consume.append(NamesConsumer(node, "class"))
 
-    def leave_classdef(self, node: nodes.ClassDef) -> None:
+    def leave_classdef(self, _: nodes.ClassDef) -> None:
         """Leave class: update consumption analysis variable."""
-        # Check for hidden ancestor names
-        # e.g. "six" in: Class X(six.with_metaclass(ABCMeta, object)):
-        for name_node in node.nodes_of_class(nodes.Name):
-            match name_node.parent:
-                case nodes.Call(func=nodes.Attribute(expr=nodes.Name(name=name))):
-                    for consumer in self._to_consume:
-                        if name in consumer.to_consume:
-                            consumer.mark_as_consumed(name, consumer.to_consume[name])
-                            break
         self._to_consume.pop()
 
     def visit_lambda(self, node: nodes.Lambda) -> None:
@@ -1867,16 +1843,11 @@ class VariablesChecker(BaseChecker):
         if is_method and node.is_abstract():
             return
 
-        # Collect everything in one walk of the function instead of three.
-        global_names: set[str] = set()
+        # Collect everything in one walk of the function instead of two.
         nonlocal_names: set[str] = set()
         comprehension_target_names: set[str] = set()
-        for child in node.nodes_of_class(
-            (nodes.Global, nodes.Nonlocal, nodes.ComprehensionScope)
-        ):
-            if isinstance(child, nodes.Global):
-                global_names.update(child.names)
-            elif isinstance(child, nodes.Nonlocal):
+        for child in node.nodes_of_class((nodes.Nonlocal, nodes.ComprehensionScope)):
+            if isinstance(child, nodes.Nonlocal):
                 nonlocal_names.update(child.names)
             else:
                 for generator in child.generators:
@@ -1888,7 +1859,6 @@ class VariablesChecker(BaseChecker):
                 name,
                 node,
                 stmts[0],
-                global_names,
                 nonlocal_names,
                 comprehension_target_names,
             )
@@ -3128,26 +3098,12 @@ class VariablesChecker(BaseChecker):
         name: str,
         node: nodes.FunctionDef,
         stmt: nodes.NodeNG,
-        global_names: set[str],
         nonlocal_names: Iterable[str],
         comprehension_target_names: Iterable[str],
     ) -> None:
         # Ignore some special names specified by user configuration.
         if self._is_name_ignored(stmt, name):
             return
-        # Ignore names that were added dynamically to the Function scope
-        match node:
-            case nodes.FunctionDef(locals={"__class__": [nodes.ClassDef()]}) if (
-                name == "__class__"
-            ):
-                return
-
-        # Ignore names imported by the global statement.
-        if isinstance(stmt, (nodes.Global, nodes.Import, nodes.ImportFrom)):
-            # Detect imports, assigned to global statements.
-            if global_names and _import_name_is_global(stmt, global_names):
-                return
-
         # Ignore names in comprehension targets
         if name in comprehension_target_names:
             return

@@ -59,14 +59,10 @@ class OverlappingExceptionsChecker(checkers.BaseChecker):
                 if not isinstance(exc, nodes.ClassDef):
                     continue
 
-                exc_ancestors = [
-                    a for a in exc.ancestors() if isinstance(a, nodes.ClassDef)
-                ]
+                exc_ancestors = list(exc.ancestors())
 
                 for prev_part, prev_exc in handled_in_clause:
-                    prev_exc_ancestors = [
-                        a for a in prev_exc.ancestors() if isinstance(a, nodes.ClassDef)
-                    ]
+                    prev_exc_ancestors = list(prev_exc.ancestors())
                     if exc == prev_exc:
                         self.add_message(
                             "overlapping-except",

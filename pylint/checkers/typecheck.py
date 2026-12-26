@@ -1710,12 +1710,7 @@ accessed. Python regular expressions are accepted.",
 
         kwparams = {}
         for i, arg in enumerate(called.args.kwonlyargs):
-            if isinstance(arg, nodes.Keyword):
-                name = arg.arg
-            else:
-                assert isinstance(arg, nodes.AssignName)
-                name = arg.name
-            kwparams[name] = [called.args.kw_defaults[i], False]
+            kwparams[arg.name] = [called.args.kw_defaults[i], False]
 
         self._check_argument_order(
             node, call_site, called, [p[0][0] for p in parameters]

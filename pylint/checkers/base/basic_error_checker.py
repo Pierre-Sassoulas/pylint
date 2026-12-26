@@ -532,15 +532,6 @@ class BasicErrorChecker(_BasicChecker):
         metaclass = inferred.metaclass()
 
         if metaclass is None:
-            # Python 3.4 has `abc.ABC`, which won't be detected
-            # by ClassNode.metaclass()
-            for ancestor in inferred.ancestors():
-                if ancestor.qname() == "abc.ABC":
-                    self.add_message(
-                        "abstract-class-instantiated", args=(inferred.name,), node=node
-                    )
-                    break
-
             return
 
         if metaclass.qname() in ABC_METACLASSES:
