@@ -597,7 +597,7 @@ class BasicChecker(_BasicChecker):
         lambda_frame = node.parent.frame()
         return any(
             (
-                assignment.lineno > node.lineno
+                assignment.fromlineno > node.fromlineno
                 if assignment.frame() is lambda_frame
                 else assignment.frame().name != "__init__"
             )
